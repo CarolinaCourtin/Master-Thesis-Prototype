@@ -1,0 +1,993 @@
+{
+  "classes": [
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Act",
+      "name": "act",
+      "label": "Acte",
+      "comment": "Actes",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#ActAbstract",
+      "name": "act abstract",
+      "label": "Abstraction d'un acte",
+      "comment": "Représente des ensembles constitués d'un acte de base et des différentes versions de la consolidation de cet acte.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:ComplexWork",
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#AdministrativeProvision",
+      "name": "administrative provision",
+      "label": "Mesure administrative",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#BaseAct",
+      "name": "base act",
+      "label": "Acte de base",
+      "comment": "Acte de base. C'est l'acte de base qui fait l'objet d'une consolidation avec les actes modificateurs.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#CivilServant",
+      "name": "civil servant",
+      "label": "Fonctionnaire",
+      "comment": "Description des fonctionnaires",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Code",
+      "name": "code",
+      "label": "Code",
+      "comment": "Code, regroupant différents Actes et/ou Consolidations.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#CodeAbstract",
+      "name": "code abstract",
+      "label": "Abstraction d'un code",
+      "comment": "Représente des ensembles de versions d'une même code.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:ComplexWork"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Collection",
+      "name": "collection",
+      "label": "Recueil",
+      "comment": "Regroupements d'actes et consolidations sous la forme d'un recueil",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#CollectionAbstract",
+      "name": "collection abstract",
+      "label": "Abstraction d'une collection",
+      "comment": "Représente des ensembles de versions d'un même recueil de textes ou consolidations de textes",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:ComplexWork"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Committee",
+      "name": "committee",
+      "label": "Comité",
+      "comment": "Représente la classe des comités de la Chambre des députés et du Conseil d'Etat qui participent au processus législatif",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Compendium",
+      "name": "compendium",
+      "label": "Rapport",
+      "comment": "Représente un regroupement d'actes ordonnés",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Compilation",
+      "name": "compilation",
+      "label": "Compilation",
+      "comment": "Descrition des ressources juridiques qui sont des compilations d'autres ressources juridiques.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Consolidation",
+      "name": "consolidation",
+      "label": "Consolidation",
+      "comment": "Consolidations d'une acte de base au fur et à mesure de ses modifications.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#ConsolidationAbstract",
+      "name": "consolidation abstract",
+      "label": "Abstraction de la classe Consolidation",
+      "comment": "Regroupe toutes les versions d'un même texte consolidé. Porteur des métadonnées de classification",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:ComplexWork",
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocument",
+      "name": "draft document",
+      "label": "Texte d'un projet législatif ou d'un amendement",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocumentAbstract",
+      "name": "draft document abstract",
+      "label": "Abstract du texte d'un projet législatif",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:ComplexWork",
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocumentSubdivision",
+      "name": "draft document subdivision",
+      "label": "Sous division d'un texte de projet législatif",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocumentSubdivisionAbstract",
+      "name": "draft document subdivision abstract",
+      "label": "Abstract d'une sous division du texte d'un projet législatif",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:ComplexWork",
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftManifestation",
+      "name": "draft manifestation",
+      "label": "Représente une manifestation d'un projet législatif (DraftDocument).",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Manifestation"
+      ],
+      "inherited_from": [
+        "jolux:Manifestation"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftProcessDocument",
+      "name": "draft process document",
+      "label": "Document du processus législatif",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftRelatedDocument",
+      "name": "draft related document",
+      "label": "Document relié au projet législatif",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EUDecision",
+      "name": "eudecision",
+      "label": null,
+      "comment": "Décision de l'UE",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EUDirective",
+      "name": "eudirective",
+      "label": "Directive européenne",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EULegalInstitution",
+      "name": "eulegal institution",
+      "label": "Institution de l'UE",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EULegalResource",
+      "name": "eulegal resource",
+      "label": "Resource juridique européenne",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EULegalResourceSubdivision",
+      "name": "eulegal resource subdivision",
+      "label": "Sous division d'un texte juridique européen",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EUPreparatoryAct",
+      "name": "eupreparatory act",
+      "label": "Acte préparatoire EU",
+      "comment": "Acte préparatoire à une nouvelle législation EU",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EUReglementation",
+      "name": "eureglementation",
+      "label": "Règlement européen",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Edition",
+      "name": "edition",
+      "label": "Edition",
+      "comment": "Edition de l'ensemble des textes en vigueur. L'édition est accompagnée d'une table des matières et organisé selon une classification thématique des textes.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EditionSerial",
+      "name": "edition serial",
+      "label": "Serie des éditions",
+      "comment": "Représente la série des éditions complétes de la législation",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:ComplexWork",
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#InternationalActor",
+      "name": "international actor",
+      "label": "Acteur international",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalInstitution",
+      "name": "legal institution",
+      "label": "Institution juridique",
+      "comment": "Institutions participants à la création et la vie des textes juridiques.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalInstitutionHistory",
+      "name": "legal institution history",
+      "label": "Historique des institutions législatives",
+      "comment": "Historique des gouvernements et des ministères",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceAbstract",
+      "name": "legal resource abstract",
+      "label": "Abstraction d'une resource juridique",
+      "comment": "Ensemble de textes juridiques liées entre eux pour des raisons fonctionnelles, par exemple les différentes versions d'une consolidation.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:ComplexWork"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceRelatedDocument",
+      "name": "legal resource related document",
+      "label": "Document relatif à la resource juridique",
+      "comment": "La classe représente tous les documents annexes au texte législatif (rapports, études...) qui sont publiés dans un journal officiel.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Work"
+      ],
+      "inherited_from": [
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceSubdivision",
+      "name": "legal resource subdivision",
+      "label": "Sous division d'une resource juridique",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceSubdivisionAbstract",
+      "name": "legal resource subdivision abstract",
+      "label": "Abstraction d'un article | Abstraction d'une sous division d'une resource legale",
+      "comment": "Représente des ensembles constitués de l'article d'un acter de base et des différentes versions de cet article dans les différentes versions de la\n            consolidation de cet acte.\n        ",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:ComplexWork",
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LuxActAndEULegalResource",
+      "name": "lux act and eulegal resource",
+      "label": "Acte ou resource juridique européenne",
+      "comment": "Ensemble des Actes Luxembourgois, des directives européennes et des réglementations européennes. Utilisé comme range pour la propriété basedOn.",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Work"
+      ],
+      "inherited_from": [
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#MemorialSerial",
+      "name": "memorial serial",
+      "label": "Série du mémorial",
+      "comment": "Représente les mémoriaux en tant que publications périodiques (et non comme publications individuelles).",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:ComplexWork"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#NationalLegalResource",
+      "name": "national legal resource",
+      "label": "Resource juridique nationale",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#NationalLegalResourceSubdivision",
+      "name": "national legal resource subdivision",
+      "label": "Sous division d'une ressource législative nationale",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Organization",
+      "name": "organization",
+      "label": "Organisation",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Person",
+      "name": "person",
+      "label": "Personne",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Agent"
+      ],
+      "inherited_from": [
+        "jolux:Agent"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationDocumentInput",
+      "name": "publication document input",
+      "label": "Document (work) entrant dans un dossier de publication",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationDocumentOutput",
+      "name": "publication document output",
+      "label": "Document sortant d'un dossier de publication",
+      "comment": "Représente un document en cours d'édition dans le cadre d'un processus de publication dans un journal officiel (PublicationProcess)",
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationManifestationInput",
+      "name": "publication manifestation input",
+      "label": "Manifestation entrante d'un dossier de publication",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Manifestation"
+      ],
+      "inherited_from": [
+        "jolux:Manifestation"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationManifestationOutput",
+      "name": "publication manifestation output",
+      "label": "Manifestation sortante d'un dossier de publication",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Manifestation"
+      ],
+      "inherited_from": [
+        "jolux:Manifestation"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#TreatyDocument",
+      "name": "treaty document",
+      "label": "Traité sous la forme d'un document",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:LegalResource"
+      ],
+      "inherited_from": [
+        "jolux:LegalResource",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Volume",
+      "name": "volume",
+      "label": "Volume",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Work"
+      ],
+      "inherited_from": [
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#VolumeSerial",
+      "name": "volume serial",
+      "label": "Série des volumes",
+      "comment": null,
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:ComplexWork"
+      ],
+      "inherited_from": [
+        "jolux:ComplexWork",
+        "jolux:Work"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#WorkAtOj",
+      "name": "work at oj",
+      "label": "Oeuvre publié par un journal officiel",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:Work"
+      ],
+      "inherited_from": [
+        "jolux:Work"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#basicAct",
+      "name": "basic act",
+      "label": "Acte de base",
+      "comment": "Indique l'acte de base consolidé par la consolidation décrite.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:consolidates"
+      ],
+      "inherited_from": [
+        "jolux:consolidates"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#declaredRevisableBy",
+      "name": "declared revisable by",
+      "label": "Déclaré révisable par",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:changed_by"
+      ],
+      "inherited_from": [
+        "jolux:changedBy"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#declaresRevisable",
+      "name": "declares revisable",
+      "label": "Déclare révisable",
+      "comment": null,
+      "status": "refinable",
+      "inherited_eli_targets": [
+        "eli:changes"
+      ],
+      "inherited_from": [
+        "jolux:changes"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#draftId",
+      "name": "draft id",
+      "label": "Identifiant du projet législatif",
+      "comment": "Identifiant du projet (version texte de l'identifiant). Il s'agit de l'identifiant MELEG du projet.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#euLegalResourceId",
+      "name": "eu legal resource id",
+      "label": "Identifiant de la resource juridique",
+      "comment": "Identifiant de la ressource légale européenne (identifiant en mode texte)",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id",
+        "jolux:localId"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#euPreparatoryActId",
+      "name": "eu preparatory act id",
+      "label": "Identifiant du projet législatif UE",
+      "comment": "Identifiant Celex du document COM",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#eventId",
+      "name": "event id",
+      "label": "Identifiant de l'événement",
+      "comment": null,
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#eventTitle",
+      "name": "event title",
+      "label": "Titre de l'événement",
+      "comment": null,
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:title"
+      ],
+      "inherited_from": [
+        "jolux:title"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#expressionSubject",
+      "name": "expression subject",
+      "label": "Sujet de l'expression",
+      "comment": "Sujet de l'expression. La classification par mots clés est faite au niveau de l'expression avec des vocabulaires autonomes par langue",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:is_about"
+      ],
+      "inherited_from": [
+        "jolux:subject"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#historicalExpressionLegalId",
+      "name": "historical expression legal id",
+      "label": "Identifiant historique de l'expression",
+      "comment": "Indique l'identifiant historique de l'expression de la resource légale. Cela permet de gérer des identifiants différents par langue.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id",
+        "jolux:localId"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#historicalLegalId",
+      "name": "historical legal id",
+      "label": "Identifiant juridique ancienne version",
+      "comment": "Identifiant historique de la ressource légale.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id",
+        "jolux:localId"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#isBasicActOf",
+      "name": "is basic act of",
+      "label": "Est l'acte de base de",
+      "comment": "Indique la consolidation qui consolide l'acte de base décrit (inféré).",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:consolidated_by"
+      ],
+      "inherited_from": [
+        "jolux:consolidatedBy"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#memorialName",
+      "name": "memorial name",
+      "label": "Nom du mémorial",
+      "comment": "Nom du mémorial (A ou B)",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:title"
+      ],
+      "inherited_from": [
+        "jolux:title"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#parliamentDraftId",
+      "name": "parliament draft id",
+      "label": "Identifiant du projet à la chambre des députés",
+      "comment": null,
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#parliamentHistoricalDraftId",
+      "name": "parliament historical draft id",
+      "label": null,
+      "comment": "Version historique des identifiants du projet législatif au parlement",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#subjectLevel1",
+      "name": "subject level1",
+      "label": "Sujets principaux",
+      "comment": "Indique les sujets secondaires traités par la ressource légale.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:is_about"
+      ],
+      "inherited_from": [
+        "jolux:subject"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#subjectLevel2",
+      "name": "subject level2",
+      "label": "Sujets secondaires",
+      "comment": "Indique le sujet secondaire du document classifié.",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:is_about"
+      ],
+      "inherited_from": [
+        "jolux:subject"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#titleDraft",
+      "name": "title draft",
+      "label": "Nom du projet",
+      "comment": "Intitulé officiel du projet, version longue",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:title"
+      ],
+      "inherited_from": [
+        "jolux:title"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#titleTreaty",
+      "name": "title treaty",
+      "label": "Dénomination du traité",
+      "comment": "Dénomination du traité",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:title"
+      ],
+      "inherited_from": [
+        "jolux:title"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#treatyId",
+      "name": "treaty id",
+      "label": "identifiant du traité",
+      "comment": "identifiant du traité",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    },
+    {
+      "uri": "http://data.legilux.public.lu/resource/ontology/jolux#workIdDocument",
+      "name": "work id document",
+      "label": "id du document",
+      "comment": "Identifiant d'une resource juridique de l'UE - identifiant CELEX - nom de propriété issu de l'ontologie cdm",
+      "status": "final",
+      "inherited_eli_targets": [
+        "eli:id_local"
+      ],
+      "inherited_from": [
+        "jolux:id"
+      ]
+    }
+  ]
+}

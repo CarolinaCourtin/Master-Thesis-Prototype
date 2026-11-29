@@ -207,5 +207,6 @@
   "http://data.legilux.public.lu/resource/ontology/jolux#VolumeSerial": "serial volume Series of volumes",
   "http://data.legilux.public.lu/resource/ontology/jolux#Vote": "vote",
   "http://data.legilux.public.lu/resource/ontology/jolux#VoteLegalBase": "legal basis for the vote",
-  "http://data.legilux.public.lu/resource/ontology/jolux#WorkAtOj": "work at oj Work published in an official journal"
+  "http://data.legilux.public.lu/resource/ontology/jolux#WorkAtOj": "work at oj Work published in an official journal",
+  "http://data.legilux.public.lu/resource/ontology/jolux#MediaType": "media type Media type List of file formats (technical)."
 }

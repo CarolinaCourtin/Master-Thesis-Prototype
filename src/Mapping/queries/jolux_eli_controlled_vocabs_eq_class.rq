@@ -1,0 +1,32 @@
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
+PREFIX eli:   <http://data.europa.eu/eli/ontology#>
+
+# JOLUX and ELI classes defined on the same concept scheme,
+# also when the restriction is inside owl:intersectionOf / owl:unionOf lists (as in ELI)
+
+SELECT ?conceptScheme ?joluxClass ?eliClass ?eliSchemeCount
+WHERE {
+  # JOLUX side
+  ?joluxClass owl:equivalentClass/((owl:intersectionOf|owl:unionOf)/rdf:rest*/rdf:first)* ?r1 .
+  ?r1 owl:onProperty skos:inScheme ;
+      owl:hasValue ?conceptScheme .
+  FILTER(STRSTARTS(STR(?joluxClass), STR(jolux:)))
+
+  # ELI side: same scheme
+  ?eliClass owl:equivalentClass/((owl:intersectionOf|owl:unionOf)/rdf:rest*/rdf:first)* ?r2 .
+  ?r2 owl:onProperty skos:inScheme ;
+      owl:hasValue ?conceptScheme .
+  FILTER(STRSTARTS(STR(?eliClass), STR(eli:)))
+
+  # number of schemes the ELI class accepts: 1 -> equivalence, more than 1 -> JOLUX class is a subclass
+  {
+    SELECT ?eliClass (COUNT(DISTINCT ?s) AS ?eliSchemeCount) WHERE {
+      ?eliClass owl:equivalentClass/((owl:intersectionOf|owl:unionOf)/rdf:rest*/rdf:first)* ?r3 .
+      ?r3 owl:onProperty skos:inScheme ; owl:hasValue ?s .
+    } GROUP BY ?eliClass
+  }
+}
+ORDER BY ?conceptScheme ?joluxClass
