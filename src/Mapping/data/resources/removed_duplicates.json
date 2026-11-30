@@ -1,0 +1,159 @@
+[
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Initiation",
+        "name": "initiation",
+        "label": "Initiation",
+        "comment": "Cette classe doit être supprimée"
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceSubdivisionAbstract",
+        "name": "legal resource subdivision abstract",
+        "label": "Abstraction d'un article",
+        "comment": "Représente des ensembles constitués de l'article d'un acter de base et des différentes versions de cet article dans les différentes versions de la\n            consolidation de cet acte.\n        "
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#TaskForTreaty",
+        "name": "task for treaty",
+        "label": "Tâche pour un traité",
+        "comment": null
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#eventUnderResponsibilityOf",
+        "name": "event under responsibility of",
+        "label": "Responsabilité de l'événement",
+        "comment": null
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#foreseenEventRelatedEvent",
+        "name": "foreseen event related event",
+        "label": "Evénement prévisionnel relatif à événement",
+        "comment": null
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#hasResultingWork",
+        "name": "has resulting work",
+        "label": "A un document résultant",
+        "comment": "Avis de l'organisme sous la forme d'un document"
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#initiatedBy",
+        "name": "initiated by",
+        "label": "Créé par",
+        "comment": "Indique l'institution à l'origine du Code."
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#institutionInChargeOfTheTransposition",
+        "name": "institution in charge of the transposition",
+        "label": "Transposition sous la responsabilité de",
+        "comment": "Indique le ministère en charge du processus de transposition avec un rôle de leader"
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#isSubEventOf",
+        "name": "is sub event of",
+        "label": "Sous événement",
+        "comment": null
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#isTaskOfTreatyProcess",
+        "name": "is task of treaty process",
+        "label": "Traité pour lequel la tâche est réalisée",
+        "comment": null
+    },
+    {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceRelationSource",
+        "name": "legal resource relation source",
+        "label": "Source de la relation entre resources légales",
+        "comment": "Indique la resource légale source de la relation"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#remarkIsRelatedTo",
+        "name": "remark is related to",
+        "label": "remarque rélié à",
+        "comment": null
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#resultingAct",
+        "name": "resulting act",
+        "label": "acte résultant",
+        "comment": "Indique le ou les actes de l'état membre résultants de la transposition"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#transposedEUDirective",
+        "name": "transposed eudirective",
+        "label": "directive européennne transposée",
+        "comment": "Indique la directive européenne faisant l'objet d'une transposition"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#transpositionCompletion",
+        "name": "transposition completion",
+        "label": "statut de la transposition",
+        "comment": "Degré de transposition"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#transpositionDraft",
+        "name": "transposition draft",
+        "label": "projet législatif lié à la transposition",
+        "comment": "Indique dans quels projets s'inscrit le travail de transposition (inféré)."
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#citationTargetReference",
+        "name": "citation target reference",
+        "label": "Référence de la cible de la citation",
+        "comment": null
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#familyName",
+        "name": "family name",
+        "label": "nom de famille",
+        "comment": "nom de famille"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#givenName",
+        "name": "given name",
+        "label": "http://data.legilux.public.lu/resource/ontology/jolux#prénom",
+        "comment": "http://data.legilux.public.lu/resource/ontology/jolux#prénom"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#opinionRequestReceivedResponse",
+        "name": "opinion request received response",
+        "label": "La requête pour opinon a reçu une réponse",
+        "comment": null
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#opinionRequestSuspendedResponse",
+        "name": "opinion request suspended response",
+        "label": "Réponse à la demande d'opinion suspendue",
+        "comment": null
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#timeSinceEULegalResourcePublication",
+        "name": "time since eulegal resource publication",
+        "label": null,
+        "comment": "Durée depuis la publication de la resource légale de l'UE"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#transpositionCompletionStatusDate",
+        "name": "transposition completion status date",
+        "label": "date du statut de la transposition",
+        "comment": "Date de la mise à jour du statut de la transposition"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#transpositionDeadline",
+        "name": "transposition deadline",
+        "label": "échéance de transposition",
+        "comment": "Date limite de transposition"
+    },
+                {
+        "uri": "http://data.legilux.public.lu/resource/ontology/jolux#treatyComment",
+        "name": "treaty comment",
+        "label": "Remarque",
+        "comment": null
+    },
+                {
+        "uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "name": "work type",
+        "label": "Work Type",
+        "comment": null
+    }
+
+]
