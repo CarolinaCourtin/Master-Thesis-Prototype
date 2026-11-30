@@ -1,0 +1,894 @@
+{
+  "http://data.legilux.public.lu/resource/ontology/jolux#Act": {
+    "source": "Acte Actes",
+    "translation": "Act Acts"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ActAbstract": {
+    "source": "Abstraction d'un acte Représente des ensembles constitués d'un acte de base et des différentes versions de la consolidation de cet acte.",
+    "translation": "Act abstraction Represents sets consisting of a base act and the various versions of the consolidation of that act."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#AdministrativeArea": {
+    "source": "Zone administrative Indique les zones administratives.",
+    "translation": "Administrative area: Lists the administrative areas."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#AdministrativeProvision": {
+    "source": "Mesure administrative",
+    "translation": "Administrative measure"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#AdministrativeProvisionDraft": {
+    "source": "Projet de mesure administrative Permet de décrire le projet qui mène à l'adoption de mesures administratives (est ce que cette partie de l'application ne devrait pas être dans l'appication \"projets législatifs\" ?",
+    "translation": "Administrative measure proposal: Used to describe the proposal leading to the adoption of administrative measures (shouldn’t this section of the application be in the ‘legislative proposals’ application?)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Agent": {
+    "source": "Agent Agents (personnes et organisations) participants à la vie des ressources juridiques.",
+    "translation": "Actors (individuals and organisations) involved in the life of legal resources."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#AgentType": {
+    "source": "Type d'agent",
+    "translation": "Type of agent"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Amendment": {
+    "source": "Amendement Evénement de proposition d'un amendement",
+    "translation": "Amendment: Event relating to the tabling of an amendment"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#BaseAct": {
+    "source": "Acte de base Acte de base. C'est l'acte de base qui fait l'objet d'une consolidation avec les actes modificateurs.",
+    "translation": "Basic act Basic act. It is the basic act that is consolidated with the amending acts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Citation": {
+    "source": "Citation",
+    "translation": "Quote"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#CivilServant": {
+    "source": "Fonctionnaire Description des fonctionnaires",
+    "translation": "Civil servant Description of civil servants"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Code": {
+    "source": "Code Code, regroupant différents Actes et/ou Consolidations.",
+    "translation": "Code: a collection of various Acts and/or consolidated texts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#CodeAbstract": {
+    "source": "Abstraction d'un code Représente des ensembles de versions d'une même code.",
+    "translation": "Code abstraction Represents sets of versions of the same code."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Collection": {
+    "source": "Recueil Regroupements d'actes et consolidations sous la forme d'un recueil",
+    "translation": "Compilation: Collections of acts and consolidated versions in the form of a compilation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#CollectionAbstract": {
+    "source": "Abstraction d'une collection Représente des ensembles de versions d'un même recueil de textes ou consolidations de textes",
+    "translation": "Collection abstraction Represents sets of versions of the same collection of texts or consolidations of texts"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Committee": {
+    "source": "Comité Représente la classe des comités de la Chambre des députés et du Conseil d'Etat qui participent au processus législatif",
+    "translation": "Committee: Represents the category of committees of the Chamber of Deputies and the Council of State that take part in the legislative process"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Compendium": {
+    "source": "Rapport Représente un regroupement d'actes ordonnés",
+    "translation": "Report: Represents a collection of ordered actions"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Compilation": {
+    "source": "Compilation Descrition des ressources juridiques qui sont des compilations d'autres ressources juridiques.",
+    "translation": "Compilation: A description of legal resources that are compilations of other legal resources."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ComplexWork": {
+    "source": "Oeuvre complexe Ensemble de ressources juridiques liées entre elles pour des raisons fonctionnelles, par exemple les différentes versions d'une consolidation ou les différents numéros d'un mémorial.",
+    "translation": "Complex work: A set of legal resources linked together for functional reasons, for example the different versions of a consolidated text or the different issues of a collection of statutes."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Consolidation": {
+    "source": "Consolidation Consolidations d'une acte de base au fur et à mesure de ses modifications.",
+    "translation": "Consolidation: The consolidation of a basic act as it is amended over time."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsolidationAbstract": {
+    "source": "Abstraction de la classe Consolidation Regroupe toutes les versions d'un même texte consolidé. Porteur des métadonnées de classification",
+    "translation": "Abstraction of the Consolidation class. Groups together all versions of the same consolidated text. Contains classification metadata"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Consultation": {
+    "source": "Consultation",
+    "translation": "Consultation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationModificationHistory": {
+    "source": "Historique des modifications de la phase de consultation",
+    "translation": "History of changes made during the consultation phase"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationPhase": {
+    "source": "Phase de consultation",
+    "translation": "Consultation phase"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationPreparation": {
+    "source": "Préparation de la consultation",
+    "translation": "Preparing for the consultation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationStage": {
+    "source": "Etape de la consultation",
+    "translation": "Stage of the consultation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationStatus": {
+    "source": "Statut de la consultation",
+    "translation": "Status of the consultation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationStatusHistory": {
+    "source": "Représente la constatation du statut d'une consultation sur une période de temps",
+    "translation": "Represents the recording of the status of a consultation over a period of time"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsultationTask": {
+    "source": "Tâche d'une consultation",
+    "translation": "Purpose of a consultation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ContactPoint": {
+    "source": "Point de contact Description du point de contact d'un Agent",
+    "translation": "Contact point Description of an agent’s contact point"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Country": {
+    "source": "Pays",
+    "translation": "Country"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DeadlineType": {
+    "source": "Type d'échéance Type d'échéance",
+    "translation": "Maturity type Maturity type"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Document": {
+    "source": "Document Description des courriers échangés avec la Commission Européenne avec des métadonnées DublinCore compatible avec le système d'archivage",
+    "translation": "Document: Description of correspondence exchanged with the European Commission, with Dublin Core metadata compatible with the archiving system"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DocumentType": {
+    "source": "Type de document",
+    "translation": "Document type"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Draft": {
+    "source": "Projet législatif",
+    "translation": "Legislative proposal"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftDepositType": {
+    "source": "Type de dépôt du projet",
+    "translation": "Project submission type"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocument": {
+    "source": "Texte d'un projet législatif ou d'un amendement",
+    "translation": "Text of a bill or an amendment"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocumentAbstract": {
+    "source": "Abstract du texte d'un projet législatif",
+    "translation": "Abstract of a draft legislative text"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocumentSubdivision": {
+    "source": "Sous division d'un texte de projet législatif",
+    "translation": "A subdivision of a draft legislative text"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftDocumentSubdivisionAbstract": {
+    "source": "Abstract d'une sous division du texte d'un projet législatif",
+    "translation": "Abstract of a section of the text of a legislative proposal"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftExpression": {
+    "source": "Représente l'expression d'un projet législatif (DraftDocument)",
+    "translation": "Represents a legislative proposal (DraftDocument)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftExpressionAbstract": {
+    "source": "draft expression abstract",
+    "translation": "draft expression abstract"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftLeadership": {
+    "source": "Lead du projet",
+    "translation": "Project lead"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftManifestation": {
+    "source": "Représente une manifestation d'un projet législatif (DraftDocument).",
+    "translation": "Represents an instance of a legislative proposal (DraftDocument)."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftProcessDocument": {
+    "source": "Document du processus législatif",
+    "translation": "Legislative process document"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftProcessDocumentType": {
+    "source": "Type de document du projet législatif",
+    "translation": "Type of legislative proposal"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftRelatedDocument": {
+    "source": "Document relié au projet législatif",
+    "translation": "Document relating to the legislative proposal"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUDecision": {
+    "source": "Décision de l'UE",
+    "translation": "EU decision"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUDirective": {
+    "source": "Directive européenne",
+    "translation": "European Directive"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUDossier": {
+    "source": "Dossier EU Description de la procédure compléte d'adopotion d'un texte européen avec le détail des actions et des documents reliés (voir \"Procédure\" dans EurLex) Les noms des propriétés de cette classe sont inspirés des noms des propriétés de l'ontologie cdm du CELLAR.",
+    "translation": "EU Dossier: Description of the full procedure for the adoption of a European text, including details of the actions involved and related documents (see ‘Procedure’ in EurLex). The names of the properties in this class are inspired by the names of the properties in the CELLAR’s cdm ontology."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUDossierType": {
+    "source": "Type de processus législatif de l'UE",
+    "translation": "Type of EU legislative process"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUDraftNegotiation": {
+    "source": "Négociation de projet européen",
+    "translation": "Negotiating European projects"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUEventLegal": {
+    "source": "Evénement légal EU Evénement lié à une procédure législative européenne (Dossier). A utiliser pour matérialiser le début de la procédure et la publication du texte résultant au JO européen.",
+    "translation": "EU legislative event: An event relating to a European legislative procedure (Case). To be used to mark the start of the procedure and the publication of the resulting text in the Official Journal of the European Union."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUEventLegalType": {
+    "source": "Type d'événement du processus législatif EU",
+    "translation": "Type of event in the EU legislative process"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EULegalInstitution": {
+    "source": "Institution de l'UE",
+    "translation": "EU institution"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EULegalResource": {
+    "source": "Resource juridique européenne",
+    "translation": "European legal resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EULegalResourceSubdivision": {
+    "source": "Sous division d'un texte juridique européen",
+    "translation": "A section of a European legal text"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUPreparatoryAct": {
+    "source": "Acte préparatoire EU Acte préparatoire à une nouvelle législation EU",
+    "translation": "EU preparatory act Preparatory act for new EU legislation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUReglementation": {
+    "source": "Règlement européen",
+    "translation": "European Regulation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EUTextSubjectTheme": {
+    "source": "Domaine de la convention avec l'UE",
+    "translation": "Scope of the agreement with the EU"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Edition": {
+    "source": "Edition Edition de l'ensemble des textes en vigueur. L'édition est accompagnée d'une table des matières et organisé selon une classification thématique des textes.",
+    "translation": "Edition: A collection of all currently in force texts. The edition includes a table of contents and is organised according to a thematic classification of the texts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EditionSerial": {
+    "source": "Serie des éditions Représente la série des éditions complétes de la législation",
+    "translation": "Series of publications Refers to the series of complete editions of legislation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EnforcementStatus": {
+    "source": "Statuts de mise en application Statuts de mise en application des ressources juridiques.",
+    "translation": "Implementing Regulations Implementing Regulations for legal resources."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EntryIntoForce": {
+    "source": "Entrée en vigueur",
+    "translation": "Entry into force"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Eurovoc": {
+    "source": "EuroVoc",
+    "translation": "EuroVoc"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Event": {
+    "source": "Evénement Evénement",
+    "translation": "Event Event"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EventAlertType": {
+    "source": "Type d'alerte sur un événement",
+    "translation": "Type of event alert"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EventNotification": {
+    "source": "Evénement de notification Evénement d'envoi d'une notification",
+    "translation": "Notification event Event triggering the sending of a notification"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EventRiskLevel": {
+    "source": "Niveau de risque sur un événement",
+    "translation": "Risk level for an event"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EventStage": {
+    "source": "Etape d'un événement",
+    "translation": "Stage of an event"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#EventStageType": {
+    "source": "Type d'étape d'un événement",
+    "translation": "Event stage type"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ExchangeOfNote": {
+    "source": "Echange d'une note",
+    "translation": "Exchange of a note"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ExplanatoryMemorandumReception": {
+    "source": "Réception du mémorandum explicatif",
+    "translation": "Receipt of the explanatory memorandum"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ExplanatoryMemorandumRequest": {
+    "source": "Demande d'un mémorandum d'explication",
+    "translation": "Request for an explanatory memorandum"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Expression": {
+    "source": "Expression",
+    "translation": "Expression"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Fact": {
+    "source": "Fait",
+    "translation": "Fact"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#FdTable070EU": {
+    "source": "FD Table 70 UE Vocabulaire contrôlé pour la classification des resources juridiques de l'UE - URI http://publications.europa.eu/resource/authority/fd_070",
+    "translation": "FD Table 70 EU Controlled vocabulary for the classification of EU legal resources – URI http://publications.europa.eu/resource/authority/fd_070"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ForeseenConsolidationEdition": {
+    "source": "Sous-classe de ForeseenEvent - URI sur la base de l'URI de l'abstract de la consolidation en mettant foreseen devant et la date d'entrée en vigueur en suffixe : eli/foreseen/cc/2004/345/20200407",
+    "translation": "Subclass of ForeseenEvent – URI based on the URI of the consolidation abstract, with ‘foreseen’ prefixed and the date of entry into force appended as a suffix: eli/foreseen/cc/2004/345/20200407"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ForeseenEvent": {
+    "source": "Evénement prévisionnel",
+    "translation": "Proposed event"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ForeseenLegislativeEvent": {
+    "source": "Evénement planifié d'un projet législatif",
+    "translation": "Scheduled event relating to a legislative project"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ForeseenLegislativeTask": {
+    "source": "Tâche planifiée d'un projet législatif",
+    "translation": "Scheduled task for a legislative project"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ForeseenPublicationEvent": {
+    "source": "Evénement de publication prévu",
+    "translation": "Upcoming book launch"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ForeseenTranspositionEvent": {
+    "source": "Evénement de transposition prévu Evénement prévisionnel concernant la transposition. Ces informations sont obtenues à partir des demandes d'information",
+    "translation": "Planned transposition event: A projected event relating to transposition. This information is derived from requests for information"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Frequency": {
+    "source": "Périodicité",
+    "translation": "Frequency"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#FullPowersDelivery": {
+    "source": "Remise des pleins pouvoirs",
+    "translation": "Presentation of full powers"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#FullPowersSignature": {
+    "source": "Signature des pleins pouvoirs",
+    "translation": "Signing of the full powers"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#HonorificTitle": {
+    "source": "Titre honorifique",
+    "translation": "Honorary title"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ImpactType": {
+    "source": "Type d'impact",
+    "translation": "Type of impact"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InformationRequest": {
+    "source": "Requête pour information Requête pour information faite au début de la phase de négociation et de la phase de transposition auprès des ministères concernés par la transposition du texte européen",
+    "translation": "Request for information Request for information made at the start of the negotiation and transposition phases to the ministries responsible for transposing the European legislation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InformationSource": {
+    "source": "Source d'information",
+    "translation": "Source of information"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementOrigin": {
+    "source": "Origine de la procédure",
+    "translation": "Background to the proceedings"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedure": {
+    "source": "Procédure d'infraction Décrit une procèdure pour non transposition d'un texte européen ou non conformité de la transposition",
+    "translation": "Infringement proceedings: Describes a procedure for failure to transpose a European legal text or for non-compliance with the transposition"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedureClosingType": {
+    "source": "Type de clôture de la procédure d'infraction",
+    "translation": "Type of closure of the infringement proceedings"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedureStage": {
+    "source": "Etape de la procédure d'infraction Etape de la procédure d'infraction",
+    "translation": "Stage of the infringement procedure Stage of the infringement procedure"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedureStageAnswerStatus": {
+    "source": "Statut de la réponse de l'étape de procédure d'infraction",
+    "translation": "Status of the response at this stage of the infringement procedure"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedureStageType": {
+    "source": "Type d'étape de la procédure d'infraction",
+    "translation": "Stage of the infringement procedure"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedureStatus": {
+    "source": "Status de la procédure d'infraction",
+    "translation": "Status of the infringement proceedings"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementProcedureType": {
+    "source": "Type de procédure d'infraction",
+    "translation": "Type of infringement proceedings"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InfringementType": {
+    "source": "Type d'infraction",
+    "translation": "Type of offence"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InitialDraft": {
+    "source": "Projet législatif initial",
+    "translation": "Initial draft legislation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Initiation": {
+    "source": "Initiation représente la création d'une ressource par un événement - réification de jolux:product - utilisé pour le TreatyProcess qui initie des EULegalResource et des Committee",
+    "translation": "‘Initiation’ refers to the creation of a resource by an event – the reification of `jolux:product` – used for the TreatyProcess, which initiates `EULegalResource` and `Committee` resources"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Instrument": {
+    "source": "Instrument Décrit la phase de signature de l'instrument",
+    "translation": "Instrument Describes the signing stage of the instrument"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InstrumentType": {
+    "source": "Type d'instrument",
+    "translation": "Type of instrument"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#InternationalActor": {
+    "source": "Acteur international",
+    "translation": "International player"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Language": {
+    "source": "Langue Langues utilisées pour la rédaction des textes juridiques.",
+    "translation": "Language Languages used for drafting legal texts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalAnalysis": {
+    "source": "Analyse des impacts d'une ressource juridique",
+    "translation": "Analysis of the impacts of a legal resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalAnalysisStatus": {
+    "source": "Statut de l'analyse juridique",
+    "translation": "Status of the legal analysis"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalInstitution": {
+    "source": "Institution juridique Institutions participants à la création et la vie des textes juridiques.",
+    "translation": "Legal institutions: Institutions involved in the drafting and implementation of legal texts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalInstitutionHistory": {
+    "source": "Historique des institutions législatives Historique des gouvernements et des ministères",
+    "translation": "History of legislative bodies History of governments and ministries"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResource": {
+    "source": "Resource juridique",
+    "translation": "Legal resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceAbstract": {
+    "source": "Abstraction d'une resource juridique Ensemble de textes juridiques liées entre eux pour des raisons fonctionnelles, par exemple les différentes versions d'une consolidation.",
+    "translation": "Abstraction of a legal resource: A set of legal texts linked together for functional reasons, for example the various versions of a consolidated text."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceDocumentType": {
+    "source": "Type de document juridique",
+    "translation": "Type of legal document"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceDocumentTypeSimplified": {
+    "source": "Type simplifié des documents",
+    "translation": "Simplified document format"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceFamilyType": {
+    "source": "Type de famille de ressources juridiques",
+    "translation": "Type of legal resources family"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceGenre": {
+    "source": "Genre de la resource législative acte de base, acte modificateur, acte isolé",
+    "translation": "Type of legislative act: basic act, amending act, stand-alone act"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceImpact": {
+    "source": "Impact sur une ressource juridique",
+    "translation": "Impact on a legal resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceRelatedDocument": {
+    "source": "Document relatif à la resource juridique La classe représente tous les documents annexes au texte législatif (rapports, études...) qui sont publiés dans un journal officiel.",
+    "translation": "Document relating to legal resources: This category covers all documents accompanying the legislative text (reports, studies, etc.) that are published in an official journal."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceRoleType": {
+    "source": "Type de role des resources légales La classe permet de décrire les différents rôles que jouent les resources légales : acte de base, acte modificateur, acte indépendant...",
+    "translation": "Role types of legal resources: This class is used to describe the various roles played by legal resources: basic act, amending act, independent act, etc."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceSubdivision": {
+    "source": "Sous division d'une resource juridique",
+    "translation": "Subdivision of a legal resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceSubdivisionAbstract": {
+    "source": "Abstraction d'une sous division d'une resource legale Représente des ensembles constitués de l'article d'un acter de base et des différentes versions de cet article dans les différentes versions de la\n            consolidation de cet acte.\n        ",
+    "translation": "Abstraction of a subdivision of a statutory resource. Represents sets comprising the article of a base act and the various versions of that article in the different versions of the\nconsolidated text of that act.\n "
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalSubject": {
+    "source": "Sujet juridique Concepts utilisés pour la classification des textes juridiques.",
+    "translation": "Legal subject: Concepts used for the classification of legal texts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalSubjectLegalResource": {
+    "source": "Sujet juridique de type texte",
+    "translation": "Legal topic (text-based)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalSubjectOrganisation": {
+    "source": "Sujet juridique de type organisation",
+    "translation": "Legal entity of an organisational nature"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalSubjectPlace": {
+    "source": "Sujet juridique de type lieu",
+    "translation": "Legal subject relating to location"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalSubjectTheme": {
+    "source": "Sujet juridique thématique",
+    "translation": "Thematic legal topic"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalTaxonomy": {
+    "source": "Taxonomie de classification des textes juridiques",
+    "translation": "Taxonomy for the classification of legal texts"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegislativeTask": {
+    "source": "Tâche d'un projet législatif",
+    "translation": "Purpose of a legislative proposal"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#License": {
+    "source": "Licence License d'utilisation des ressources juridiques.",
+    "translation": "Licence for the use of legal resources."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#LuxActAndEULegalResource": {
+    "source": "Acte ou resource juridique européenne Ensemble des Actes Luxembourgois, des directives européennes et des réglementations européennes. Utilisé comme range pour la propriété basedOn.",
+    "translation": "European legal act or instrument: the body of Luxembourg legislation, European directives and European regulations. Used as a range for the ‘basedOn’ property."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Manifestation": {
+    "source": "Manifestation",
+    "translation": "Demonstration"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#MediaType": {
+    "source": "Type de média Liste des formats de fichiers (technique).",
+    "translation": "Media type: List of file formats (technical)."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Membership": {
+    "source": "Responsabilité d'un événement Classe pour décrire la relation n-aire entre une personne et une organisation",
+    "translation": "Event Responsibility: A class used to describe the n-ary relationship between a person and an organisation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Memorial": {
+    "source": "Mémorial Publications individuelles des mémoriaux.",
+    "translation": "Memorial: Individual publications from the memorials."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#MemorialSerial": {
+    "source": "Série du mémorial Représente les mémoriaux en tant que publications périodiques (et non comme publications individuelles).",
+    "translation": "Memorial series: Treats memorials as periodicals (rather than as individual publications)."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#MigrationDraftStage": {
+    "source": "Etape de migration d'un projet législatif",
+    "translation": "Stages in the migration of a legislative proposal"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#MigrationDraftStageType": {
+    "source": "Type d'étape",
+    "translation": "Stage type"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#MonetaryAmount": {
+    "source": "Montant monétaire Description d'un montant monétaire",
+    "translation": "Monetary amount Description of a monetary amount"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#NationalLegalResource": {
+    "source": "Resource juridique nationale",
+    "translation": "National legal resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#NationalLegalResourceSubdivision": {
+    "source": "Sous division d'une ressource législative nationale",
+    "translation": "A subdivision of a national legislative resource"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#NationalTranspositionMeasureDeclaration": {
+    "source": "Déclaration de la mesure nationale de transposition Déclaration de la mesure nationale de transposition à la commission. Les noms des propriétés reprennent les noms des propriétés dans le CELLAR, ontologie cdm",
+    "translation": "Declaration of the national transposition measure Declaration of the national transposition measure to the committee. The property names correspond to those in CELLAR, the CDM ontology"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Notification": {
+    "source": "Notification",
+    "translation": "Notification"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#NotificationType": {
+    "source": "Types de notifications",
+    "translation": "Types of notifications"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Opinion": {
+    "source": "Opinion",
+    "translation": "Opinion"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#OpinionConseilEtat": {
+    "source": "Opinion du conseil d'Etat",
+    "translation": "Opinion of the Council of State"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#OpinionOrConclusionType": {
+    "source": "Type d'opinion ou de conclusion",
+    "translation": "Type of opinion or conclusion"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#OpinionProfessionalOrganisation": {
+    "source": "Opinion d'une organisation professionnelle",
+    "translation": "View of a trade organisation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#OpinionRequest": {
+    "source": "Demande d'une opinion",
+    "translation": "Request for an opinion"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#OpinionStatus": {
+    "source": "Statut de l'opinion",
+    "translation": "Opinion status"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Organization": {
+    "source": "Organisation",
+    "translation": "Organisation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ParliamentarySession": {
+    "source": "Session parlementaire",
+    "translation": "Parliamentary session"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ParliamentaryTerm": {
+    "source": "Législature",
+    "translation": "Legislature"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PartyConditionToTreaty": {
+    "source": "Conditions particulières pour un traité",
+    "translation": "Special conditions for a treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Person": {
+    "source": "Personne",
+    "translation": "Nobody"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PositionStatementPublication": {
+    "source": "Publication des avis",
+    "translation": "Publication of notices"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PostalAddress": {
+    "source": "Adresse postale",
+    "translation": "Postal address"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PriorityLevel": {
+    "source": "Niveau de priorité",
+    "translation": "Priority level"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ProcessType": {
+    "source": "Type de processus Types de procédure utilisées pour l'adoption des textes juridiques.",
+    "translation": "Type of process: Types of procedure used for the adoption of legal texts."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ProjectType": {
+    "source": "Type de projet",
+    "translation": "Project type"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationCompletness": {
+    "source": "Niveau de complétude de la publication",
+    "translation": "Level of completeness of the publication"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationDocumentInput": {
+    "source": "Document (work) entrant dans un dossier de publication",
+    "translation": "A document (work) included in a publication dossier"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationDocumentOutput": {
+    "source": "Document sortant d'un dossier de publication Représente un document en cours d'édition dans le cadre d'un processus de publication dans un journal officiel (PublicationProcess)",
+    "translation": "Document originating from a publication file Represents a document currently being edited as part of a publication process in an official journal (PublicationProcess)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationExpressionInput": {
+    "source": "Expression entrante d'un dossier de publication",
+    "translation": "Incoming expression from a publication dossier"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationExpressionOutput": {
+    "source": "Expression sortante d'un dossier de publication",
+    "translation": "Outgoing expression from a publication folder"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationFolder": {
+    "source": "Représente un ensemble de dossiers de publication avec des caractéristiques communes",
+    "translation": "Represents a set of publication files with common characteristics"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationFolderStage": {
+    "source": "Etape du processus de publication",
+    "translation": "Stage in the publication process"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationFolderStatus": {
+    "source": "Statut du dossier de publication",
+    "translation": "Publication file status"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationManifestationInput": {
+    "source": "Manifestation entrante d'un dossier de publication",
+    "translation": "Incoming submission of a publication manuscript"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationManifestationOutput": {
+    "source": "Manifestation sortante d'un dossier de publication",
+    "translation": "An item from a publication file"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationProcess": {
+    "source": "Représente le processus de publication d'un document unique, mono ou multilingue, quel que soit son type (acte, consolidation, annexe...)",
+    "translation": "Refers to the process of publishing a single document, whether in one or more languages, regardless of its type (legal instrument, consolidated text, annex, etc.)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationProcessStatus": {
+    "source": "Statut du processus de publication",
+    "translation": "Status of the publication process"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTask": {
+    "source": "Tâche de publication Représente une tâche liée à l'édition finale et à la publication d'un texte dans un journal officiel au niveau général (hors versions linguistiques et formats)",
+    "translation": "Publication task: Represents a task relating to the final editing and publication of a text in an official journal at a general level (excluding language versions and formats)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTaskRelatedToDocument": {
+    "source": "Tâche de publication liée au document Représente une tâche liée à l'édition finale et à la publication d'un texte dans un journal officiel au niveau du work",
+    "translation": "Publication task linked to the document Represents a task relating to the final editing and publication of a text in an official journal at work level"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTaskRelatedToDocumentStatus": {
+    "source": "Statut de la tâche de publication du document",
+    "translation": "Status of the document publication task"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTaskRelatedToExpression": {
+    "source": "Tâche de publication liée à l'expression",
+    "translation": "Publication task related to the expression"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTaskRelatedToExpressionStatus": {
+    "source": "Statut de la tâche de publication relative à l'expression",
+    "translation": "Status of the publication task relating to the expression"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTaskRelatedToManifestation": {
+    "source": "Tâche de publication liée à une manifestation Représente une tâche liée à l'édition finale et à la publication d'un texte dans un journal officiel au niveau d'un des formats de publication (pdf, word, html...)",
+    "translation": "Publication task linked to an event Represents a task relating to the final editing and publication of a text in an official journal in one of the publication formats (PDF, Word, HTML, etc.)"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationTaskRelatedToManifestationStatus": {
+    "source": "Statut de la tâche relative à la manifestation",
+    "translation": "Status of the task relating to the event"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#RatificationRestriction": {
+    "source": "Restrictions apportées par les pays à l'adhésion au traité",
+    "translation": "Restrictions imposed by countries on accession to the treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ReferralToConseilGouvernement": {
+    "source": "Demande au conseil du gouvernement",
+    "translation": "Request to the Government Council"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Registration": {
+    "source": "Enregistrement Enregistrement du traité auprès d'une organisation internationale",
+    "translation": "Registration: Registration of the treaty with an international organisation"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Remark": {
+    "source": "Remarque",
+    "translation": "Note"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ResultOfConsultationPublication": {
+    "source": "Publication des résultats de la consultation",
+    "translation": "Publication of the consultation results"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#SignaturePlace": {
+    "source": "Lieu de signature",
+    "translation": "Place of signature"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#SignedTreatyReception": {
+    "source": "Réception du traité signé",
+    "translation": "Receipt of the signed treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#StatusDraft": {
+    "source": "Statut du projet",
+    "translation": "Project status"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#StatusHistory": {
+    "source": "Représente la constatation du statut d'une ressource sur une période de temps",
+    "translation": "Represents the determination of a resource’s status over a period of time"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#StatusType": {
+    "source": "Type de statut",
+    "translation": "Type of status"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#StatusVersion": {
+    "source": "Statut de la version Valeurs légales des formats de documents.",
+    "translation": "Version status: Legal values for document formats."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#SubdivisionIdentificationDetail": {
+    "source": "Détail d'identification d'une sous division",
+    "translation": "Identification details for a subdivision"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#SubdivisionType": {
+    "source": "Type de sous-division",
+    "translation": "Type of subdivision"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskAtChambreDeputes": {
+    "source": "Tâche à la chambre des députés",
+    "translation": "Task for the Chamber of Deputies"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskAtCommittee": {
+    "source": "Tâche d'un comité",
+    "translation": "Role of a committee"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskAtCommitteeChambreDepute": {
+    "source": "Tâche d'un comité de la chambre des députés",
+    "translation": "Role of a committee of the Chamber of Deputies"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskAtCommitteeConseilEtat": {
+    "source": "Tâche d'un comité du conseil d'Etat",
+    "translation": "Role of a committee of the Council of State"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskAtMinistry": {
+    "source": "Tâche d'un ministère",
+    "translation": "Role of a government department"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskAtSCL": {
+    "source": "Tâche du SCL",
+    "translation": "Role of the SCL"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskForTreaty": {
+    "source": "Task for Treaty Process",
+    "translation": "Task for the Treaty Process"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TaskStatus": {
+    "source": "Statut de la tâche",
+    "translation": "Task status"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#ToDo": {
+    "source": "A faire Tâche à faire",
+    "translation": "To do To-do list"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TransmissionMarechalat": {
+    "source": "Transmission au Marechalat",
+    "translation": "Forwarded to the Marshal’s Office"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TransmissionOfInstrumentSignature": {
+    "source": "Transmission des instruments de signature",
+    "translation": "Transmission of the instruments of signature"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TransmissionOfSignedInstrument": {
+    "source": "Transmission du document signé",
+    "translation": "Submission of the signed document"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TransmissionTaskAtSCL": {
+    "source": "Tâche de transmission du SCL",
+    "translation": "SCL transmission task"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TransmissionType": {
+    "source": "Type de transmission",
+    "translation": "Type of transmission"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Transposition": {
+    "source": "Transposition Evénement qui décrit l'ensemble du processus de transposition d'une directive, y compris les procédures pour non conformité et les actions liées",
+    "translation": "Transposition: An event describing the entire process of transposing a directive, including procedures for non-compliance and related actions"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TranspositionAction": {
+    "source": "Action d'une transposition Partie du processus de transposition, TranspositionAction peut décrire la phase de négociation, la transposition initiale, les travaux de transposition lié à des procédures pour non conformité",
+    "translation": "Transposition action: Part of the transposition process; TranspositionAction may describe the negotiation phase, the initial transposition, or transposition work relating to non-compliance procedures"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TranspositionCompletionStatus": {
+    "source": "Statut d'avancement de la transposition Statuts de transposition d'une directive.",
+    "translation": "Progress status of transposition: Transposition statuses of a directive."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TranspositionTask": {
+    "source": "Tâche de transposition",
+    "translation": "Transposition task"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyAccessionType": {
+    "source": "Type d'accès au traité",
+    "translation": "Type of access to the treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyDocument": {
+    "source": "Traité sous la forme d'un document",
+    "translation": "Presented in the form of a document"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyDomain": {
+    "source": "Domaine du traité",
+    "translation": "Scope of the Treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyNegociation": {
+    "source": "Négociation du traité",
+    "translation": "Negotiation of the treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyProcess": {
+    "source": "Processus pour un traité Processus de mise en place d'un traité",
+    "translation": "Process for a treaty Process for establishing a treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyRatification": {
+    "source": "Ratification d'un traité Une occurrence de cette classe par pays qui ratifie le traité",
+    "translation": "Ratification of a treaty: One instance of this class per country that ratifies the treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatySignature": {
+    "source": "Signature du traité Signature du traité",
+    "translation": "Signing of the treaty Signing of the treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatySubjectTheme": {
+    "source": "Sujet thématique d'un traité",
+    "translation": "Thematic subject of a treatise"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#TreatyType": {
+    "source": "Type de traité",
+    "translation": "Type of treaty"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#UserFormat": {
+    "source": "Format utilisateur Formats de publication, d'un point de vue utilisateurs.",
+    "translation": "User format: Publication formats, from a user’s perspective."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Volume": {
+    "source": "Volume",
+    "translation": "Volume"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#VolumeSerial": {
+    "source": "Série des volumes",
+    "translation": "Series of volumes"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#VoteLegalBase": {
+    "source": "Base légale du vote",
+    "translation": "Legal basis for the vote"
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#Work": {
+    "source": "Oeuvre Notion englobant tous les documents.",
+    "translation": "Work: A term encompassing all documents."
+  },
+  "http://data.legilux.public.lu/resource/ontology/jolux#WorkAtOj": {
+    "source": "Oeuvre publié par un journal officiel",
+    "translation": "Work published by an official journal"
+  }
+}

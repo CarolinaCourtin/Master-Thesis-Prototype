@@ -555,6 +555,117 @@
     ]
   },
   {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Agent",
+    "name": "agent",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 46.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 35.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 30.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 26.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 19.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 19.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 19.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 14.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 11.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 9.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 0.0
+      }
+    ]
+  },
+  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#AgentType",
     "name": "agent type",
     "candidates": [
@@ -1221,6 +1332,117 @@
     ]
   },
   {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#CodeAbstract",
+    "name": "code abstract",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 46.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 41.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 37.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 32.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 30.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 27.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 27.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 20.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 17.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 11.8
+      }
+    ]
+  },
+  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Collection",
     "name": "collection",
     "candidates": [
@@ -1328,6 +1550,117 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
         "candidate_name": "administrative area",
         "score": 13.8
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#CollectionAbstract",
+    "name": "collection abstract",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 42.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 38.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 37.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 35.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 34.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 32.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 31.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 30.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 30.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 26.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 21.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 8.7
       }
     ]
   },
@@ -1661,6 +1994,117 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
         "candidate_name": "work",
         "score": 13.3
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#ComplexWork",
+    "name": "complex work",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 66.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 34.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 30.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 26.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 26.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 25.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 21.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 21.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 16.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 11.8
       }
     ]
   },
@@ -3108,117 +3552,6 @@
     ]
   },
   {
-    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Decision",
-    "name": "decision",
-    "candidates": [
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
-        "candidate_name": "version",
-        "score": 66.7
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
-        "candidate_name": "person",
-        "score": 57.1
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
-        "candidate_name": "expression",
-        "score": 55.6
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
-        "candidate_name": "subdivision type",
-        "score": 50.0
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
-        "candidate_name": "work subdivision",
-        "score": 50.0
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
-        "candidate_name": "manifestation",
-        "score": 47.6
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
-        "candidate_name": "legal expression",
-        "score": 41.7
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
-        "candidate_name": "legal resource subdivision",
-        "score": 41.2
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
-        "candidate_name": "organization",
-        "score": 40.0
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
-        "candidate_name": "in force",
-        "score": 37.5
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
-        "candidate_name": "agent",
-        "score": 30.8
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
-        "candidate_name": "administrative area",
-        "score": 29.6
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
-        "candidate_name": "resource type",
-        "score": 28.6
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
-        "candidate_name": "legal resource",
-        "score": 27.3
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
-        "candidate_name": "work type",
-        "score": 23.5
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
-        "candidate_name": "complex work",
-        "score": 20.0
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
-        "candidate_name": "work",
-        "score": 16.7
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
-        "candidate_name": "format",
-        "score": 14.3
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
-        "candidate_name": "language",
-        "score": 12.5
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
-        "candidate_name": "format type",
-        "score": 10.5
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
-        "candidate_name": "legal value",
-        "score": 10.5
-      }
-    ]
-  },
-  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Document",
     "name": "document",
     "candidates": [
@@ -4103,6 +4436,228 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
         "candidate_name": "work",
         "score": 10.3
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftExpression",
+    "name": "draft expression",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 76.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 52.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 48.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 47.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 45.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 44.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 42.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 41.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 32.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 31.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 31.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 27.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 21.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 16.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 10.0
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#DraftExpressionAbstract",
+    "name": "draft expression abstract",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 76.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 45.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 43.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 42.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 38.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 37.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 37.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 36.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 32.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 30.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 30.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 29.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 29.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 21.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 19.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 18.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 6.9
       }
     ]
   },
@@ -6327,6 +6882,117 @@
     ]
   },
   {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EnforcementStatus",
+    "name": "enforcement status",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 48.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 46.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 45.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 45.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 40.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 35.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 35.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 32.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 31.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 27.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 26.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 26.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 18.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 17.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 15.4
+      }
+    ]
+  },
+  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#EntryIntoForce",
     "name": "entry into force",
     "candidates": [
@@ -7544,6 +8210,117 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
         "candidate_name": "work",
         "score": 11.8
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Expression",
+    "name": "expression",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 70.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 62.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 44.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 44.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 43.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 41.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 34.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 26.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 20.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 19.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 19.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 14.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 12.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 11.1
       }
     ]
   },
@@ -10767,6 +11544,117 @@
     ]
   },
   {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Language",
+    "name": "language",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 46.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 42.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 30.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 29.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 19.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 16.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 14.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 14.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 13.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 12.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 11.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 11.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 8.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 0.0
+      }
+    ]
+  },
+  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalAnalysis",
     "name": "legal analysis",
     "candidates": [
@@ -11207,6 +12095,339 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
         "candidate_name": "agent",
         "score": 13.3
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResource",
+    "name": "legal resource",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 76.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 66.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 64.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 41.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 38.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 34.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 30.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 29.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 23.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 20.0
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceAbstract",
+    "name": "legal resource abstract",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 76.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 75.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 62.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 51.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 47.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 34.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 31.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 30.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 29.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 27.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 26.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 25.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 25.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 25.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 22.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 21.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 20.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 20.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 14.8
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceDocumentType",
+    "name": "legal resource document type",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 70.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 62.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 61.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 53.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 35.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 34.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 27.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 26.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 24.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 22.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 18.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 12.5
       }
     ]
   },
@@ -13098,6 +14319,117 @@
     ]
   },
   {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Manifestation",
+    "name": "manifestation",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 64.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 43.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 42.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 38.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 34.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 34.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 34.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 30.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 29.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 23.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 18.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 16.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 11.8
+      }
+    ]
+  },
+  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#MediaType",
     "name": "media type",
     "candidates": [
@@ -13316,6 +14648,228 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
         "candidate_name": "language",
         "score": 11.1
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Memorial",
+    "name": "memorial",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 42.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 41.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 37.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 35.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 29.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 16.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 15.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 12.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 8.3
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#MemorialSerial",
+    "name": "memorial serial",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 46.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 45.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 41.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 37.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 35.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 35.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 34.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 34.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 32.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 29.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 19.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 19.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 17.4
       }
     ]
   },
@@ -16317,6 +17871,228 @@
     ]
   },
   {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationExpressionInput",
+    "name": "publication expression input",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 76.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 48.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 39.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 36.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 34.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 34.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 31.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 29.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 29.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 27.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 21.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 20.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 18.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 17.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 16.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 15.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 6.2
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationExpressionOutput",
+    "name": "publication expression output",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 76.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 47.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 39.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 38.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 35.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 32.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 31.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 27.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 21.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 19.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 17.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 17.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 16.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 15.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 6.1
+      }
+    ]
+  },
+  {
     "uri": "http://data.legilux.public.lu/resource/ontology/jolux#PublicationFolder",
     "name": "publication folder",
     "candidates": [
@@ -18977,6 +20753,117 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
         "candidate_name": "work",
         "score": 0.0
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#StatusVersion",
+    "name": "status version",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 51.9
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 50.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 46.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 46.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 42.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 38.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 35.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 32.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 32.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 29.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 26.1
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 15.4
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 11.1
       }
     ]
   },
@@ -22422,63 +24309,93 @@
     ]
   },
   {
-    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Vote",
-    "name": "vote",
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#VolumeSerial",
+    "name": "volume serial",
     "candidates": [
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
-        "candidate_name": "format",
-        "score": 40.0
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 66.7
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
-        "candidate_name": "format type",
-        "score": 40.0
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 51.9
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
-        "candidate_name": "subdivision type",
-        "score": 40.0
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 41.4
       },
       {
         "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
         "candidate_name": "version",
-        "score": 36.4
+        "score": 40.0
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
-        "candidate_name": "resource type",
-        "score": 35.3
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 35.9
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
-        "candidate_name": "in force",
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 34.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 34.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
         "score": 33.3
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
-        "candidate_name": "work type",
-        "score": 30.8
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
-        "candidate_name": "legal value",
-        "score": 26.7
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
-        "candidate_name": "complex work",
-        "score": 25.0
       },
       {
         "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
         "candidate_name": "organization",
-        "score": 25.0
+        "score": 32.0
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
-        "candidate_name": "work",
-        "score": 25.0
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 31.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 31.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 30.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 28.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 27.6
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 27.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 24.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 23.1
       },
       {
         "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
@@ -22486,48 +24403,18 @@
         "score": 22.2
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
-        "candidate_name": "legal resource",
-        "score": 22.2
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 21.1
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
-        "candidate_name": "legal expression",
-        "score": 20.0
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 19.0
       },
       {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
-        "candidate_name": "person",
-        "score": 20.0
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
-        "candidate_name": "work subdivision",
-        "score": 20.0
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
-        "candidate_name": "administrative area",
-        "score": 17.4
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
-        "candidate_name": "language",
-        "score": 16.7
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
-        "candidate_name": "expression",
-        "score": 14.3
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
-        "candidate_name": "legal resource subdivision",
-        "score": 13.3
-      },
-      {
-        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
-        "candidate_name": "manifestation",
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
         "score": 11.8
       }
     ]
@@ -22640,6 +24527,117 @@
         "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
         "candidate_name": "work",
         "score": 10.5
+      }
+    ]
+  },
+  {
+    "uri": "http://data.legilux.public.lu/resource/ontology/jolux#Work",
+    "name": "work",
+    "candidates": [
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+        "candidate_name": "complex work",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+        "candidate_name": "work",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+        "candidate_name": "work subdivision",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+        "candidate_name": "work type",
+        "score": 100.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+        "candidate_name": "format",
+        "score": 40.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+        "candidate_name": "in force",
+        "score": 33.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+        "candidate_name": "format type",
+        "score": 26.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+        "candidate_name": "organization",
+        "score": 25.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+        "candidate_name": "resource type",
+        "score": 23.5
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+        "candidate_name": "legal resource",
+        "score": 22.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+        "candidate_name": "person",
+        "score": 20.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+        "candidate_name": "version",
+        "score": 18.2
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+        "candidate_name": "expression",
+        "score": 14.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+        "candidate_name": "legal resource subdivision",
+        "score": 13.3
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+        "candidate_name": "manifestation",
+        "score": 11.8
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+        "candidate_name": "legal expression",
+        "score": 10.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+        "candidate_name": "subdivision type",
+        "score": 10.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+        "candidate_name": "administrative area",
+        "score": 8.7
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+        "candidate_name": "agent",
+        "score": 0.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+        "candidate_name": "language",
+        "score": 0.0
+      },
+      {
+        "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+        "candidate_name": "legal value",
+        "score": 0.0
       }
     ]
   },

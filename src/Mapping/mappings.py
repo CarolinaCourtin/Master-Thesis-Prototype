@@ -11,6 +11,7 @@ from rapidfuzz import process, fuzz
 import nltk
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
+nltk.download('stopwords')
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -29,7 +30,10 @@ def load_resources(json_file):
         data = json.load(f)
 
     def to_text(e):
-        return " ".join(x for x in (e["name"], e["label"], e["comment"]) if x)
+        text = " ".join(x for x in (e["label"], e["comment"]) if x)
+        if text == "":
+            return e["name"]       # no label and no comment : we use the name instead
+        return text
 
     class_names  = {e["uri"]: e["name"]  for e in data["classes"]}
     class_texts  = {e["uri"]: to_text(e) for e in data["classes"]}
@@ -40,7 +44,6 @@ def load_resources(json_file):
 
 def tokenise(text):
 
-    nltk.download('stopwords')
     stemmer = PorterStemmer()
     stop_words = set(stopwords.words('english'))
 
@@ -67,11 +70,11 @@ def translate(texts, cache_file, batch_size=50):
     # List of resources not translated yet (to avoid too many requests)
     todo = []                            
     for uri in texts:                   
-        if uri not in cache:             
+        if uri not in cache or cache[uri]["source"] != texts[uri]:
             todo.append(uri)
 
     # Sends translations texts as batches of 50 (uses identifiers)
-    for start in tqdm(range(0, len(todo), batch_size), desc=cache_file, unit="batch"):
+    for start in tqdm(range(0, len(todo), batch_size), desc=Path(cache_file).name, unit="batch"):
 
         # Take the URIs of this batch, e.g. todo[0:50], then todo[50:100], ...
         batch_uris = todo[start:start + batch_size]
@@ -84,8 +87,10 @@ def translate(texts, cache_file, batch_size=50):
 
         for position in range(len(batch_uris)):
             uri = batch_uris[position]
-            english_text = results[position].text   
-            cache[uri] = english_text
+            cache[uri] = {
+                "source": texts[uri],                 # French text that was translated
+                "translation": results[position].text,
+            }
 
         with open(cache_path, "w", encoding="utf-8") as f:
             json.dump(cache, f, indent=2, ensure_ascii=False)
@@ -94,7 +99,7 @@ def translate(texts, cache_file, batch_size=50):
     translated = {}
     for uri, french_text in texts.items():
         if uri in cache:
-            translated[uri] = cache[uri]         
+            translated[uri] = cache[uri]["translation"]       
         else:
             translated[uri] = french_text        # fallback
 
