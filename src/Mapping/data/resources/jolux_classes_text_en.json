@@ -208,5 +208,20 @@
   "http://data.legilux.public.lu/resource/ontology/jolux#Vote": "vote",
   "http://data.legilux.public.lu/resource/ontology/jolux#VoteLegalBase": "legal basis for the vote",
   "http://data.legilux.public.lu/resource/ontology/jolux#WorkAtOj": "work at oj Work published in an official journal",
-  "http://data.legilux.public.lu/resource/ontology/jolux#MediaType": "media type Media type List of file formats (technical)."
+  "http://data.legilux.public.lu/resource/ontology/jolux#MediaType": "media type Media type List of file formats (technical).",
+  "http://data.legilux.public.lu/resource/ontology/jolux#Agent": "agent Agents (individuals and organisations) involved in the management of legal resources.",
+  "http://data.legilux.public.lu/resource/ontology/jolux#ComplexWork": "complex work A complex body of work A set of legal resources linked together for functional reasons, for example the different versions of a consolidated text or the different issues of a collection of statutes.",
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftExpression": "draft expression Represents the text of a draft bill (DraftDocument)",
+  "http://data.legilux.public.lu/resource/ontology/jolux#DraftExpressionAbstract": "draft expression abstract",
+  "http://data.legilux.public.lu/resource/ontology/jolux#EnforcementStatus": "enforcement status: Status of enforcement; Status of enforcement of legal remedies.",
+  "http://data.legilux.public.lu/resource/ontology/jolux#Expression": "expression Expression",
+  "http://data.legilux.public.lu/resource/ontology/jolux#Language": "language Language Languages used for drafting legal texts.",
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResource": "legal resource Legal resource",
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceDocumentType": "legal resource document type Type of legal document",
+  "http://data.legilux.public.lu/resource/ontology/jolux#Manifestation": "demonstration Demonstration",
+  "http://data.legilux.public.lu/resource/ontology/jolux#Memorial": "memorial Memorial Individual publications from the memorials.",
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationExpressionInput": "publication expression input Incoming expression from a publication folder",
+  "http://data.legilux.public.lu/resource/ontology/jolux#PublicationExpressionOutput": "publication expression output: Expression output from a publication folder",
+  "http://data.legilux.public.lu/resource/ontology/jolux#StatusVersion": "version status Version status Legal values for document formats.",
+  "http://data.legilux.public.lu/resource/ontology/jolux#Work": "work Work A term encompassing all documents."
 }

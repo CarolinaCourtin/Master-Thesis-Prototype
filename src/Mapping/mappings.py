@@ -17,23 +17,14 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 from sentence_transformers import SentenceTransformer
 
-
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
 CURRENT_FOLDER = Path(__file__).resolve().parents[0]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
-load_dotenv(PROJECT_ROOT / ".env")  
-api_key = os.environ.get("DEEPL_API_KEY")
-translator = deepl.Translator(api_key) 
-
-nltk.download('stopwords')
-stemmer = PorterStemmer()
-stop_words = set(stopwords.words('english'))
-
-model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2") 
 
 """ UTILS """
 
 def load_resources(json_file):
+    
     with open(CURRENT_FOLDER / "data" / "resources" / json_file, encoding="utf-8") as f:
         data = json.load(f)
 
@@ -49,12 +40,20 @@ def load_resources(json_file):
 
 def tokenise(text):
 
+    nltk.download('stopwords')
+    stemmer = PorterStemmer()
+    stop_words = set(stopwords.words('english'))
+
     tokens = re.findall(r"[a-z0-9]+", text.lower())                 # lowercase + split, drops punctuation
     tokens = [t for t in tokens if t not in stop_words]             # remove stop words
     tokens = [stemmer.stem(t) for t in tokens]                      # stemming
     return " ".join(tokens)  
 
 def translate(texts, cache_file, batch_size=50):
+
+    load_dotenv(PROJECT_ROOT / ".env")  
+    api_key = os.environ.get("DEEPL_API_KEY")
+    translator = deepl.Translator(api_key) 
 
     # Load cache of translations
     cache_path = CURRENT_FOLDER / "data" / "resources" / cache_file
@@ -191,36 +190,3 @@ def sentence_embedding_mapping(vocab_1, vocab_2, results_file, model, limit, cut
         json.dump(results, f, indent=2, ensure_ascii=False)
 
     return results
-
-
-# Loading the CDM, JOLUX and ELI resources from the JSON files
-eli_classes, eli_classes_text, eli_properties, eli_properties_text = load_resources("eli_ressources.json")
-cdm_classes, cdm_classes_text, cdm_properties, cdm_properties_text = load_resources("cdm_ressources.json")
-jolux_classes, jolux_classes_text, jolux_properties, jolux_properties_text = load_resources("jolux_missing_alignments.json")
-
-
-# Translation of the JOLUX details in English to use them in TF-IDF and LLM
-jolux_classes_text_en = translate(jolux_classes_text, "jolux_classes_text_en.json")
-jolux_properties_text_en = translate(jolux_properties_text, "jolux_properties_text_en.json")
-
-
-# --- mapping score between CDM and ELI resources ---
-fuzzy_mapping(cdm_classes, eli_classes, "cdm_eli_classes_token_set_matching_results.json", method=fuzz.token_set_ratio, limit=None, cutoff=None)
-fuzzy_mapping(cdm_properties, eli_properties, "cdm_eli_properties_token_set_matching_results.json", method=fuzz.token_set_ratio, limit=None, cutoff=None)
-
-tf_idf_mapping(cdm_classes_text, eli_classes_text, results_file="cdm_eli_classes_tfidf_matching_results.json", limit=None, cutoff=None)
-tf_idf_mapping(cdm_properties_text, eli_properties_text, results_file="cdm_eli_properties_tfidf_matching_results.json", limit=None, cutoff=None)
- 
-sentence_embedding_mapping(cdm_classes_text, eli_classes_text,"cdm_eli_classes_embedding_matching_results.json", model=model, limit=None, cutoff=None)
-sentence_embedding_mapping(cdm_properties_text, eli_properties_text,"cdm_eli_properties_embedding_matching_results.json", model=model, limit=None, cutoff=None)
-
-
-# --- mapping scores between JOLUX and ELI resources ---
-fuzzy_mapping(jolux_classes, eli_classes, "jolux_eli_classes_token_set_matching_results.json", method=fuzz.token_set_ratio, limit=None, cutoff=None)
-fuzzy_mapping(jolux_properties, eli_properties, "jolux_eli_properties_token_set_matching_results.json", method=fuzz.token_set_ratio, limit=None, cutoff=None)
-
-tf_idf_mapping(jolux_classes_text_en, eli_classes_text, results_file="jolux_eli_classes_tfidf_matching_results.json", limit=None, cutoff=None)
-tf_idf_mapping(jolux_properties_text_en, eli_properties_text, results_file="jolux_eli_properties_tfidf_matching_results.json", limit=None, cutoff=None)
- 
-sentence_embedding_mapping(jolux_classes_text_en, eli_classes_text,"jolux_eli_classes_embedding_matching_results.json", model=model, limit=None, cutoff=None)
-sentence_embedding_mapping(jolux_properties_text_en, eli_properties_text,"jolux_eli_properties_embedding_matching_results.json", model=model, limit=None, cutoff=None)

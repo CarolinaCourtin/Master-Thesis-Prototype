@@ -17,8 +17,12 @@ CDM_RDF = CDM_DATA_DIR / "cdm.rdf"
 ELI_DATA_DIR = PROJECT_ROOT / "data" / "ELI-release"
 ELI_OWL = ELI_DATA_DIR / "eli.owl"
 
+JOLUX_DATA_DIR = PROJECT_ROOT / "data" / "Fedlex"
+JOLUX_TTL = JOLUX_DATA_DIR / "rdf" / "jolux-ontology-owl" / "jolux.ttl"
+
 CDM = Namespace("http://publications.europa.eu/ontology/cdm#")
 ELI = Namespace("http://data.europa.eu/eli/ontology#")
+JOLUX = Namespace("http://data.legilux.public.lu/resource/ontology/jolux#")
 
 
 def prep_resources(onto_file, format, namespace, results_output_file):
@@ -116,6 +120,8 @@ def prep_resources(onto_file, format, namespace, results_output_file):
     return classes_clean, properties_clean, classes_text, properties_text
 
 
-
+'''
 cdm_classes, cdm_properties, cdm_classes_text, cdm_properties_text = prep_resources(onto_file=CDM_RDF, format="xml", namespace=CDM, results_output_file="cdm_ressources.json")
 eli_classes, eli_properties, eli_classes_text, eli_properties_text = prep_resources(onto_file=ELI_OWL, format="xml", namespace=ELI, results_output_file="eli_ressources.json")
+jolux_classes, jolux_properties, jolux_classes_text, jolux_properties_text = prep_resources(onto_file=JOLUX_TTL, format="turtle", namespace=JOLUX, results_output_file="jolux_ressources.json")
+'''

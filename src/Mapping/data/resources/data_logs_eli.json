@@ -1,0 +1,34 @@
+{
+    "classes": {
+        "duplicate": [
+            {
+                "uri": "http://data.europa.eu/eli/ontology#WorkType",
+                "name": "work type",
+                "label": "Formally defined as the set of skos:Concept in concept scheme eli:WorkTypeTable",
+                "comment": null
+            },
+            {
+                "uri": "http://data.europa.eu/eli/ontology#WorkType",
+                "name": "work type",
+                "label": "Work Type",
+                "comment": null
+            }
+        ],
+        "missing_label": [],
+        "missing_comment": [
+            {
+                "uri": "http://data.europa.eu/eli/ontology#WorkType",
+                "name": "work type",
+                "label": "Formally defined as the set of skos:Concept in concept scheme eli:WorkTypeTable",
+                "comment": null
+            }
+        ],
+        "missing_both": []
+    },
+    "properties": {
+        "duplicate": [],
+        "missing_label": [],
+        "missing_comment": [],
+        "missing_both": []
+    }
+}

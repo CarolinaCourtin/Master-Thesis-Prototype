@@ -34,11 +34,6 @@ def load_eli_details():
 
     return details
 
-
-# Loaded once, used by every call below
-ELI_DETAILS = load_eli_details()
-
-
 def filter_mapping_file(input_file, output_file, limit, cutoff):
     """
     Reads a full mapping scores file (all pairs), keeps for each element only the
@@ -46,6 +41,9 @@ def filter_mapping_file(input_file, output_file, limit, cutoff):
     label and comment of each kept candidate, and saves the result in the same
     JSON format.
     """
+
+    # Loaded once, used by every call below
+    ELI_DETAILS = load_eli_details()
 
     with open(SCORES_FOLDER / input_file, encoding="utf-8") as f:
         results = json.load(f)
