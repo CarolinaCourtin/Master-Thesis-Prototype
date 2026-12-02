@@ -12,7 +12,7 @@ RESOURCES = CURRENT_FOLDER / "data" / "resources"
 CLEANED_DATASETS = RESOURCES / "cleaned_datasets"
 
 (RESOURCES / "translations").mkdir(exist_ok=True)
-RESULTS_FOLDER = "rule_translated"
+RESULTS_FOLDER = "JOLUX_ELI" / "rule_translated"
 (CURRENT_FOLDER / "data" / "mapping_scores" / RESULTS_FOLDER).mkdir(exist_ok=True)
 
 ELI_DATASET = CLEANED_DATASETS / "eli_clean.json"
