@@ -262,7 +262,7 @@ def plot_metric_bars(table, metric, metric_label, element_type, mode, output_fil
     ax.set_ylabel(metric_label)
 
 
-    if metric == "median_rank":
+    if metric in ("median_rank", "mean_rank"):
         highest = 0
         for line in table:
             if line["median_rank"] > highest:
@@ -330,6 +330,8 @@ for element_type in TYPES:
                          EVALUATION / "plots" / f"map_{element_type}_{mode}.png")
         plot_metric_bars(table, "median_rank", "Median rank", element_type, mode,
                          EVALUATION / "plots" / f"median_rank_{element_type}_{mode}.png")
+        plot_metric_bars(table, "mean_rank", "Mean rank", element_type, mode,
+                 EVALUATION / "plots" / f"mean_rank_{element_type}_{mode}.png")
 
 # save the table
 columns = list(table[0].keys())
