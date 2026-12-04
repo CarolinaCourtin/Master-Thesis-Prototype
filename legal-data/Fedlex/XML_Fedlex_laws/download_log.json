@@ -76,11 +76,6 @@
     "oc": "https://fedlex.data.admin.ch/eli/oc/1993/1798_1798_1798",
     "french_files_available": []
   },
-  "cp": {
-    "status": "no french XML found",
-    "oc": "https://fedlex.data.admin.ch/eli/oc/54/757_781_799",
-    "french_files_available": []
-  },
   "osi": {
     "status": "downloaded",
     "oc": "https://fedlex.data.admin.ch/eli/oc/2023/735",
