@@ -4,22 +4,23 @@ from pathlib import Path
 from rdflib import Graph, URIRef, Literal, BNode, Namespace
 from SPARQLWrapper import SPARQLWrapper, JSON
 
-ENDPOINT = "https://publications.europa.eu/webapi/rdf/sparql"
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-EURLEX_DATA_DIR = PROJECT_ROOT / "data" / "EUR_Lex"
+CURRENT_FOLDER = Path(__file__).resolve().parents[0]
 
-RAW_DIR = EURLEX_DATA_DIR / "raw"
-RDF_DIR = EURLEX_DATA_DIR / "rdf"
-RAW_DIR.mkdir(parents=True, exist_ok=True)
-RDF_DIR.mkdir(parents=True, exist_ok=True)
+JSON_FOLDER = CURRENT_FOLDER / "json"
+TTL_FOLDER = CURRENT_FOLDER / "ttl"
 
-LAWS_JSON = RAW_DIR / "eurlex_laws.json"
-BASE_EURLEX_TTL = RDF_DIR / "eurlex_base_data.ttl"
-BASE_EURLEX_LOG = RAW_DIR / "eurlex_base_data_log.json"
+JSON_FOLDER.mkdir(parents=True, exist_ok=True)
+TTL_FOLDER.mkdir(parents=True, exist_ok=True)
+
+LAWS_JSON = JSON_FOLDER / "eurlex_laws.json"
+BASE_EURLEX_TTL = TTL_FOLDER / "eurlex_base_data.ttl"
+BASE_EURLEX_LOG = JSON_FOLDER / "eurlex_base_data_log.json"
 
 CDM = Namespace("http://publications.europa.eu/ontology/cdm#")
 LANGUAGE_URI = "http://publications.europa.eu/resource/authority/language/"
+
+ENDPOINT = "https://publications.europa.eu/webapi/rdf/sparql"
 
 # The endpoint never returns more than a fixed number of rows per query,
 # so large results are fetched page by page until everything has been retrieved

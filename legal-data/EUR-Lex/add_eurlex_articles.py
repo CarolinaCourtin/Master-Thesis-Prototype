@@ -15,20 +15,23 @@ from rdflib.namespace import RDF, SKOS
 #  For the old acts without Formex, the HTML version is used instead.
 #  The result (base data + articles) is saved in a separate TTL file.
 
+CURRENT_FOLDER = Path(__file__).resolve().parents[0]
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-EURLEX_DATA_DIR = PROJECT_ROOT / "data" / "EUR_Lex"
-
-RAW_DIR = EURLEX_DATA_DIR / "raw"
-XML_DIR = RAW_DIR / "XML_Eurlex_laws"
-RDF_DIR = EURLEX_DATA_DIR / "rdf"
+XML_DIR = CURRENT_FOLDER / "XML_Eurlex_laws"
 XML_DIR.mkdir(parents=True, exist_ok=True)
-RDF_DIR.mkdir(parents=True, exist_ok=True)
 
-LAWS_JSON = RAW_DIR / "eurlex_laws.json"
+JSON_FOLDER = CURRENT_FOLDER / "json"
+TTL_FOLDER = CURRENT_FOLDER / "ttl"
+
+JSON_FOLDER.mkdir(parents=True, exist_ok=True)
+TTL_FOLDER.mkdir(parents=True, exist_ok=True)
+
+LAWS_JSON = JSON_FOLDER / "eurlex_laws.json"
+BASE_EURLEX_TTL = TTL_FOLDER / "eurlex_base_data.ttl"
+BASE_EURLEX_LOG = JSON_FOLDER / "eurlex_base_data_log.json"
+
 ARTICLES_LOG = XML_DIR / "articles_log.json"
-BASE_EURLEX_TTL = RDF_DIR / "eurlex_base_data.ttl"
-ENRICHED_EURLEX_TTL = RDF_DIR / "eurlex_data_enriched_articles.ttl"
+ENRICHED_EURLEX_TTL = TTL_FOLDER / "eurlex_data_enriched_articles.ttl"
 
 CDM = Namespace("http://publications.europa.eu/ontology/cdm#")
 ELI = Namespace("http://data.europa.eu/eli/ontology#")

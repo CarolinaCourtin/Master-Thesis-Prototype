@@ -15,14 +15,20 @@ from SPARQLWrapper import SPARQLWrapper, JSON
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-FEDLEX_DATA_DIR = PROJECT_ROOT / "data" / "Fedlex"
+CURRENT_FOLDER = Path(__file__).resolve().parents[0]
 
-LAWS_JSON = FEDLEX_DATA_DIR / "raw" / "fedlex_laws.json"
-XML_LAWS_DIR = FEDLEX_DATA_DIR / "raw" / "XML_Fedlex_laws"
+JSON_FOLDER = CURRENT_FOLDER / "json"
+TTL_FOLDER = CURRENT_FOLDER / "ttl"
+
+JSON_FOLDER.mkdir(parents=True, exist_ok=True)
+TTL_FOLDER.mkdir(parents=True, exist_ok=True)
+
+LAWS_JSON = JSON_FOLDER / "fedlex_laws.json"
+XML_LAWS_DIR = CURRENT_FOLDER / "XML_Fedlex_laws"
 XML_LOG_JSON = XML_LAWS_DIR / "download_log.json"
 
-BASE_FEDLEX_TTL = FEDLEX_DATA_DIR / "rdf" / "fedlex_base_data.ttl"
-ENRICHED_FEDLEX_TTL = FEDLEX_DATA_DIR / "rdf" / "fedlex_data_enriched_articles.ttl"
+BASE_FEDLEX_TTL = TTL_FOLDER / "fedlex_base_data.ttl"
+ENRICHED_FEDLEX_TTL = TTL_FOLDER / "fedlex_data_enriched_articles.ttl"
 
 XML_LAWS_DIR.mkdir(parents=True, exist_ok=True)
 

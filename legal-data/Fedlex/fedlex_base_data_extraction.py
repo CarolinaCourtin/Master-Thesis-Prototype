@@ -5,16 +5,17 @@ from rdflib import Graph, URIRef, Namespace
 from SPARQLWrapper import SPARQLWrapper, JSON
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-FEDLEX_DATA_DIR = PROJECT_ROOT / "data" / "Fedlex"
+CURRENT_FOLDER = Path(__file__).resolve().parents[0]
 
-RAW_DIR = FEDLEX_DATA_DIR / "raw"
-RDF_DIR = FEDLEX_DATA_DIR / "rdf"
-RAW_DIR.mkdir(parents=True, exist_ok=True)
-RDF_DIR.mkdir(parents=True, exist_ok=True)
+JSON_FOLDER = CURRENT_FOLDER / "json"
+TTL_FOLDER = CURRENT_FOLDER / "ttl"
 
-LAWS_JSON = RAW_DIR / "fedlex_laws.json"
-CONSOLIDATIONS_JSON = RAW_DIR / "fedlex_consolidations.json"
-BASE_FEDLEX_TTL = RDF_DIR / "fedlex_base_data.ttl"
+JSON_FOLDER.mkdir(parents=True, exist_ok=True)
+TTL_FOLDER.mkdir(parents=True, exist_ok=True)
+
+LAWS_JSON = JSON_FOLDER / "fedlex_laws.json"
+CONSOLIDATIONS_JSON = JSON_FOLDER/ "fedlex_consolidations.json"
+BASE_FEDLEX_TTL = TTL_FOLDER / "fedlex_base_data.ttl"
 
 ENDPOINT = "https://fedlex.data.admin.ch/sparqlendpoint"
 JOLUX = Namespace("http://data.legilux.public.lu/resource/ontology/jolux#")
