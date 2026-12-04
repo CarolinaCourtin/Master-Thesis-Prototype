@@ -250,6 +250,28 @@
     ]
   },
   {
+    "law_title": "Ordonnance du 8 novembre 2023 sur la sécurité de l’information dans l’administration fédérale et l’armée (Ordonnance sur la sécurité de l’information, OSI)",
+    "taxonomy_entry": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40166",
+    "hierarchy": [
+      {
+        "level": "1",
+        "label": "État - Peuple - Autorités"
+      },
+      {
+        "level": "2",
+        "label": "Sécurité de la Confédération"
+      },
+      {
+        "level": "3",
+        "label": "Loi fédérale du 18 décembre 2020 sur la sécurité de l’information (Loi sur la sécurité de l’information, LSI)"
+      },
+      {
+        "level": "4",
+        "label": "Ordonnance du 8 novembre 2023 sur la sécurité de l’information dans l’administration fédérale et l’armée (Ordonnance sur la sécurité de l’information, OSI)"
+      }
+    ]
+  },
+  {
     "law_title": "Ordonnance du 7 mars 2025 sur la cybersécurité (OCyS)",
     "taxonomy_entry": "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40306",
     "hierarchy": [

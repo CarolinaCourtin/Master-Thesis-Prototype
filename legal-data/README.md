@@ -54,7 +54,8 @@ Input `Fedlex/json/fedlex_laws.json` : hand-picked laws, each with its OC (origi
 | `lscpt` | Loi sur la surveillance de la correspondance | 780.1 |
 | `lcd` | Loi contre la concurrence déloyale | 241 |
 | `lda` | Loi sur le droit d'auteur | 231.1 |
-| `cp` | Code pénal suisse | 311.0 |
+| `LeID` | Loi sur l'e-ID (FGA identifier only, no CC or OC) | - |
+| `osi` | Ordonnance sur la sécurité de l'information | 128.1 |
 
 ## EUR-Lex (EU law)
 
