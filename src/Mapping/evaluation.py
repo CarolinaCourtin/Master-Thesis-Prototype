@@ -14,6 +14,7 @@ EVALUATION.mkdir(exist_ok=True)
 (EVALUATION / "plots").mkdir(exist_ok=True)
 
 BENCHMARK = RESOURCES / "jolux_alignements_eli_annotated.csv"
+
 VERSIONS = ["complete_translated", "rule_translated"]
 
 METHODS = {

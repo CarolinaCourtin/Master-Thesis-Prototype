@@ -1,0 +1,730 @@
+{
+  "http://publications.europa.eu/ontology/cdm#item": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 37.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 35.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 27.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 23.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 23.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 30.8,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 30.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 26.7,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 26.1,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 25.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 38.6,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 34.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 33.0,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 32.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 31.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 44.4,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 42.6,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 35.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 35.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#expression": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 50.6,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 42.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 39.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 37.9,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+      "score": 30.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 70.6,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Person",
+      "score": 62.5,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+      "score": 44.4,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#manifestation_special-official-journal_part": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 45.0,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 40.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 38.9,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 34.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 31.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 45.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 37.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 36.4,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 33.9,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#official-journal-act": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 52.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 48.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 47.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 44.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 41.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 35.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 34.8,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 32.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+      "score": 31.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 31.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#work": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+      "score": 64.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 38.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 35.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 30.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+      "score": 28.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 40.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#manifestation": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 57.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 41.6,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 32.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 32.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 31.9,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 64.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 50.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 50.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 43.5,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#resource_legal": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 61.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 60.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 43.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+      "score": 41.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 38.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+      "score": 76.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 66.7,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 64.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#manifestation_official-journal-act": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 44.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 35.1,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 34.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 32.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 31.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 100.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 43.5,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 41.5,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 36.7,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 36.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#regulation_implementing": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 24.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 19.1,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 17.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 16.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 15.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 50.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 41.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 40.8,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 40.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 38.1,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#act_consolidated": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 46.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 37.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 37.1,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 35.0,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 29.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 37.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 35.7,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 34.5,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 34.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+      "score": 33.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#directive": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 40.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 38.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 31.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 25.3,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 25.2,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 50.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+      "score": 45.5,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 36.4,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+      "score": 35.3,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 34.8,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#legislation_secondary": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 38.6,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 37.8,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 34.9,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Language",
+      "score": 33.9,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 32.9,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 45.7,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 43.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 43.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 42.4,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 41.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://publications.europa.eu/ontology/cdm#regulation": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 26.1,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 22.4,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 20.5,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 20.1,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 17.7,
+      "method": "cdm_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 63.6,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 52.2,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 50.0,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 47.1,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+      "score": 44.4,
+      "method": "cdm_eli_classes_token_set_matching_results"
+    }
+  ]
+}

@@ -1,0 +1,1562 @@
+{
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceWasPublishedByPublicationProcess": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#licence",
+      "score": 58.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 58.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 54.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cites",
+      "score": 54.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 53.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in",
+      "score": 85.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 64.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 64.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#memorialName": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title",
+      "score": 29.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_annex",
+      "score": 26.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 23.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_alternative",
+      "score": 22.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_referred_to_by",
+      "score": 21.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 52.2,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#embodies",
+      "score": 47.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_derivative",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_short",
+      "score": 41.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#memorialPage": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 41.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#rights",
+      "score": 40.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 38.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 38.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 38.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 60.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#embodies",
+      "score": 47.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_derivative",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_short",
+      "score": 41.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#shortTitle": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_short",
+      "score": 73.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title",
+      "score": 50.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_alternative",
+      "score": 47.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_referred_to_by",
+      "score": 22.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#description",
+      "score": 22.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_short",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_alternative",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 46.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#consolidates",
+      "score": 43.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#sequenceInTheYearOfPublication": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 49.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 47.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 47.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in",
+      "score": 46.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 45.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_another_publication_of",
+      "score": 71.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 65.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 48.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in",
+      "score": 46.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#memorialYear": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 40.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 36.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 32.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 32.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_applicability",
+      "score": 32.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 60.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#embodies",
+      "score": 47.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_derivative",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_member",
+      "score": 43.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#uri_schema",
+      "score": 43.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#wasExemplifiedBy": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_exemplified_by",
+      "score": 51.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 40.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 40.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 36.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#amended_by",
+      "score": 31.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_exemplified_by",
+      "score": 91.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_embodied_by",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#applied_by",
+      "score": 57.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repealed_by",
+      "score": 55.2,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 51.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#basicAct": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#consolidated_by",
+      "score": 69.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#consolidates",
+      "score": 64.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#based_on",
+      "score": 48.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#changes",
+      "score": 45.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#basis_for",
+      "score": 42.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 48.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 47.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_about",
+      "score": 47.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#basis_for",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_annex",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#memorialNumber": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 24.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 21.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_annex",
+      "score": 17.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#description",
+      "score": 13.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#jurisdiction",
+      "score": 13.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_member",
+      "score": 48.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 48.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#uri_schema",
+      "score": 48.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 47.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#dateEndApplicability": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_applicability",
+      "score": 64.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 63.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 61.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_no_longer_in_force",
+      "score": 60.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 55.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_applicability",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 63.2,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 47.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_no_longer_in_force",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#numberOfPages": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 32.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 22.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 20.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#description",
+      "score": 19.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#publisher_agent",
+      "score": 19.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 53.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_member_of",
+      "score": 51.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_derivative_of",
+      "score": 51.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_part_of",
+      "score": 48.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceFamilyType": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 57.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#licence",
+      "score": 56.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 55.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 54.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 51.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 61.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 57.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 47.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 43.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionType": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 54.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 52.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 51.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#amends",
+      "score": 49.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repeals",
+      "score": 49.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 61.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 57.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 47.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#subdivisionIdentificationDetailOrder": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_part",
+      "score": 32.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 24.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#based_on",
+      "score": 22.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 20.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 20.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 41.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_no_longer_in_force",
+      "score": 41.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ensures_implementation_of",
+      "score": 40.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#wasExemplifiedByPrivate": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_exemplified_by",
+      "score": 51.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 42.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 41.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 39.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 35.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_exemplified_by",
+      "score": 90.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_embodied_by",
+      "score": 55.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_derivative",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 46.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#implemented_by",
+      "score": 45.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#isFollowingAct": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ensures_implementation_of",
+      "score": 38.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 38.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#changes",
+      "score": 37.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#amends",
+      "score": 36.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#refers_to",
+      "score": 36.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_no_longer_in_force",
+      "score": 51.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_another_publication_of",
+      "score": 48.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 45.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_derivative_of",
+      "score": 43.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#historicalLegalId": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 58.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 56.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 53.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 52.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 51.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#id_local",
+      "score": 51.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_short",
+      "score": 46.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_no_longer_in_force",
+      "score": 42.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceGenre": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#changes",
+      "score": 43.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#passed_by",
+      "score": 42.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 41.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#refers_to",
+      "score": 36.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#based_on",
+      "score": 36.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 46.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ensures_implementation_of",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repeals",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionDetailType": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 53.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repealed_by",
+      "score": 34.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 32.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repeals",
+      "score": 31.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_exemplified_by",
+      "score": 31.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 61.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 57.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 47.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionDetailId": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_part",
+      "score": 33.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#jurisdiction",
+      "score": 32.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 31.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#id_local",
+      "score": 30.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 28.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 45.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#version_date",
+      "score": 41.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 41.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionIsPartOf": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 44.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 42.3,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#amends",
+      "score": 42.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 41.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#jurisdiction",
+      "score": 40.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_part_of",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_part",
+      "score": 66.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourcePublicationCompleteness": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#related_to",
+      "score": 58.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#licence",
+      "score": 57.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 56.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 55.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 52.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 64.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_another_publication_of",
+      "score": 61.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ensures_implementation_of",
+      "score": 43.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#processType": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#commences",
+      "score": 27.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#commenced_by",
+      "score": 24.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#based_on",
+      "score": 21.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#corrected_by",
+      "score": 20.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 19.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 64.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 61.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 57.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#refers_to",
+      "score": 47.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#historicalTypeDocument": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 40.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 40.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 39.9,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 33.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 33.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 76.2,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 61.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 57.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 49.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#publicationProcessId": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 52.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in",
+      "score": 51.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#publishes",
+      "score": 49.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#publisher",
+      "score": 45.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#publisher_agent",
+      "score": 43.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 66.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_another_publication_of",
+      "score": 66.7,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_translation_of",
+      "score": 51.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_translation",
+      "score": 48.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#userFormat": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 67.0,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#media_type",
+      "score": 58.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in",
+      "score": 40.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_document",
+      "score": 36.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 35.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#format",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#published_in_format",
+      "score": 70.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#publisher_agent",
+      "score": 53.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#uri_schema",
+      "score": 47.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#title_short",
+      "score": 45.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionHasSubdivisionIdentificationDetail": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 45.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#id_local",
+      "score": 32.5,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repealed_by",
+      "score": 31.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repeals",
+      "score": 30.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_exemplified_by",
+      "score": 29.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 81.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#legal_value",
+      "score": 62.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_part",
+      "score": 54.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_annex",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_member",
+      "score": 46.2,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#manifestationNotToBePrinted": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_document",
+      "score": 17.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#licence",
+      "score": 16.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_another_publication",
+      "score": 16.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_publication",
+      "score": 15.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#publishes",
+      "score": 15.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_referred_to_by",
+      "score": 45.8,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#date_no_longer_in_force",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ensures_implementation_of",
+      "score": 42.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#countersigned_by",
+      "score": 42.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 42.6,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#workHasAnnex": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 41.4,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_annex",
+      "score": 40.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#amends",
+      "score": 33.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#repealed_by",
+      "score": 29.8,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#based_on",
+      "score": 29.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_annex",
+      "score": 100.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_annex_of",
+      "score": 72.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 61.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_part",
+      "score": 54.5,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#has_member",
+      "score": 50.0,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#classifiedByTaxonomyEntry": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#is_referred_to_by",
+      "score": 31.7,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#number",
+      "score": 27.2,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#work_type",
+      "score": 26.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#jurisdiction",
+      "score": 25.1,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#type_subdivision",
+      "score": 24.6,
+      "method": "jolux_eli_properties_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#implementation_ensured_by",
+      "score": 49.1,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law",
+      "score": 48.9,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#cited_by_case_law_reference",
+      "score": 47.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#first_date_entry_in_force",
+      "score": 45.3,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#based_on",
+      "score": 44.4,
+      "method": "jolux_eli_properties_token_set_matching_results"
+    }
+  ]
+}

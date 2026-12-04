@@ -1,0 +1,574 @@
+{
+  "http://data.legilux.public.lu/resource/ontology/jolux#Act": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+      "score": 38.2,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 37.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 26.8,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 24.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 23.8,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+      "score": 50.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 44.4,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 28.6,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 26.7,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 25.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#ConsolidationAbstract": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 40.3,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 39.9,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 37.7,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 33.7,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 32.2,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 52.9,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 45.7,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 41.7,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 39.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 34.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#Consolidation": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 36.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 31.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 26.7,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 24.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 24.4,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 64.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 53.8,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 40.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Expression",
+      "score": 34.8,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 34.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#WorkAtOj": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+      "score": 27.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 25.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 22.2,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 21.7,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 15.8,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Work",
+      "score": 100.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 63.2,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+      "score": 57.1,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 57.1,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 33.3,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceSubdivision": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 84.2,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 61.8,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 55.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 48.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 45.9,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 100.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 100.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 81.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 81.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+      "score": 76.2,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceGenre": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 39.4,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 35.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 34.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 33.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 33.4,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 100.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 82.4,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ResourceType",
+      "score": 76.2,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 62.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 61.1,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#SubdivisionIdentificationDetail": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 58.4,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 53.2,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 46.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 25.7,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 16.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 81.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 81.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 61.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Manifestation",
+      "score": 39.1,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 35.6,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#SubdivisionType": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 74.3,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 59.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 50.3,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 31.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 23.9,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#SubdivisionType",
+      "score": 100.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 81.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkSubdivision",
+      "score": 81.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#WorkType",
+      "score": 61.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 53.3,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalInstitution": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 55.2,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 50.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 47.3,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 45.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Agent",
+      "score": 42.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 62.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 60.6,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 52.6,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 51.2,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#AdministrativeArea",
+      "score": 50.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#UserFormat": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 49.5,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 44.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 29.9,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Version",
+      "score": 28.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 27.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 100.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#FormatType",
+      "score": 72.7,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#InForce",
+      "score": 42.1,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 36.4,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#ComplexWork",
+      "score": 34.8,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ],
+  "http://data.legilux.public.lu/resource/ontology/jolux#LegalTaxonomy": [
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 58.1,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 56.7,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 56.0,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 45.9,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Format",
+      "score": 43.6,
+      "method": "jolux_eli_classes_embedding_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalValue",
+      "score": 62.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalExpression",
+      "score": 60.0,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResource",
+      "score": 52.6,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#LegalResourceSubdivision",
+      "score": 52.6,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    },
+    {
+      "candidate_uri": "http://data.europa.eu/eli/ontology#Organization",
+      "score": 38.5,
+      "method": "jolux_eli_classes_token_set_matching_results"
+    }
+  ]
+}
