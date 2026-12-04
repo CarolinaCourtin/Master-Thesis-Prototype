@@ -4,11 +4,13 @@ from rdflib import Graph
 from SPARQLWrapper import SPARQLWrapper, JSON
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-FEDLEX_DATA_DIR = PROJECT_ROOT / "data" / "Fedlex"
-
 CURRENT_FOLDER = Path(__file__).resolve().parents[0]
 
-BASE_FEDLEX_TTL = FEDLEX_DATA_DIR / "rdf" / "fedlex_base_data.ttl"
+FEDLEX_DATA_FOLDER = PROJECT_ROOT / "legal-data" / "Fedlex"
+BASE_FEDLEX_TTL = FEDLEX_DATA_FOLDER / "ttl" / "fedlex_base_data.ttl"
+
+CONCEPTS_FOLDER = CURRENT_FOLDER / "concepts" 
+CONCEPTS_FOLDER.mkdir(parents=True, exist_ok=True)
 
 ENDPOINT = "https://fedlex.data.admin.ch/sparqlendpoint"
 
@@ -71,7 +73,7 @@ for row in g.query(query):
             ],
         })
 
-with open(f"{CURRENT_FOLDER}/jolux_laws_concepts.json", "w", encoding="utf-8") as f:
+with open(CONCEPTS_FOLDER / "jolux_laws_concepts.json", "w", encoding="utf-8") as f:
     json.dump(all_results, f, indent=2, ensure_ascii=False)
 
 print("saved", len(all_results), "entries")

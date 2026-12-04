@@ -1,14 +1,26 @@
 import json
+import os
+from dotenv import load_dotenv
 from pathlib import Path
 from rdflib import Graph
 from SPARQLWrapper import SPARQLWrapper, JSON
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-EURLEX_DATA_DIR = PROJECT_ROOT / "data" / "EUR_Lex"
-EUROVOC = PROJECT_ROOT / "data" / "Eurovoc" / "eurovoc-skos-ap-act.rdf"   
-
 CURRENT_FOLDER = Path(__file__).resolve().parents[0]
-BASE_EURLEX_TTL = EURLEX_DATA_DIR / "rdf" / "eurlex_base_data.ttl"
+
+EURLEX_DATA_FOLDER = PROJECT_ROOT / "legal-data" / "EUR-Lex"
+BASE_EURLEX_TTL = EURLEX_DATA_FOLDER / "ttl" / "eurlex_base_data.ttl"
+
+EUROVOC = PROJECT_ROOT / "resources" / "Eurovoc" / "eurovoc-skos-ap-act.rdf"  
+
+CONCEPTS_FOLDER = CURRENT_FOLDER / "concepts" 
+CONCEPTS_FOLDER.mkdir(parents=True, exist_ok=True)
+
+load_dotenv(PROJECT_ROOT / ".env")
+
+GRAPHDB_URL = os.getenv("GRAPHDB_URL", "http://localhost:7200")
+GRAPHDB_REPOSITORY = os.getenv("GRAPHDB_REPOSITORY")
+EUROVOC_GRAPH = os.getenv("EUROVOC_GRAPH")
 
 g_eurlex = Graph()
 g_eurlex.parse(BASE_EURLEX_TTL, format="turtle")
@@ -18,7 +30,7 @@ g_eurovoc = Graph()
 g_eurovoc.parse(EUROVOC, format="xml")
 ''' # loading the query in GraphDB for large files
 
-graphdb = SPARQLWrapper("http://localhost:7200/repositories/Digital_Law_Harmonization") # change this as env value
+graphdb = SPARQLWrapper(f"{GRAPHDB_URL}/repositories/{GRAPHDB_REPOSITORY}")
 graphdb.setReturnFormat(JSON)
 
 
@@ -55,7 +67,7 @@ for row in g_eurlex.query(query1):
         PREFIX euvoc: <http://publications.europa.eu/ontology/euvoc#>
 
         SELECT ?ancestor ?label (COUNT(DISTINCT ?x) AS ?level)
-        FROM <http://example.org/graph/eurovoc>
+        FROM <{EUROVOC_GRAPH}>
         WHERE {{
             BIND(<{concept}> AS ?concept)
 
@@ -86,7 +98,7 @@ for row in g_eurlex.query(query1):
 
     all_results.append(law)                                # one entry per law
 
-with open(CURRENT_FOLDER / "eurlex_laws_concepts.json", "w", encoding="utf-8") as f:
+with open(CONCEPTS_FOLDER / "eurlex_laws_concepts.json", "w", encoding="utf-8") as f:
     json.dump(all_results, f, indent=2, ensure_ascii=False)
 
 print("saved", len(all_results), "laws")

@@ -5,18 +5,18 @@ from SPARQLWrapper import SPARQLWrapper, JSON
 from rdflib import Graph, URIRef, Namespace
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-FEDLEX_DATA_DIR = PROJECT_ROOT / "data" / "Fedlex"
-EURLEX_DATA_DIR = PROJECT_ROOT / "data" / "EUR_Lex"
 CURRENT_FOLDER = Path(__file__).resolve().parents[0]
 
-FEDLEX_LAWS = FEDLEX_DATA_DIR / "raw" / "fedlex_laws.json"
-EURLEX_LAWS = EURLEX_DATA_DIR / "raw" / "eurlex_laws.json"
+FEDLEX_DATA_FOLDER = PROJECT_ROOT / "legal-data" / "Fedlex"
+EURLEX_DATA_FOLDER = PROJECT_ROOT / "legal-data" / "EUR-Lex"
 
-EURLEX_CONCEPTS = CURRENT_FOLDER / "eurlex_laws_concepts.json"
+FEDLEX_LAWS = FEDLEX_DATA_FOLDER / "json" / "fedlex_laws.json"
+EURLEX_LAWS = EURLEX_DATA_FOLDER / "json" / "eurlex_laws.json"
 
-BASE_FEDLEX_TTL = FEDLEX_DATA_DIR / "rdf" / "fedlex_base_data.ttl"
-ENRICHED_FEDLEX_TTL = FEDLEX_DATA_DIR / "rdf" / "fedlex_data_enriched_eurovoc.ttl"
+EURLEX_CONCEPTS = CURRENT_FOLDER / "concepts" / "eurlex_laws_concepts.json"
 
+BASE_FEDLEX_TTL = FEDLEX_DATA_FOLDER / "ttl" / "fedlex_base_data.ttl"
+ENRICHED_FEDLEX_TTL = FEDLEX_DATA_FOLDER / "ttl" / "fedlex_data_enriched_eurovoc.ttl"
 
 ELI = Namespace("http://data.europa.eu/eli/ontology#")
 
