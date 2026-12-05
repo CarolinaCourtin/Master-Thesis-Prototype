@@ -1,0 +1,256 @@
+@prefix cdm: <http://publications.europa.eu/ontology/cdm#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix jolux: <http://data.legilux.public.lu/resource/ontology/jolux#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+jolux:Act skos:broadMatch eli:LegalResource .
+
+jolux:Consolidation skos:broadMatch eli:LegalResource .
+
+jolux:ConsolidationAbstract skos:broadMatch eli:ComplexWork,
+        eli:LegalResource .
+
+jolux:LegalInstitution skos:broadMatch eli:Organization .
+
+jolux:LegalResourceGenre skos:relatedMatch eli:WorkType .
+
+jolux:LegalResourceSubdivision skos:exactMatch eli:LegalResourceSubdivision .
+
+jolux:SubdivisionIdentificationDetail skos:relatedMatch eli:LegalResourceSubdivision .
+
+jolux:SubdivisionType skos:exactMatch eli:SubdivisionType .
+
+jolux:UserFormat skos:exactMatch eli:FormatType .
+
+jolux:WorkAtOj skos:broadMatch eli:Work .
+
+jolux:basicAct skos:broadMatch eli:consolidates .
+
+jolux:classifiedByTaxonomyEntry skos:broadMatch eli:is_about .
+
+jolux:dateEndApplicability skos:relatedMatch eli:date_no_longer_in_force .
+
+jolux:historicalLegalId skos:broadMatch eli:id_local .
+
+jolux:historicalTypeDocument skos:relatedMatch eli:type_document .
+
+jolux:isFollowingAct skos:relatedMatch eli:refers_to .
+
+jolux:legalResourceFamilyType skos:relatedMatch eli:work_type .
+
+jolux:legalResourceGenre skos:relatedMatch eli:work_type .
+
+jolux:legalResourceSubdivisionDetailId skos:relatedMatch eli:number .
+
+jolux:legalResourceSubdivisionDetailType skos:relatedMatch eli:type_subdivision .
+
+jolux:legalResourceSubdivisionIsPartOf skos:broadMatch eli:is_part_of .
+
+jolux:legalResourceSubdivisionType skos:exactMatch eli:type_subdivision .
+
+jolux:legalResourceWasPublishedByPublicationProcess skos:relatedMatch eli:published_in .
+
+jolux:memorialName skos:relatedMatch eli:title .
+
+jolux:memorialNumber skos:relatedMatch eli:number .
+
+jolux:memorialYear skos:relatedMatch eli:date_publication .
+
+jolux:sequenceInTheYearOfPublication skos:broadMatch eli:number .
+
+jolux:shortTitle skos:exactMatch eli:title_short .
+
+jolux:userFormat skos:exactMatch eli:format .
+
+jolux:wasExemplifiedBy skos:broadMatch eli:is_exemplified_by .
+
+jolux:wasExemplifiedByPrivate skos:broadMatch eli:is_exemplified_by .
+
+jolux:workHasAnnex skos:exactMatch eli:has_annex .
+
+cdm:act_consolidated skos:broadMatch eli:LegalResource .
+
+cdm:act_consolidated_based_on_resource_legal skos:broadMatch eli:consolidates .
+
+cdm:act_consolidated_consolidates_resource_legal skos:exactMatch eli:consolidates .
+
+cdm:act_consolidated_date skos:exactMatch eli:version_date .
+
+cdm:act_consolidated_number skos:broadMatch eli:number .
+
+cdm:case-law_confirms_resource_legal skos:relatedMatch eli:cited_by_case_law .
+
+cdm:case-law_declares_valid_resource_legal skos:relatedMatch eli:cited_by_case_law .
+
+cdm:case-law_interpretes_resource_legal skos:relatedMatch eli:cited_by_case_law .
+
+cdm:case-law_national_based_on_resource_legal skos:relatedMatch eli:based_on .
+
+cdm:case-law_requests_interpretation_resource_legal skos:relatedMatch eli:cited_by_case_law .
+
+cdm:case-law_states_failure_concerning_resource_legal skos:relatedMatch eli:cited_by_case_law .
+
+cdm:directive skos:broadMatch eli:LegalResource .
+
+cdm:dossier_based_on_resource_legal skos:relatedMatch eli:based_on .
+
+cdm:expression skos:exactMatch eli:Expression .
+
+cdm:expression_belongs_to_work skos:exactMatch eli:realizes .
+
+cdm:expression_subtitle skos:relatedMatch eli:title .
+
+cdm:expression_title skos:exactMatch eli:title .
+
+cdm:expression_title_short skos:exactMatch eli:title_short .
+
+cdm:expression_uses_language skos:exactMatch eli:language .
+
+cdm:expression_version skos:relatedMatch eli:version .
+
+cdm:item skos:relatedMatch eli:Manifestation .
+
+cdm:item_belongs_to_manifestation skos:relatedMatch eli:is_exemplified_by .
+
+cdm:legislation_secondary skos:broadMatch eli:LegalResource .
+
+cdm:legislation_secondary_modifies_legislation_secondary skos:broadMatch eli:changes .
+
+cdm:manifestation skos:exactMatch eli:Manifestation .
+
+cdm:manifestation_has_item skos:exactMatch eli:is_exemplified_by .
+
+cdm:manifestation_manifests_expression skos:exactMatch eli:embodies .
+
+cdm:manifestation_number_catalogue skos:relatedMatch eli:number .
+
+cdm:manifestation_official-journal-act skos:broadMatch eli:Manifestation .
+
+cdm:manifestation_official-journal_part skos:broadMatch eli:Manifestation .
+
+cdm:manifestation_official-journal_part_author_printer skos:relatedMatch eli:passed_by .
+
+cdm:manifestation_official-journal_part_information_number skos:relatedMatch eli:number .
+
+cdm:manifestation_official-journal_part_natural_number skos:relatedMatch eli:number .
+
+cdm:manifestation_official-journal_part_typedoc_printer skos:relatedMatch eli:type_document .
+
+cdm:manifestation_part_of_manifestation skos:relatedMatch eli:is_part_of .
+
+cdm:manifestation_special-official-journal_part skos:broadMatch eli:Manifestation .
+
+cdm:manifestation_type skos:exactMatch eli:format .
+
+cdm:measure_national_implementing_implements_directive skos:broadMatch eli:transposes .
+
+cdm:measure_national_implementing_implements_resource_legal skos:exactMatch eli:transposes .
+
+cdm:official-journal-act skos:broadMatch eli:Work ;
+    skos:relatedMatch eli:LegalResource .
+
+cdm:official-journal-act_date_publication skos:exactMatch eli:date_publication .
+
+cdm:official-journal-act_number skos:broadMatch eli:number .
+
+cdm:official-journal-act_part_of_collection_document skos:relatedMatch eli:is_part_of .
+
+cdm:official-journal-act_year skos:relatedMatch eli:date_publication .
+
+cdm:published_by skos:relatedMatch eli:publisher_agent .
+
+cdm:regulation skos:broadMatch eli:LegalResource .
+
+cdm:regulation_implementing skos:broadMatch eli:LegalResource .
+
+cdm:resource_legal skos:broadMatch eli:Work ;
+    skos:narrowMatch eli:LegalResource .
+
+cdm:resource_legal_adopts_resource_legal skos:broadMatch eli:related_to .
+
+cdm:resource_legal_amends_resource_legal skos:exactMatch eli:amends .
+
+cdm:resource_legal_based_on_concept_treaty skos:relatedMatch eli:based_on .
+
+cdm:resource_legal_based_on_resource_legal skos:exactMatch eli:based_on .
+
+cdm:resource_legal_completes_resource_legal skos:broadMatch eli:amends .
+
+cdm:resource_legal_corrects_resource_legal skos:exactMatch eli:corrects .
+
+cdm:resource_legal_date_end-of-validity skos:exactMatch eli:date_no_longer_in_force .
+
+cdm:resource_legal_date_entry-into-force skos:exactMatch eli:first_date_entry_in_force .
+
+cdm:resource_legal_date_signature skos:relatedMatch eli:date_document .
+
+cdm:resource_legal_derogates_resource_legal skos:broadMatch eli:changes .
+
+cdm:resource_legal_does_deletion_of_resource_legal skos:broadMatch eli:amends .
+
+cdm:resource_legal_does_insertion_of_resource_legal skos:broadMatch eli:amends .
+
+cdm:resource_legal_does_repeal_of_resource_legal skos:broadMatch eli:repeals .
+
+cdm:resource_legal_does_replacement_of_resource_legal skos:broadMatch eli:amends .
+
+cdm:resource_legal_id_celex skos:exactMatch eli:id_local .
+
+cdm:resource_legal_implicitly_repeals_resource_legal skos:broadMatch eli:repeals .
+
+cdm:resource_legal_in-force skos:exactMatch eli:in_force .
+
+cdm:resource_legal_is_about_concept_directory-code skos:broadMatch eli:is_about .
+
+cdm:resource_legal_is_about_subject-matter skos:broadMatch eli:is_about .
+
+cdm:resource_legal_number_natural skos:broadMatch eli:number .
+
+cdm:resource_legal_number_natural_celex skos:broadMatch eli:number .
+
+cdm:resource_legal_proposes_to_amend_resource_legal skos:relatedMatch eli:amends .
+
+cdm:resource_legal_published_in_official-journal skos:relatedMatch eli:published_in_format .
+
+cdm:resource_legal_published_in_special-official-journal skos:relatedMatch eli:published_in_format .
+
+cdm:resource_legal_reference_oj-act skos:relatedMatch eli:published_in .
+
+cdm:resource_legal_repeals_resource_legal skos:exactMatch eli:repeals .
+
+cdm:resource_legal_replaces_resource_legal skos:broadMatch eli:repeals .
+
+cdm:resource_legal_responsibility_of_agent skos:exactMatch eli:responsibility_of_agent .
+
+cdm:resource_legal_service_responsible skos:broadMatch eli:responsibility_of .
+
+cdm:resource_legal_type skos:relatedMatch eli:type_document .
+
+cdm:resource_legal_uses_originally_language skos:relatedMatch eli:language .
+
+cdm:summary_legislation_eu_summarizes_resource_legal skos:broadMatch eli:refers_to .
+
+cdm:summary_summarizes_work skos:broadMatch eli:refers_to .
+
+cdm:work skos:exactMatch eli:Work .
+
+cdm:work_cites_work skos:exactMatch eli:cites .
+
+cdm:work_created_by_agent skos:narrowMatch eli:passed_by .
+
+cdm:work_date_document skos:exactMatch eli:date_document .
+
+cdm:work_has_resource-type skos:exactMatch eli:type_document .
+
+cdm:work_id_document skos:relatedMatch eli:id_local .
+
+cdm:work_is_about_concept_eurovoc skos:broadMatch eli:is_about .
+
+cdm:work_is_another_publication_of_work skos:exactMatch eli:is_another_publication_of .
+
+cdm:work_related_to_work skos:exactMatch eli:related_to .
+
+cdm:work_title skos:relatedMatch eli:title .
+
+cdm:work_version skos:relatedMatch eli:version .
+

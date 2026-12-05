@@ -1,0 +1,10 @@
+jolux_uri
+http://data.legilux.public.lu/resource/ontology/jolux#LegalTaxonomy
+http://data.legilux.public.lu/resource/ontology/jolux#memorialPage
+http://data.legilux.public.lu/resource/ontology/jolux#numberOfPages
+http://data.legilux.public.lu/resource/ontology/jolux#subdivisionIdentificationDetailOrder
+http://data.legilux.public.lu/resource/ontology/jolux#legalResourcePublicationCompleteness
+http://data.legilux.public.lu/resource/ontology/jolux#processType
+http://data.legilux.public.lu/resource/ontology/jolux#publicationProcessId
+http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionHasSubdivisionIdentificationDetail
+http://data.legilux.public.lu/resource/ontology/jolux#manifestationNotToBePrinted

@@ -1,4 +1,4 @@
-type,jolux_uri,eli_uri,relation
+type,source_uri,eli_uri,relation
 class,http://data.legilux.public.lu/resource/ontology/jolux#Act,http://data.europa.eu/eli/ontology#LegalResource,broadMatch
 class,http://data.legilux.public.lu/resource/ontology/jolux#ConsolidationAbstract,http://data.europa.eu/eli/ontology#LegalResource,broadMatch
 class,http://data.legilux.public.lu/resource/ontology/jolux#ConsolidationAbstract,http://data.europa.eu/eli/ontology#ComplexWork,broadMatch
@@ -9,7 +9,7 @@ class,http://data.legilux.public.lu/resource/ontology/jolux#LegalResourceGenre,h
 class,http://data.legilux.public.lu/resource/ontology/jolux#SubdivisionIdentificationDetail,http://data.europa.eu/eli/ontology#LegalResourceSubdivision,relatedMatch
 class,http://data.legilux.public.lu/resource/ontology/jolux#SubdivisionType,http://data.europa.eu/eli/ontology#SubdivisionType,exactMatch
 class,http://data.legilux.public.lu/resource/ontology/jolux#LegalInstitution,http://data.europa.eu/eli/ontology#Organization,broadMatch
-class,http://data.legilux.public.lu/resource/ontology/jolux#UserFormat,http://data.europa.eu/eli/ontology#FormatType,relatedMatch
+class,http://data.legilux.public.lu/resource/ontology/jolux#UserFormat,http://data.europa.eu/eli/ontology#FormatType,exactMatch
 property,http://data.legilux.public.lu/resource/ontology/jolux#legalResourceWasPublishedByPublicationProcess,http://data.europa.eu/eli/ontology#published_in,relatedMatch
 property,http://data.legilux.public.lu/resource/ontology/jolux#memorialName,http://data.europa.eu/eli/ontology#title,relatedMatch
 property,http://data.legilux.public.lu/resource/ontology/jolux#shortTitle,http://data.europa.eu/eli/ontology#title_short,exactMatch
