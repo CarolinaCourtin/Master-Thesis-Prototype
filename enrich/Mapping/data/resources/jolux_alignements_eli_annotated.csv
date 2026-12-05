@@ -1,4 +1,4 @@
-type,jolux_uri,eli_uri,relation
+type,source_uri,eli_uri,relation
 class,http://data.legilux.public.lu/resource/ontology/jolux#DraftExpression,http://data.europa.eu/eli/ontology#LegalExpression,broadMatch
 class,http://data.legilux.public.lu/resource/ontology/jolux#DraftExpressionAbstract,http://data.europa.eu/eli/ontology#LegalExpression,broadMatch
 class,http://data.legilux.public.lu/resource/ontology/jolux#Expression,http://data.europa.eu/eli/ontology#LegalExpression,broadMatch

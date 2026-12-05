@@ -95,7 +95,7 @@ def list_aligned_elements():
     with open(BENCHMARK_CSV, encoding="utf-8") as f:
         for row in csv.DictReader(f):
 
-            jolux_uri = URIRef(row["jolux_uri"].strip())
+            jolux_uri = URIRef(row["source_uri"].strip())
             eli_uri = URIRef(row["eli_uri"].strip())
 
             if row["type"].strip() == "class":

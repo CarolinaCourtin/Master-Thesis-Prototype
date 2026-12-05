@@ -11,6 +11,10 @@ MAPPING_FILE = ALIGNMENTS_FOLDER / "eli_layer.ttl"
 JOLUX_ALIGNMENTS = ALIGNMENTS_FOLDER / "jolux_eli_mappings.csv"
 CDM_ALIGNMENTS = ALIGNMENTS_FOLDER / "cdm_eli_mappings.csv"
 
+
+# We also add all the alignments stated in the goldpairs (because some of them were defined only as comments in the JOLUX ontology definition, not formally !)
+JOLUX_BENCHMARK_ALIGNMENTS = CURRENT_FOLDER / "data" / "resources" / "jolux_alignements_eli_annotated.csv"
+
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 JOLUX = Namespace("http://data.legilux.public.lu/resource/ontology/jolux#")
 CDM = Namespace("http://publications.europa.eu/ontology/cdm#")
@@ -22,7 +26,7 @@ g.bind("jolux", JOLUX)
 g.bind("cdm", CDM)
 g.bind("eli", ELI)
 
-for alignment_file in [JOLUX_ALIGNMENTS, CDM_ALIGNMENTS]:
+for alignment_file in [JOLUX_ALIGNMENTS, CDM_ALIGNMENTS, JOLUX_BENCHMARK_ALIGNMENTS]:
 
     with open(alignment_file, encoding="utf-8") as f:
         for row in csv.DictReader(f):

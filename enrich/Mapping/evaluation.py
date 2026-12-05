@@ -63,9 +63,9 @@ def load_benchmark(benchmark_file, element_type, allowed_relations):
                 continue
             if row["relation"] not in allowed_relations:
                 continue
-            if row["jolux_uri"] not in gold:
-                gold[row["jolux_uri"]] = set()
-            gold[row["jolux_uri"]].add(row["eli_uri"])
+            if row["source_uri"] not in gold:
+                gold[row["source_uri"]] = set()
+            gold[row["source_uri"]].add(row["eli_uri"])
     return gold
 
 

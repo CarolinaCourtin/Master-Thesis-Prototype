@@ -92,10 +92,10 @@ def get_non_mapped_jolux():
     with open(JOLUX_MAPPINGS, encoding="utf-8") as f:
         for row in csv.DictReader(f):
             if row["type"] == "class":
-                mapped_classes.add(row["jolux_uri"])
+                mapped_classes.add(row["source_uri"])
 
             if row["type"] == "property":
-                mapped_properties.add(row["jolux_uri"])
+                mapped_properties.add(row["source_uri"])
 
 
     classes_to_map = fedlex_el_class - mapped_classes

@@ -5,16 +5,50 @@
 
 jolux:Act skos:broadMatch eli:LegalResource .
 
+jolux:Agent skos:exactMatch eli:Agent .
+
+jolux:ComplexWork skos:exactMatch eli:ComplexWork .
+
 jolux:Consolidation skos:broadMatch eli:LegalResource .
 
 jolux:ConsolidationAbstract skos:broadMatch eli:ComplexWork,
         eli:LegalResource .
 
+jolux:DraftExpression skos:broadMatch eli:Expression,
+        eli:LegalExpression .
+
+jolux:DraftExpressionAbstract skos:broadMatch eli:Expression,
+        eli:LegalExpression .
+
+jolux:EnforcementStatus skos:exactMatch eli:InForce .
+
+jolux:Expression skos:broadMatch eli:LegalExpression ;
+    skos:exactMatch eli:Expression .
+
+jolux:Language skos:exactMatch eli:Language .
+
 jolux:LegalInstitution skos:broadMatch eli:Organization .
+
+jolux:LegalResource skos:exactMatch eli:LegalResource .
+
+jolux:LegalResourceDocumentType skos:exactMatch eli:ResourceType .
 
 jolux:LegalResourceGenre skos:relatedMatch eli:WorkType .
 
 jolux:LegalResourceSubdivision skos:exactMatch eli:LegalResourceSubdivision .
+
+jolux:Manifestation skos:exactMatch eli:Manifestation .
+
+jolux:Memorial skos:broadMatch eli:Work ;
+    skos:relatedMatch eli:LegalResource .
+
+jolux:PublicationExpressionInput skos:broadMatch eli:Expression,
+        eli:LegalExpression .
+
+jolux:PublicationExpressionOutput skos:broadMatch eli:Expression,
+        eli:LegalExpression .
+
+jolux:StatusVersion skos:exactMatch eli:LegalValue .
 
 jolux:SubdivisionIdentificationDetail skos:relatedMatch eli:LegalResourceSubdivision .
 
@@ -22,19 +56,81 @@ jolux:SubdivisionType skos:exactMatch eli:SubdivisionType .
 
 jolux:UserFormat skos:exactMatch eli:FormatType .
 
+jolux:Work skos:exactMatch eli:Work .
+
 jolux:WorkAtOj skos:broadMatch eli:Work .
+
+jolux:annexIsExemplifiedBy skos:broadMatch eli:is_exemplified_by .
+
+jolux:applicabilityArea skos:broadMatch eli:relevant_for .
+
+jolux:basedOn skos:exactMatch eli:based_on .
 
 jolux:basicAct skos:broadMatch eli:consolidates .
 
+jolux:basisFor skos:exactMatch eli:basis_for .
+
+jolux:changedBy skos:exactMatch eli:changed_by .
+
+jolux:changes skos:exactMatch eli:changes .
+
+jolux:citedBy skos:exactMatch eli:cited_by .
+
+jolux:cites skos:exactMatch eli:cites .
+
 jolux:classifiedByTaxonomyEntry skos:broadMatch eli:is_about .
 
+jolux:consolidatedBy skos:exactMatch eli:consolidated_by .
+
+jolux:consolidates skos:exactMatch eli:consolidates .
+
+jolux:dateApplicability skos:exactMatch eli:date_applicability .
+
+jolux:dateDocument skos:exactMatch eli:date_document .
+
 jolux:dateEndApplicability skos:relatedMatch eli:date_no_longer_in_force .
+
+jolux:dateEntryInForce skos:exactMatch eli:first_date_entry_in_force .
+
+jolux:dateNoLongerInForce skos:exactMatch eli:date_no_longer_in_force .
+
+jolux:description skos:exactMatch eli:description .
+
+jolux:embodies skos:exactMatch eli:embodies .
+
+jolux:format skos:relatedMatch eli:format .
+
+jolux:hasMember skos:exactMatch eli:has_member .
+
+jolux:hasPart skos:broadMatch eli:has_part .
 
 jolux:historicalLegalId skos:broadMatch eli:id_local .
 
 jolux:historicalTypeDocument skos:relatedMatch eli:type_document .
 
+jolux:id skos:narrowMatch eli:id_local .
+
+jolux:implementedBy skos:exactMatch eli:applied_by .
+
+jolux:implements skos:exactMatch eli:applies .
+
+jolux:inForceStatus skos:exactMatch eli:in_force .
+
+jolux:isEmbodiedBy skos:exactMatch eli:is_embodied_by .
+
+jolux:isExemplifiedBy skos:exactMatch eli:is_exemplified_by .
+
+jolux:isExemplifiedByPrivate skos:broadMatch eli:is_exemplified_by .
+
 jolux:isFollowingAct skos:relatedMatch eli:refers_to .
+
+jolux:isMemberOf skos:exactMatch eli:is_member_of .
+
+jolux:isPartOf skos:broadMatch eli:is_part_of .
+
+jolux:isRealizedBy skos:exactMatch eli:is_realized_by .
+
+jolux:language skos:exactMatch eli:language .
 
 jolux:legalResourceFamilyType skos:relatedMatch eli:work_type .
 
@@ -50,15 +146,63 @@ jolux:legalResourceSubdivisionType skos:exactMatch eli:type_subdivision .
 
 jolux:legalResourceWasPublishedByPublicationProcess skos:relatedMatch eli:published_in .
 
+jolux:legalValue skos:exactMatch eli:legal_value .
+
+jolux:license skos:exactMatch eli:licence .
+
+jolux:localId skos:exactMatch eli:id_local .
+
 jolux:memorialName skos:relatedMatch eli:title .
 
 jolux:memorialNumber skos:relatedMatch eli:number .
 
 jolux:memorialYear skos:relatedMatch eli:date_publication .
 
+jolux:modifiedBy skos:exactMatch eli:amended_by .
+
+jolux:modifies skos:exactMatch eli:amends .
+
+jolux:publicationDate skos:exactMatch eli:date_publication .
+
+jolux:publishedIn skos:exactMatch eli:published_in_format .
+
+jolux:publisher skos:exactMatch eli:publisher_agent .
+
+jolux:publishes skos:exactMatch eli:publishes .
+
+jolux:realizes skos:exactMatch eli:realizes .
+
+jolux:rectifiedBy skos:exactMatch eli:corrected_by .
+
+jolux:rectifies skos:exactMatch eli:corrects .
+
+jolux:repealedBy skos:exactMatch eli:repealed_by .
+
+jolux:repeals skos:exactMatch eli:repeals .
+
+jolux:responsibilityOf skos:exactMatch eli:responsibility_of_agent .
+
+jolux:rightsHolder skos:exactMatch eli:rightsholder_agent .
+
 jolux:sequenceInTheYearOfPublication skos:broadMatch eli:number .
 
 jolux:shortTitle skos:exactMatch eli:title_short .
+
+jolux:signatureIsExemplifiedBy skos:broadMatch eli:is_exemplified_by .
+
+jolux:subject skos:exactMatch eli:is_about .
+
+jolux:title skos:exactMatch eli:title .
+
+jolux:titleAlternative skos:exactMatch eli:title_alternative .
+
+jolux:titleShort skos:exactMatch eli:title_short .
+
+jolux:transposedBy skos:exactMatch eli:transposed_by .
+
+jolux:transposes skos:exactMatch eli:transposes .
+
+jolux:typeDocument skos:exactMatch eli:type_document .
 
 jolux:userFormat skos:exactMatch eli:format .
 
