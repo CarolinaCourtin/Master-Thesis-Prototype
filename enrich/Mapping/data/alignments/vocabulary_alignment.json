@@ -1,0 +1,277 @@
+{
+  "in_force": {
+    "eli_property": "http://data.europa.eu/eli/ontology#in_force",
+    "target_vocabulary": "http://data.europa.eu/eli/ontology#InForceTable",
+    "source_properties": {
+      "jolux": "http://data.legilux.public.lu/resource/ontology/jolux#inForceStatus",
+      "cdm": "http://publications.europa.eu/ontology/cdm#resource_legal_in-force"
+    },
+    "eli_values": [
+      {
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-inForce",
+        "label_en": "in force"
+      },
+      {
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-partiallyInForce",
+        "label_en": "partially in force"
+      },
+      {
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-notInForce",
+        "label_en": "not in force"
+      }
+    ],
+    "mappings": [
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/enforcement-status/0",
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-inForce",
+        "relation": "exactMatch"
+      },
+            {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/enforcement-status/3",
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-notInForce",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "true",
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-inForce",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "false",
+        "eli_value": "http://data.europa.eu/eli/ontology#InForce-notInForce",
+        "relation": "exactMatch"
+      }
+    ]
+  },
+  "format": {
+    "eli_property": "http://data.europa.eu/eli/ontology#format",
+    "target_vocabulary": "http://data.europa.eu/eli/ontology#FormatTypeTable",
+    "source_properties": {
+      "jolux": "http://data.legilux.public.lu/resource/ontology/jolux#userFormat",
+      "cdm": "http://publications.europa.eu/ontology/cdm#manifestation_type"
+    },
+    "eli_values": [
+      {
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "label_en": "application/pdf"
+      },
+      {
+        "eli_value": "https://www.iana.org/assignments/media-types/text/html",
+        "label_en": "text/html"
+      },
+      {
+        "eli_value": "https://www.iana.org/assignments/media-types/application/xhtml+xml",
+        "label_en": "application/xhtml+xml"
+      },
+      {
+        "eli_value": "https://www.iana.org/assignments/media-types/application/xml",
+        "label_en": "application/xml"
+      },
+      {
+        "eli_value": "http://data.europa.eu/eli/ontology#print_format",
+        "label_en": "print"
+      },
+      {
+        "eli_value": "https://www.iana.org/assignments/media-types/application/msword",
+        "label_en": "application/msword"
+      },
+      {
+        "eli_value": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "label_en": "docx"
+      }
+    ],
+    "mappings": [
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/pdf-a",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/pdf",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/pdf-x",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/html",
+        "eli_value": "https://www.iana.org/assignments/media-types/text/html",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/xml",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/xml",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/doc",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/msword",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/docx",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/user-format/docx-an",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "pdfa1a",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "pdfa1b",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "pdfa2a",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "pdf",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/pdf",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "xhtml",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/xhtml+xml",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "html",
+        "eli_value": "https://www.iana.org/assignments/media-types/text/html",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "fmx4",
+        "eli_value": "https://www.iana.org/assignments/media-types/application/xml",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "print",
+        "eli_value": "http://data.europa.eu/eli/ontology#print_format",
+        "relation": "exactMatch"
+      }
+    ]
+  },
+  "subdivision_type": {
+    "eli_property": "http://data.europa.eu/eli/ontology#type_subdivision",
+    "target_vocabulary": "http://publications.europa.eu/resource/authority/subdivision",
+    "target_note": "ELI defines no subdivision values and points to the EU Publications Office subdivision table, which the EUR-Lex article enrichment already uses: EUR-Lex values need no translation.",
+    "source_properties": {
+      "jolux": "http://data.legilux.public.lu/resource/ontology/jolux#legalResourceSubdivisionType",
+      "cdm": "http://data.europa.eu/eli/ontology#type_subdivision (written directly by the EUR-Lex article enrichment)"
+    },
+    "eli_values": [
+      {
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ART",
+        "label_en": "article",
+        "label_fr": "article"
+      },
+      {
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/CPT",
+        "label_en": "chapter",
+        "label_fr": "chapitre"
+      },
+      {
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/SCT",
+        "label_en": "section",
+        "label_fr": "section"
+      },
+      {
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/TIS",
+        "label_en": "title (subdivision)",
+        "label_fr": "titre (sous-division)"
+      },
+      {
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ANX",
+        "label_en": "annex",
+        "label_fr": "annexe"
+      },
+      {
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ENC",
+        "label_en": "enacting terms",
+        "label_fr": "dispositif"
+      }
+    ],
+    "mappings": [
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/art",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ART",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/chap",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/CPT",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/sec",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/SCT",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/tit",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/TIS",
+        "relation": "exactMatch"      
+    },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/annex",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ANX",
+        "relation": "exactMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/maintext",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ENC",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "jolux",
+        "source_value": "https://fedlex.data.admin.ch/vocabulary/subdivision-type/text",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ENC",
+        "relation": "broadMatch"
+      },
+      {
+        "source": "cdm",
+        "source_value": "http://publications.europa.eu/resource/authority/subdivision/ART",
+        "eli_value": "http://publications.europa.eu/resource/authority/subdivision/ART",
+        "relation": "exactMatch"
+      }
+    ]
+  }
+}
