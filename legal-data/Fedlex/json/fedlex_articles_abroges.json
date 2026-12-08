@@ -1,0 +1,119 @@
+{
+  "nlpd": {
+    "name": "Loi fédérale sur la protection des données (nLPD)",
+    "sr": "235.1",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2022/491",
+    "xml_source": "oc/2022/491",
+    "abroges": []
+  },
+  "opdo": {
+    "name": "Ordonnance sur la protection des données (OPDo)",
+    "sr": "235.11",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2022/568",
+    "xml_source": "oc/2022/568",
+    "abroges": []
+  },
+  "ocpd": {
+    "name": "Ordonnance sur les certifications en matière de protection des données (OCPD)",
+    "sr": "235.13",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2022/569",
+    "xml_source": "oc/2022/569",
+    "abroges": []
+  },
+  "lsi": {
+    "name": "Loi sur la sécurité de l'information (LSI)",
+    "sr": "128",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2022/232",
+    "xml_source": "cc/2022/232/20251001",
+    "abroges": [
+      "art_78",
+      "art_80"
+    ]
+  },
+  "ocys": {
+    "name": "Ordonnance sur la cybersécurité (OCyS)",
+    "sr": "128.51",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2025/169",
+    "xml_source": "oc/2025/169",
+    "abroges": []
+  },
+  "conv_budapest": {
+    "name": "Convention sur la cybercriminalité (Budapest)",
+    "sr": "0.311.43",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2011/888",
+    "xml_source": "cc/2011/888/20250619",
+    "abroges": []
+  },
+  "scse": {
+    "name": "Loi sur la signature électronique (SCSE)",
+    "sr": "943.03",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2016/752",
+    "xml_source": "cc/2016/752/20200101",
+    "abroges": []
+  },
+  "lmeta": {
+    "name": "Loi sur l'utilisation des moyens électroniques pour l'exécution des tâches des autorités (LMETA)",
+    "sr": "172.019",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2023/682",
+    "xml_source": "oc/2023/682",
+    "abroges": []
+  },
+  "ltc": {
+    "name": "Loi sur les télécommunications (LTC)",
+    "sr": "784.10",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187",
+    "xml_source": "cc/1997/2187_2187_2187/20260601",
+    "abroges": [
+      "art_7_10",
+      "art_18",
+      "art_21b",
+      "art_24a",
+      "art_44",
+      "art_51",
+      "art_61",
+      "art_63",
+      "art_66_68",
+      "art_69"
+    ]
+  },
+  "lscpt": {
+    "name": "Loi sur la surveillance de la correspondance par poste et télécommunication (LSCPT)",
+    "sr": "780.1",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2018/31",
+    "xml_source": "cc/2018/31/20230901",
+    "abroges": []
+  },
+  "lcd": {
+    "name": "Loi contre la concurrence déloyale (LCD)",
+    "sr": "241",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223",
+    "xml_source": "cc/1988/223_223_223/20250101",
+    "abroges": [
+      "art_12_13",
+      "art_14_15",
+      "art_25"
+    ]
+  },
+  "lda": {
+    "name": "Loi sur le droit d'auteur (LDA)",
+    "sr": "231.1",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798",
+    "xml_source": "cc/1993/1798_1798_1798/20250701",
+    "abroges": [
+      "art_64"
+    ]
+  },
+  "osi": {
+    "name": "Ordonnance sur la sécurité de l’information (OSI)",
+    "sr": "128.1",
+    "cc": "https://fedlex.data.admin.ch/eli/cc/2023/735",
+    "xml_source": "oc/2023/735",
+    "abroges": []
+  },
+  "LeID": {
+    "name": "Loi sur l’e-ID (LeID)",
+    "fga": "https://fedlex.data.admin.ch/eli/fga/2025/20",
+    "xml_source": "fga/2025/20",
+    "abroges": []
+  }
+}
