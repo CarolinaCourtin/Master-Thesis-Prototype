@@ -5,14 +5,15 @@ Scripts and data used to retrieve the Swiss (Fedlex) and EU (EUR-Lex) laws of th
 ## Structure
 
 ```
-thesis/
+master-thesis-prototype/
 └── legal-data/
     ├── Fedlex/
     │   ├── fedlex_base_data_extraction.py
     │   ├── fedlex_articles_enrich.py
-    │   ├── json/              fedlex_laws.json, fedlex_consolidations.json
+    │   ├── json/              fedlex_laws.json, fedlex_consolidations.json,
+    │   │                      fedlex_articles_abroges.json, fedlex_articles_text.json
     │   ├── ttl/               fedlex_base_data.ttl, fedlex_data_enriched_articles.ttl, fedlex_data_enriched_eurovoc.ttl
-    │   └── XML_Fedlex_laws/   French XML of each law + download_log.json
+    │   └── XML_Fedlex_laws/   French XML of the version of each law in force today + download_log.json
     └── EUR-Lex/
         ├── eurlex_base_data_extraction.py
         ├── add_eurlex_articles.py
@@ -36,9 +37,18 @@ Input `Fedlex/json/fedlex_laws.json` : hand-picked laws, each with its OC (origi
    - finds its consolidations on the Fedlex SPARQL endpoint and saves it to `json/fedlex_consolidations.json`
    - downloads them too and save them into the graph `ttl/fedlex_base_data.ttl`
 2. `python Fedlex/fedlex_articles_enrich.py`
-   - downloads the French XML (Akoma Ntoso) of each law and saves them into the folder `XML_Fedlex_laws/`
-   - adds the articles missing from Fedlex (top-level articles only, no annexes), with URIs `<CC URI>/art_<n>`
-   - saves base data + added articles → `ttl/fedlex_data_enriched_articles.ttl`
+   - downloads the French XML (Akoma Ntoso) of the version of each law in force today into `XML_Fedlex_laws/` :
+     - the latest Consolidation of the CC (`Consolidation jolux:isMemberOf <CC URI>`, with the latest `jolux:dateApplicability` that is not in the future)
+     - if a CC version is not available, the code uses the OC or the FGA version of the law (LeID)
+     - a law is downloaded again only when a newer version is available (see `download_log.json`)
+   - adds the articles missing from Fedlex (top-level articles only, no annexes), with URIs `<CC URI>/art_<n>` (`<FGA URI>/art_<n>` for LeID)
+     - article ids follow Fedlex : `art_12a`, `art_12abis`
+     - grouped repealed articles ("Art. 7 à 10") are split into individual articles (`art_7`, `art_8`,..., `art_10`)
+     - repealed articles are kept, as in the already available articles found in the original Fedlex knowledge base
+   - saves base data + added articles in the sperate knowledge file `ttl/fedlex_data_enriched_articles.ttl`
+   - saves the French text of every article (number, heading, text, footnotes, repealed or not) in the filde `json/fedlex_articles_text.json`
+
+`json/fedlex_articles_abroges.json` is a hand-made list of the repealed articles of each law, checked against the official CC page. It is only used to mark the articles as repealed in the text file.
 
 | Key | Law | SR |
 |---|---|---|

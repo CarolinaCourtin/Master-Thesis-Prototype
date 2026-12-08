@@ -2178,7 +2178,7 @@
   },
   "lmeta": {
     "law_uri": "https://fedlex.data.admin.ch/eli/cc/2023/682",
-    "xml_source": "https://fedlex.data.admin.ch/eli/oc/2023/682",
+    "xml_source": "https://fedlex.data.admin.ch/eli/cc/2023/682/20250501",
     "language": "fr",
     "articles": {
       "art_1": {
@@ -2268,7 +2268,7 @@
       "art_11": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/682/art_11",
         "num": "Art. 11",
-        "heading": "Mise à disposition et utilisation de moyens informatiques des autorités fédérales",
+        "heading": "Mise àdisposition et utilisation de moyens informatiques des autorités fédérales",
         "text": "1 La Chancellerie fédérale peut disposer que les autorités fédérales soumises à la présente loi mettent à disposition de manière centralisée des moyens déterminés relevant des technologies de l’information et de la communication (moyens informatiques) et les services associés nécessaires à l’exécution des tâches des autorités.\n2 Elle peut imposer aux autorités fédérales soumises à la présente loi l’utilisation de moyens informatiques déterminés pour l’exécution de tâches des autorités.\n3 Les autorités fédérales soumises à la présente loi peuvent mettre des moyens informatiques à la disposition des cantons et des communes ainsi que des organisations et personnes de droit public ou de droit privé dans la mesure où elles sont chargées d’exécuter le droit fédéral. Elles peuvent également mettre à disposition des moyens informatiques pour l’exécution du droit cantonal si les conditions suivantes sont réunies:\na. ces moyens sont également mis à disposition pour l’exécution de tâches des autorités fédérales;\nb. l’exécution des tâches principales de l’autorité fédérale concernée n’est pas compromise;\nc. cela ne requiert pas d’importantes ressources matérielles ou humaines supplémentaires.\n4 Les cantons prennent à leur charge les coûts de manière proportionnelle à l’utilisation qu’eux-mêmes et leurs communes font des moyens informatiques. Le Conseil fédéral détermine les modalités de cette prise en charge.\n5 Les moyens informatiques dont l’utilisation requiert d’autres bases légales, par exemple parce qu’elle touche aux droits et obligations des personnes privées en matière de protection des données ou de procédure, ne peuvent être mis à disposition que si les bases légales concernées existent.",
         "abroge": false,
         "notes": []
@@ -2343,10 +2343,11 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/682/art_20",
         "num": "Art. 20",
         "heading": "Référendum et entrée en vigueur",
-        "text": "1 La présente loi est sujette au référendum.\n2 Le Conseil fédéral fixe la date de l’entrée en vigueur.\nConseil national, 17 mars 2023\nLe président: Martin Candinas\nLe secrétaire: Pierre-Hervé Freléchoz\nConseil des États, 17 mars 2023\nLa présidente: Brigitte Häberli-Koller\nLa secrétaire: Martina Buol\nExpiration du délai référendaire et entrée en vigueur\n1 Le délai référendaire s’appliquant à la présente loi a expiré le 6 juillet 2023 sans avoir été utilisé.\n2 A l’exception des dipositions de l’al. 3, la présente loi entre en vigueur le 1er janvier 2024.\n3 L’art. 2, al. 2 LMETA entre en vigueur ultérieurement.\n22 novembre 2023\nAu nom du Conseil fédéral suisse:\nLe président de la Confédération, Alain Berset\nLe chancelier de la Confédération, Walter Thurnherr",
+        "text": "1 La présente loi est sujette au référendum.\n2 Le Conseil fédéral fixe la date de l’entrée en vigueur.\nDate de l’entrée en vigueur: 1er janv. 2024\nArt. 2, al. 2: 1er mai 2025",
         "abroge": false,
         "notes": [
-          "FF 2023 787"
+          "ACF du 22 novembre 2023",
+          "O du 2 avr. 2025 (RO 2025 234)"
         ]
       }
     }
@@ -5006,7 +5007,7 @@
   },
   "nlpd": {
     "law_uri": "https://fedlex.data.admin.ch/eli/cc/2022/491",
-    "xml_source": "https://fedlex.data.admin.ch/eli/oc/2022/491",
+    "xml_source": "https://fedlex.data.admin.ch/eli/cc/2022/491/20250707",
     "language": "fr",
     "articles": {
       "art_1": {
@@ -5204,9 +5205,11 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_24",
         "num": "Art. 24",
         "heading": "Annonce des violations de la sécurité des données",
-        "text": "1 Le responsable du traitement annonce dans les meilleurs délais au PFPDT les cas de violation de la sécurité des données entraînant vraisemblablement un risque élevé pour la personnalité ou les droits fondamentaux de la personne concernée.\n2 L’annonce doit indiquer au moins la nature de la violation de la sécurité des données, ses conséquences et les mesures prises ou envisagées.\n3 Le sous-traitant annonce dans les meilleurs délais au responsable du traitement tout cas de violation de la sécurité des données.\n4 Le responsable du traitement informe la personne concernée lorsque cela est nécessaire à sa protection ou lorsque le PFPDT l’exige.\n5 Il peut restreindre l’information de la personne concernée, la différer ou y renoncer, dans les cas suivants:\na. il existe un motif au sens de l’art. 26, al. 1, let. b, ou 2, let. b, ou un devoir légal de garder le secret qui l’interdit;\nb. l’information est impossible à fournir ou exige des efforts disproportionnés;\nc. l’information de la personne concernée peut être garantie de manière équivalente par une communication publique.\n6 Une annonce fondée sur le présent article ne peut être utilisée dans le cadre d’une procédure pénale contre la personne tenue d’annoncer qu’avec son consentement.",
+        "text": "1 Le responsable du traitement annonce dans les meilleurs délais au PFPDT les cas de violation de la sécurité des données entraînant vraisemblablement un risque élevé pour la personnalité ou les droits fondamentaux de la personne concernée.\n2 L’annonce doit indiquer au moins la nature de la violation de la sécurité des données, ses conséquences et les mesures prises ou envisagées.\n3 Le sous-traitant annonce dans les meilleurs délais au responsable du traitement tout cas de violation de la sécurité des données.\n4 Le responsable du traitement informe la personne concernée lorsque cela est nécessaire à sa protection ou lorsque le PFPDT l’exige.\n5 Il peut restreindre l’information de la personne concernée, la différer ou y renoncer, dans les cas suivants:\na. il existe un motif au sens de l’art. 26, al. 1, let. b, ou 2, let. b, ou un devoir légal de garder le secret qui l’interdit;\nb. l’information est impossible à fournir ou exige des efforts disproportionnés;\nc. l’information de la personne concernée peut être garantie de manière équivalente par une communication publique.\n5bis Le PFPDT peut, avec l’accord du responsable du traitement, transmettre l’annonce à l’Office fédéral de la cybersécurité pour que celui-ci analyse l’incident. La communication peut contenir des données personnelles, y compris des données sensibles relatives à des poursuites ou à des sanctions pénales ou administratives visant le responsable du traitement.\n6 Une annonce fondée sur le présent article ne peut être utilisée dans le cadre d’une procédure pénale contre la personne tenue d’annoncer qu’avec son consentement.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Introduit par le ch. II 2 de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1er avr. 2025 (RO 2024 257; 2025 168, 173; FF 2023 84)."
+        ]
       },
       "art_25": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_25",
@@ -5262,7 +5265,7 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_31",
         "num": "Art. 31",
         "heading": "Motifs justificatifs",
-        "text": "1 Une atteinte à la personnalité est illicite à moins d’être justifiée par le consentement de la personne concernée, par un intérêt privé ou public prépondérant, ou par la loi.\n2 Les intérêts prépondérants du responsable du traitement entrent notamment en considération dans les cas suivants:\na. le traitement est en relation directe avec la conclusion ou l’exécution d’un contrat et les données traitées concernent le cocontractant;\nb. le traitement s’inscrit dans un rapport de concurrence économique actuel ou futur avec une autre personne, à condition toutefois qu’aucune donnée personnelle traitée ne soit communiquée à des tiers; ne sont pas considérées comme des tiers au sens de cette disposition les entreprises appartenant au même groupe que le responsable du traitement;\nc. les données personnelles sont traitées dans le but d’évaluer la solvabilité de la personne concernée pour autant que les conditions suivantes soient réunies:\n1. il ne s’agit pas de données sensibles ni d’un profilage à risque élevé,\n2. les données ne sont communiquées à des tiers que s’ils en ont besoin pour conclure ou exécuter un contrat avec la personne concernée,\n3. les données ne datent pas de plus de dix ans,\n4. la personne concernée est majeure;\nd. les données personnelles sont traitées de manière professionnelle exclusivement en vue d’une publication dans la partie rédactionnelle d’un média à caractère périodique ou, si la publication n’a pas lieu, servent exclusivement d’instrument de travail personnel;\ne. les données personnelles sont traitées à des fins ne se rapportant pas à des personnes, notamment dans le cadre de la recherche, de la planification ou de la statistique, si les conditions suivantes sont réunies:\n1. le responsable du traitement anonymise les données dès que la finalité du traitement le permet; si une anonymisation est impossible ou exige des efforts disproportionnés, il prend des mesures appropriées afin que les personnes concernées ne puissent pas être identifiées,\n2. s’il s’agit de données sensibles, le responsable du traitement ne les communique à des tiers que sous une forme ne permettant pas d’identifier la personne concernée; si cela n’est pas possible, des mesures doivent êtres prises qui garantissent que les tiers ne traitent les données qu’à des fins ne se rapportant pas à des personnes,\n3. les résultats sont publiés sous une forme ne permettant pas d’identifier les personnes concernées;\nf. les données personnelles recueillies concernent une personnalité publique et se réfèrent à son activité publique.",
+        "text": "1 Une atteinte à la personnalité est illicite à moins d’être justifiée par le consentement de la personne concernée, par un intérêt privé ou public prépondérant, ou par la loi.\n2 Les intérêts prépondérants du responsable du traitement entrent notamment en considération dans les cas suivants:\na. le traitement est en relation directe avec la conclusion ou l’exécution d’un contrat et les données traitées concernent le cocontractant;\nb. le traitement s’inscrit dans un rapport de concurrence économique actuel ou futur avec une autre personne, à condition toutefois qu’aucune donnée personnelle traitée ne soit communiquée à des tiers; ne sont pas considérées comme des tiers au sens de cette disposition les entreprises appartenant au même groupe que le responsable du traitement;\nc. les données personnelles sont traitées dans le but d’évaluer la solvabilité de la personne concernée pour autant que les conditions suivantes soient réunies:\n1. il ne s’agit pas de données sensibles ni d’un profilage à risque élevé,\n2. les données ne sont communiquées à des tiers que s’ils en ont besoin pour conclure ou exécuter un contrat avec la personne concernée,\n3. les données ne datent pas de plus de dix ans,\n4. la personne concernée est majeure;\nd. les données personnelles sont traitées de manière professionnelle exclusivement en vue d’une publication dans la partie rédactionnelle d’un média à caractère périodique ou, si la publication n’a pas lieu, servent exclusivement d’instrument de travail personnel;\ne. les données personnelles sont traitées à des fins ne se rapportant pas à des personnes, notamment dans le cadre de la recherche, de la planification ou de la statistique, si les conditions suivantes sont réunies:\n1. le responsable du traitement anonymise les données dès que la finalité du traitement le permet; si une anonymisation est impossible ou exige des efforts disproportionnés, il prend des mesures appropriées afin que les personnes concernées ne puissent pas être identifiées,\n2. s’il s’agit de données sensibles, le responsable du traitement ne les communique à des tiers que sous une forme ne permettant pas d’identifier la personne concernée; si cela n’est pas possible, des mesures doivent être prises qui garantissent que les tiers ne traitent les données qu’à des fins ne se rapportant pas à des personnes,\n3. les résultats sont publiés sous une forme ne permettant pas d’identifier les personnes concernées;\nf. les données personnelles recueillies concernent une personnalité publique et se réfèrent à son activité publique.",
         "abroge": false,
         "notes": []
       },
@@ -5368,19 +5371,33 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_43",
         "num": "Art. 43",
         "heading": "Élection et statut",
-        "text": "1 L’Assemblée fédérale (Chambres réunies) élit le chef du PFPDT (le préposé).\n2 Quiconque a le droit de vote en matière fédérale est éligible.\n3 Pour autant que la présente loi n’en dispose pas autrement, les rapports de travail du préposé sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers).\n4 Le préposé exerce ses fonctions de manière indépendante et sans recevoir ni solliciter d’instructions de la part d’une autorité ou d’un tiers. Il est rattaché administrativement à la Chancellerie fédérale.\n5 Il dispose d’un secrétariat permanent et de son propre budget. Il engage son personnel.\n6 Il n’est pas soumis au système d’évaluation prévu à l’art. 4, al. 3, LPers.",
+        "text": "1 L’Assemblée fédérale (Chambres réunies) élit le chef du PFPDT (le préposé).\n2 Quiconque a le droit de vote en matière fédérale est éligible.\n3 Pour autant que la présente loi n’en dispose pas autrement, les rapports de travail du préposé sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers). Le préposé est assuré jusqu’à l’âge de 65 ans révolus auprès de la caisse de pensions PUBLICA contre les conséquences économiques de la vieillesse, de l’invalidité et du décès. Sur demande du préposé, la prévoyance vieillesse est maintenue au-delà de l’âge de 65 ans jusqu’à la cessation des rapports de travail mais, au plus tard, jusqu’à la fin de l’année au cours de laquelle le préposé atteint l’âge de 68 ans. Dans ce cas, le PFPDT finance les cotisations d’épargne de l’employeur.\n3bis L’Assemblée fédérale édicte par voie d’ordonnance les dispositions d’exécution relatives aux rapports de travail du préposé.\n4 Le préposé exerce ses fonctions de manière indépendante et sans recevoir ni solliciter d’instructions de la part d’une autorité ou d’un tiers. Il est rattaché administrativement à la Chancellerie fédérale.\n5 Il dispose d’un secrétariat permanent et de son propre budget. Il engage son personnel.\n6 Il n’est pas soumis au système d’évaluation prévu à l’art. 4, al. 3, LPers.",
         "abroge": false,
         "notes": [
-          "RS 172.220.1"
+          "RS 172.220.1",
+          "2e à 4e phrases introduites par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).",
+          "Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
         ]
       },
       "art_44": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_44",
         "num": "Art. 44",
         "heading": "Durée, renouvellement et fin des rapports de fonction",
-        "text": "1 La période de fonction du préposé est de quatre ans et peut être renouvelée deux fois. Elle débute le 1er janvier suivant le début de la législature du Conseil national.\n2 Le préposé peut demander à l’Assemblée fédérale, en respectant un délai de six mois, de mettre fin à la période de fonction pour la fin d’un mois.\n3 L’Assemblée fédérale (Chambres réunies) peut révoquer le préposé avant la fin de sa période de fonction:\na. s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou par négligence grave;\nb. s’il a durablement perdu la capacité d’exercer sa fonction.",
+        "text": "1 La période de fonction du préposé est de quatre ans et peut être renouvelée deux fois. Elle débute le 1er janvier suivant le début de la législature du Conseil national.\n2 Le préposé peut résilier ses rapports de travail pour la fin de chaque mois moyennant un délai de congé de six mois. La Commission judiciaire peut, dans des cas particuliers, accorder au préposé un délai de congé plus court lorsqu’aucun intérêt essentiel ne s’y oppose.\n3 L’Assemblée fédérale (Chambres réunies) peut révoquer le préposé avant la fin de sa période de fonction:\na. s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou par négligence grave;\nb. s’il a durablement perdu la capacité d’exercer sa fonction.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Nouvelle teneur selon le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
+        ]
+      },
+      "art_44a": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_44a",
+        "num": "Art. 44a",
+        "heading": "Avertissement",
+        "text": "La Commission judiciaire peut adresser un avertissement au préposé si elle constate qu’il a violé ses devoirs de fonction.",
+        "abroge": false,
+        "notes": [
+          "Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
+        ]
       },
       "art_45": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_45",
@@ -5402,9 +5419,21 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_47",
         "num": "Art. 47",
         "heading": "Activité accessoire",
-        "text": "1 Le préposé ne peut exercer aucune activité accessoire.\n2 L’Assemblée fédérale (Chambres réunies) peut autoriser le préposé à exercer une activité accessoire, pour autant que l’exercice de la fonction ainsi que l’indépendance et la réputation du PFPDT n’en soient pas affectés. Sa décision est publiée.",
+        "text": "1 Le préposé ne peut exercer aucune activité accessoire.\n2 La Commission judiciaire peut autoriser le préposé à exercer une activité accessoire, pour autant que l’exercice de la fonction ainsi que l’indépendance et la réputation du PFPDT n’en soient pas affectés. Sa décision est publiée.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Nouvelle teneur selon le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
+        ]
+      },
+      "art_47a": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_47a",
+        "num": "Art. 47a",
+        "heading": "Récusation",
+        "text": "Si la récusation du préposé est contestée, le président de la cour du Tribunal administratif fédéral compétente en matière de protection des données statue.",
+        "abroge": false,
+        "notes": [
+          "Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
+        ]
       },
       "art_48": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_48",
@@ -5488,7 +5517,9 @@
         "heading": "Information",
         "text": "1 Le PFPDT remet annuellement un rapport sur son activité à l’Assemblée fédérale. Il transmet simultanément ce rapport au Conseil fédéral. Le rapport est publié.\n2 S’il en va de l’intérêt général, le PFPDT informe le public de ses constatations et de ses décisions.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Erratum de la CdR de l'Ass. féd. du 2 juil. 2025, publié le 7 juil. 2025, ne concerne que le texte italien (RO 2025 444)."
+        ]
       },
       "art_58": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_58",
@@ -5612,9 +5643,21 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_72",
         "num": "Art. 72",
         "heading": "Disposition transitoire relative à l’élection et à la fin des rapports de travail du préposé",
-        "text": "L’ancien droit s’applique à l’élection et à la fin des rapports de travail du préposé jusqu’à la fin de la législature au cours de laquelle la présente loi entre en vigueur.",
+        "text": "1 L’ancien droit s’applique à l’élection et à la fin des rapports de travail du préposé jusqu’à la fin de la législature au cours de laquelle la présente loi entre en vigueur.\n2 Si, lors de la première élection du préposé par l’Assemblée fédérale (Chambres réunies), l’ancien titulaire du poste est élu, le nouveau mandat du préposé commence le jour suivant l’élection.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
+        ]
+      },
+      "art_72a": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_72a",
+        "num": "Art. 72a",
+        "heading": "Disposition transitoire concernant les rapports de travail du préposé",
+        "text": "Les rapports de travail du préposé établis en vertu de l’ancien droit sont régis par celui-ci.",
+        "abroge": false,
+        "notes": [
+          "Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432)."
+        ]
       },
       "art_73": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_73",
@@ -5628,17 +5671,17 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_74",
         "num": "Art. 74",
         "heading": "Référendum et entrée en vigueur",
-        "text": "1 La présente loi est sujette au référendum.\n2 Le Conseil fédéral fixe la date de l’entrée en vigueur.\nConseil national, 25 septembre 2020\nLa présidente: Isabelle Moret\nLe secrétaire: Pierre-Hervé Freléchoz\nConseil des Etats, 25 septembre 2020\nLe président: Hans Stöckli\nLa secrétaire: Martina Buol\nExpiration du délai référendaire et entrée en vigueur\n1 Le délai référendaire s’appliquant à la présente loi a expiré le 14 janvier 2021 sans avoir été utilisé.\n2 La présente loi entre en vigueur le 1er septembre 2023.\n31 août 2022\nAu nom du Conseil fédéral suisse:\nLe président de la Confédération, Ignazio Cassis\nLe chancelier de la Confédération, Walter Thurnherr",
+        "text": "1 La présente loi est sujette au référendum.\n2 Le Conseil fédéral fixe la date de l’entrée en vigueur.\nDate de l’entrée en vigueur: 1er septembre 2023",
         "abroge": false,
         "notes": [
-          "FF 2020 7397"
+          "ACF du 31 août 2022"
         ]
       }
     }
   },
   "ocpd": {
     "law_uri": "https://fedlex.data.admin.ch/eli/cc/2022/569",
-    "xml_source": "https://fedlex.data.admin.ch/eli/oc/2022/569",
+    "xml_source": "https://fedlex.data.admin.ch/eli/cc/2022/569/20230901",
     "language": "fr",
     "articles": {
       "art_1": {
@@ -5747,15 +5790,17 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/569/art_13",
         "num": "Art. 13",
         "heading": "Abrogation d’un autre acte",
-        "text": "RO 2007 5003; 2010 949; 2016 3447 L’ordonnance du 28 septembre 2007 sur les certifications en matière de protection des données est abrogée.",
+        "text": "L’ordonnance du 28 septembre 2007 sur les certifications en matière de protection des données est abrogée.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "[RO 2007 5003; 2010 949; 2016 3447]"
+        ]
       },
       "art_14": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/569/art_14",
         "num": "Art. 14",
         "heading": "Entrée en vigueur",
-        "text": "er La présente ordonnance entre en vigueur le 1 septembre 2023.\n31 août 2022\nAu nom du Conseil fédéral suisse:\nLe président de la Confédération, Ignazio Cassis\nLe chancelier de la Confédération, Walter Thurnherr",
+        "text": "La présente ordonnance entre en vigueur le 1er septembre 2023.",
         "abroge": false,
         "notes": []
       }
@@ -5763,7 +5808,7 @@
   },
   "ocys": {
     "law_uri": "https://fedlex.data.admin.ch/eli/cc/2025/169",
-    "xml_source": "https://fedlex.data.admin.ch/eli/oc/2025/169",
+    "xml_source": "https://fedlex.data.admin.ch/eli/cc/2025/169/20250401",
     "language": "fr",
     "articles": {
       "art_1": {
@@ -5928,7 +5973,7 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2025/169/art_19",
         "num": "Art. 19",
         "heading": "Entrée en vigueur",
-        "text": "La présente ordonnance entre en vigueur le 1er avril 2025.\n7 mars 2025\nAu nom du Conseil fédéral suisse:\nLa présidente de la Confédération, Karin Keller-Sutter\nLe chancelier de la Confédération, Viktor Rossi",
+        "text": "La présente ordonnance entre en vigueur le 1er avril 2025.",
         "abroge": false,
         "notes": []
       }
@@ -5936,7 +5981,7 @@
   },
   "opdo": {
     "law_uri": "https://fedlex.data.admin.ch/eli/cc/2022/568",
-    "xml_source": "https://fedlex.data.admin.ch/eli/oc/2022/568",
+    "xml_source": "https://fedlex.data.admin.ch/eli/cc/2022/568/20251201",
     "language": "fr",
     "articles": {
       "art_1": {
@@ -5967,9 +6012,15 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_4",
         "num": "Art. 4",
         "heading": "Journalisation",
-        "text": "1 Lors de traitements automatisés de données sensibles à grande échelle ou de profilage à risque élevé et lorsque les mesures préventives ne suffisent pas à garantir la protection des données, le responsable du traitement privé et son sous-traitant privé journalisent au moins l’enregistrement, la modification, la lecture, la communication, l’effacement et la destruction des données. La journalisation est notamment nécessaire lorsque, sans cette mesure, il n’est pas possible de vérifier a posteriori que les données ont été traitées conformément aux finalités pour lesquelles elles ont été collectées ou communiquées.\n2 Lors du traitement automatisé de données personnelles, l’organe fédéral responsable et son sous-traitant journalisent au moins l’enregistrement, la modification, la lecture, la communication, l’effacement et la destruction des données.\n3 Pour les données personnelles généralement accessibles au public, l’enregistrement, la modification, l’effacement et la destruction des données doivent au moins être journalisés.\n4 La journalisation doit fournir des informations sur l’identité de la personne qui a effectué le traitement, la nature, la date et l’heure du traitement et, cas échéant, l’identité du destinataire des données.\n5 Les procès-verbaux de journalisation sont conservés durant au moins un an, séparément du système dans lequel les données personnelles sont traitées. Ils sont accessibles uniquement aux organes et aux personnes chargés de vérifier l’application des dispositions relatives à la protection des données personnelles ou de préserver ou restaurer la confidentialité, l’intégrité, la disponibilité et la traçabilité des données, et ne peuvent être utilisés qu’à cette fin.",
+        "text": "1 Lors de traitements automatisés de données sensibles à grande échelle ou de profilages à risque élevé et lorsque les mesures préventives ne suffisent pas à garantir la protection des données, le responsable du traitement privé et son sous-traitant privé journalisent au moins l’enregistrement, la modification, la communication, l’effacement et la destruction des données ainsi que l’accès aux données. La journalisation est notamment nécessaire lorsque, sans cette mesure, il n’est pas possible de vérifier a posteriori que les données ont été traitées conformément aux finalités pour lesquelles elles ont été collectées ou communiquées.\n2 Lors de traitements automatisés de données sensibles, de profilages et de traitements automatisés de données soumis à la directive (UE) 2016/680, l’organe fédéral responsable et son sous-traitant journalisent au moins l’enregistrement, la modification, la communication, l’effacement et la destruction des données ainsi que l’accès aux données. Lors d’autres traitements automatisés de données, ils évaluent au préalable le risque pour les droits fondamentaux des personnes concernées. Ils déterminent sur cette base, ainsi qu’en tenant compte de l’état des connaissances et des coûts de mise en œuvre, si et dans quelle mesure les opérations précitées doivent être journalisées. Pour l’évaluation du risque, ils tiennent notamment compte du type de données traitées, ainsi que de la finalité, de la nature, de l’étendue et des circonstances du traitement.\n2bis L’examen de la journalisation au sens de l’al. 2 est consigné par écrit. Le résultat et le contenu de l’examen sont communiqués, sur demande, au Préposé fédéral à la protection des données et à la transparence (PFPDT).\n3 Pour les données personnelles accessibles à tout un chacun, l’enregistrement, la modification, l’effacement et la destruction des données doivent au moins être journalisés dans les cas prévus aux al. 1 et 2, 1re phrase.\n4 La journalisation doit fournir des informations sur l’identité de la personne qui a effectué le traitement, la nature, la date et l’heure du traitement et, cas échéant, l’identité du destinataire des données.\n5 Les procès-verbaux de journalisation sont conservés durant au moins un an, séparément du système dans lequel les données personnelles sont traitées. Ils sont accessibles uniquement aux organes et aux personnes chargés de vérifier l’application des dispositions relatives à la protection des données personnelles ou de préserver ou restaurer la confidentialité, l’intégrité, la disponibilité et la traçabilité des données, et ne peuvent être utilisés qu’à cette fin.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).",
+          "Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, version du JO L 119 du 4.5.2016, p. 89.",
+          "Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).",
+          "Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).",
+          "Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694)."
+        ]
       },
       "art_5": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_5",
@@ -5999,9 +6050,11 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_8",
         "num": "Art. 8",
         "heading": "Évaluation du niveau de protection adéquat des données d’un État, d’un territoire, d’un secteur déterminé dans un État, ou d’un organisme international",
-        "text": "1 Les États, les territoires, les secteurs déterminés dans un État, et les organismes internationaux avec un niveau de protection adéquat sont mentionnés à l’annexe 1.\n2 Pour évaluer si un État, un territoire, un secteur déterminé dans un État, ou un organisme international garantit un niveau de protection adéquat, les critères suivants sont en particulier pris en compte:\na. les engagements internationaux de l’État ou de l’organisme international, notamment en matière de protection des données;\nb. l’état de droit et le respect des droits de l’homme;\nc. la législation applicable, notamment en matière de protection des données, de même que sa mise en œuvre et la jurisprudence y relative;\nd. la garantie effective des droits des personnes concernées et des voies de droit;\ne. le fonctionnement effectif d’une ou de plusieurs autorités indépendantes chargées de la protection des données dans l’État concerné, ou auxquelles un organisme international est soumis, et disposant de pouvoirs et de compétences suffisants.\n3 Le Préposé fédéral à la protection des données et à la transparence (PFPDT) est consulté lors de chaque évaluation. Les appréciations effectuées par des organismes internationaux ou des autorités étrangères chargées de la protection des données peuvent être prises en compte.\n4 L’adéquation du niveau de protection est réévaluée périodiquement.\n5 Les évaluations doivent être publiées.\n6 Lorsque l’évaluation visée à l’al. 4 ou que d’autres informations indiquent que le niveau de protection adéquat n’est plus garanti, l’annexe 1 est modifiée sans effet sur les communications de données déjà effectuées.",
+        "text": "1 Les États, les territoires, les secteurs déterminés dans un État, et les organismes internationaux avec un niveau de protection adéquat sont mentionnés à l’annexe 1.\n2 Pour évaluer si un État, un territoire, un secteur déterminé dans un État, ou un organisme international garantit un niveau de protection adéquat, les critères suivants sont en particulier pris en compte:\na. les engagements internationaux de l’État ou de l’organisme international, notamment en matière de protection des données;\nb. l’état de droit et le respect des droits de l’homme;\nc. la législation applicable, notamment en matière de protection des données, de même que sa mise en œuvre et la jurisprudence y relative;\nd. la garantie effective des droits des personnes concernées et des voies de droit;\ne. le fonctionnement effectif d’une ou de plusieurs autorités indépendantes chargées de la protection des données dans l’État concerné, ou auxquelles un organisme international est soumis, et disposant de pouvoirs et de compétences suffisants.\n3 Le PFPDT est consulté lors de chaque évaluation. Les appréciations effectuées par des organismes internationaux ou des autorités étrangères chargées de la protection des données peuvent être prises en compte.\n4 L’adéquation du niveau de protection est réévaluée périodiquement.\n5 Les évaluations doivent être publiées.\n6 Lorsque l’évaluation visée à l’al. 4 ou que d’autres informations indiquent que le niveau de protection adéquat n’est plus garanti, l’annexe 1 est modifiée sans effet sur les communications de données déjà effectuées.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694)."
+        ]
       },
       "art_9": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_9",
@@ -6127,7 +6180,7 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_24",
         "num": "Art. 24",
         "heading": "Exception à l’obligation de tenir un registre des activités de traitement",
-        "text": "er Les entreprises et autres organismes de droit privé employant moins de 250 collaborateurs au 1 janvier d’une année, ainsi que les personnes physiques, sont déliés de leur obligation de tenir un registre des activités de traitement, à moins que l’une des conditions suivantes soit remplie:\na. le traitement porte sur des données sensibles à grande échelle;\nb. le traitement constitue un profilage à risque élevé.",
+        "text": "Les entreprises et autres organismes de droit privé employant moins de 250 collaborateurs au 1er janvier d’une année, ainsi que les personnes physiques, sont déliés de leur obligation de tenir un registre des activités de traitement, à moins que l’une des conditions suivantes soit remplie:\na. le traitement porte sur des données sensibles à grande échelle;\nb. le traitement constitue un profilage à risque élevé.",
         "abroge": false,
         "notes": []
       },
@@ -6235,6 +6288,16 @@
         "abroge": false,
         "notes": []
       },
+      "art_37a": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_37a",
+        "num": "Art. 37a",
+        "heading": "Conclusion et modification de déclarations d’intention",
+        "text": "Le PFPDT rend compte chaque année au Conseil fédéral des déclarations d’intention relatives à la coopération avec des autorités étrangères chargées de la protection des données qu’il a conclues et modifiées.",
+        "abroge": false,
+        "notes": [
+          "Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694)."
+        ]
+      },
       "art_38": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_38",
         "num": "Art. 38",
@@ -6264,10 +6327,13 @@
       "art_41": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_41",
         "num": "Art. 41",
-        "heading": "Collaboration avec le NCSC",
-        "text": "1 Le PFPDT peut, avec l’accord du responsable du traitement tenu d’annoncer, transmettre l’annonce d’une violation de la sécurité des données au Centre national pour la cybersécurité (NCSC) pour que celui-ci analyse l’incident. La communication peut contenir des données personnelles.\n2 Le PFPDT invite le NCSC à se prononcer avant d’ordonner à l’organe fédéral de prendre les mesures visées à l’art. 8 LPD.",
+        "heading": "Collaboration avec l’Office fédéral de la cybersécurité",
+        "text": "1 …\n2 Le PFPDT invite l’Office fédéral de la cybersécurité à se prononcer avant d’ordonner à l’organe fédéral de prendre les mesures visées à l’art. 8 LPD.",
         "abroge": false,
-        "notes": []
+        "notes": [
+          "Nouvelle teneur selon le ch. II 7 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).",
+          "Abrogé par l’annexe ch. 2 de l’O du 7 mars 2025 sur la cybersécurité, avec effet au 1er avr. 2025 (RO 2025 169)."
+        ]
       },
       "art_42": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_42",
@@ -6307,17 +6373,18 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_46",
         "num": "Art. 46",
         "heading": "Dispositions transitoires",
-        "text": "1 Pour les traitements qui ne sont pas soumis à la directive (UE) 2016/680, l’art. 4, al. 2, s’applique au plus tard après trois ans à compter de l’entrée en vigueur de la présente ordonnance ou au plus tard à la fin du cycle de vie du système. Dans l’intervalle, ces traitements sont régis par l’art. 4, al. 1.\n2 L’art. 8, al. 5, ne s’applique pas aux évaluations effectuées avant l’entrée en vigueur de la présente ordonnance.\n3 L’art. 31 ne s’applique pas aux activités de traitement automatisé prévues pour lesquelles l’approbation du projet ou la décision de le développer a déjà été prise au moment de l’entrée en vigueur de la présente ordonnance.",
+        "text": "1 Pour les traitements automatisés de données personnelles planifiés ou ayant débuté avant l’entrée en vigueur de la modification du 29 octobre 2025, l’examen de la journalisation au sens de l’art. 4, al. 2, doit être effectué d’ici au 31 décembre 2026. Si la journalisation s’avère nécessaire, elle doit être mise en œuvre d’ici au 31 décembre 2029. Les traitements automatisés de données sensibles, les profilages et les traitements automatisés de données soumis à la directive (UE) 2016/680 ne sont pas visés par la présente disposition.\n2 L’art. 8, al. 5, ne s’applique pas aux évaluations effectuées avant l’entrée en vigueur de la présente ordonnance.\n3 L’art. 31 ne s’applique pas aux activités de traitement automatisé prévues pour lesquelles l’approbation du projet ou la décision de le développer a déjà été prise au moment de l’entrée en vigueur de la présente ordonnance.",
         "abroge": false,
         "notes": [
-          "Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89."
+          "Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, version du JO L 119 du 4.5.2016, p. 89.",
+          "Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694)."
         ]
       },
       "art_47": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2022/568/art_47",
         "num": "Art. 47",
         "heading": "Entrée en vigueur",
-        "text": "er La présente ordonnance entre en vigueur le 1 septembre 2023.\n31 août 2022\nAu nom du Conseil fédéral suisse:\nLe président de la Confédération, Ignazio Cassis\nLe chancelier de la Confédération, Walter Thurnherr",
+        "text": "La présente ordonnance entre en vigueur le 1er septembre 2023.",
         "abroge": false,
         "notes": []
       }
@@ -6325,7 +6392,7 @@
   },
   "osi": {
     "law_uri": "https://fedlex.data.admin.ch/eli/cc/2023/735",
-    "xml_source": "https://fedlex.data.admin.ch/eli/oc/2023/735",
+    "xml_source": "https://fedlex.data.admin.ch/eli/cc/2023/735/20250501",
     "language": "fr",
     "articles": {
       "art_1": {
@@ -6340,11 +6407,13 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_2",
         "num": "Art. 2",
         "heading": "Champ d’application",
-        "text": "(art. 2 et 3 LSI)\n1 La présente ordonnance s’applique:\na. au Conseil fédéral;\nb. aux départements;\nc. à la Chancellerie fédérale (ChF), aux secrétariats généraux, aux groupements et aux offices fédéraux;\nd. à l’armée.\n2 Les dispositions suivantes de la LSI et de la présente ordonnance s’appliquent aux unités de l’administration fédérale décentralisée au sens de l’art. 2, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA) et aux organisations visées à l’art. 2, al. 4, LOGA:\na. les art. 5, 6, 9, 10, 12 à 15, 20 à 23 et 27 à 73 LSI et les art. 16, 21, 24, 26, 32, 34 et 35 de la présente ordonnance, lorsqu’elles traitent des informations classifiées de la Confédération;\nb. les art. 5, 6, 9, 10 et 16 à 73 LSI et les art. 10 à 12, 27 et 29 à 35 de la présente ordonnance, lorsqu’elles accèdent aux moyens informatiques des fournisseurs internes de prestations informatiques visés à l’art. 9 de l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique (OTNI) ou délèguent l’exploitation de leurs moyens informatiques à ces fournisseurs.\n3 La ChF et les départements peuvent, dans leur domaine de compétence, soumettre les unités de l’administration fédérale décentralisée qui exercent constamment des activités sensibles à l’ensemble des dispositions de la LSI.\n4 Les dispositions suivantes de la présente ordonnance s’appliquent aux cantons, sous réserve de l’art. 3, al. 2, LSI:\na. les dispositions de la section 4, lors du traitement d’informations classifiées de la Confédération;\nb. les art. 28 à 30 et 34, lors de l’accès aux moyens informatiques de la Confédération.\n5 Le Groupement Défense assume pour l’armée les tâches, compétences et responsabilités que la présente ordonnance assigne aux unités administratives visées à l’art. 2, al. 1, let. c.",
+        "text": "(art. 2 et 3 LSI)\n1 La présente ordonnance s’applique:\na. au Conseil fédéral;\nb. aux départements;\nc. à la Chancellerie fédérale (ChF), aux secrétariats généraux, aux groupements et aux offices fédéraux;\nd. à l’armée.\n2 Les dispositions suivantes de la LSI et de la présente ordonnance s’appliquent aux unités de l’administration fédérale décentralisée au sens de l’art. 2, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA) et aux organisations et personnes visées à l’art. 2, al. 4, LOGA:\na. les art. 5, 6, 9, 10, 12 à 15, 20 à 23 et 27 à 73 LSI et les art. 16, 21, 24, 26, 32, 34 et 35 de la présente ordonnance, lorsqu’elles traitent des informations classifiées de la Confédération;\nb. les art. 5, 6, 9, 10 et 16 à 73 LSI et 10 à 12, 27 et 29 à 35 de la présente ordonnance, lorsqu’elles accèdent aux moyens informatiques des fournisseurs internes de prestations informatiques visés à l’art. 10 de l’ordonnance du 2 avril 2025 sur la numérisation (ONum) ou délèguent l’exploitation de leurs moyens informatiques à ces fournisseurs.\n3 La ChF et les départements peuvent, dans leur domaine de compétence, soumettre les unités de l’administration fédérale décentralisée qui exercent constamment des activités sensibles à l’ensemble des dispositions de la LSI.\n4 Les dispositions suivantes de la présente ordonnance s’appliquent aux cantons, sous réserve de l’art. 3, al. 2, LSI:\na. les dispositions de la section 4, lors du traitement d’informations classifiées de la Confédération;\nb. les art. 28 à 30 et 34, lors de l’accès aux moyens informatiques de la Confédération.\n5 Le Groupement Défense assume pour l’armée les tâches, compétences et responsabilités que la présente ordonnance assigne aux unités administratives visées à l’art. 2, al. 1, let. c.",
         "abroge": false,
         "notes": [
           "RS 172.010",
-          "RS 172.010.58"
+          "Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).",
+          "Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235).",
+          "RS 172.019.1"
         ]
       },
       "art_3": {
@@ -6399,20 +6468,22 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_9",
         "num": "Art. 9",
         "heading": "Autorisation et liste des exceptions",
-        "text": "(art. 7, al. 1, LSI)\n1 Si une unité administrative n’est pas en mesure d’observer une consigne contraignante pour elle d’une directive générale et abstraite visée à l’art. 85 LSI concernant un objet à protéger, elle doit obtenir une autorisation exceptionnelle du service ayant émis la directive.\n2 Si une exception relevant du domaine de compétence du service spécialisé de la Confédération pour la sécurité de l’information concerne également des directives de la ChF sur la transformation numérique et la gouvernance de l’informatique, le service spécialisé de la Confédération pour la sécurité de l’information consulte au préalable le délégué TNI visé à l’art. 4, al. 1, OTNI.\n3 Les unités administratives visées à l’art. 2, al. 1, let. c, les départements et le service spécialisé de la Confédération pour la sécurité de l’information établissent la liste de leurs autorisations exceptionnelles en vigueur.",
+        "text": "(art. 7, al. 1, LSI)\n1 Si une unité administrative n’est pas en mesure d’observer une consigne contraignante pour elle d’une directive générale et abstraite visée à l’art. 85 LSI concernant un objet à protéger, elle doit obtenir une autorisation exceptionnelle du service ayant émis la directive.\n2 Si une exception relevant du domaine de compétence du service spécialisé de la Confédération pour la sécurité de l’information concerne également des directives de la ChF sur la transformation numérique et la gouvernance de l’informatique, le service spécialisé consulte au préalable le délégué TNI.\n3 Les unités administratives visées à l’art. 2, al. 1, let. c, les départements et le service spécialisé de la Confédération pour la sécurité de l’information établissent la liste de leurs autorisations exceptionnelles en vigueur.",
         "abroge": false,
         "notes": [
-          "RS 172.010.58"
+          "Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235)."
         ]
       },
       "art_10": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_10",
         "num": "Art. 10",
         "heading": "Collaboration avec les tiers",
-        "text": "(art. 9 LSI)\n1 Les unités administratives visées à l’art. 2, al. 1, let. c, évaluent les risques pour leurs objets à protéger lors de la collaboration avec des tiers et leur dépendance vis-à-vis de tiers.\n2 Les services d’achat visés aux art. 9 et 10 de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale (Org‑OMP) collaborent à l’évaluation et mettent les informations nécessaires à disposition.\n3 Le service spécialisé de la Confédération pour la sécurité de l’information, après avoir consulté l’OFCS et la Conférence des achats de la Confédération visée à l’art. 24 Org‑OMP, émet des recommandations quant aux dispositions relatives à la sécurité de l’information devant figurer dans tous les contrats d’acquisition ou de prestation de la Confédération.",
+        "text": "(art. 9 LSI)\n1 Les unités administratives visées à l’art. 2, al. 1, let. c, évaluent les risques pour leurs objets à protéger lors de la collaboration avec des tiers et leur dépendance vis-à-vis de tiers.\n2 Les services d’achat centraux visés à l’art. 5 de l’ordonnance du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale (Org‑OMP) collaborent à l’évaluation et mettent les informations nécessaires à disposition.\n3 Le service spécialisé de la Confédération pour la sécurité de l’information, après avoir consulté l’OFCS et la Conférence des achats de la Confédération visée à l’art. 30 Org OMP, émet des recommandations quant aux dispositions relatives à la sécurité de l’information devant figurer dans tous les contrats d’acquisition ou de prestation de la Confédération.",
         "abroge": false,
         "notes": [
-          "RS 172.056.15"
+          "RS 172.056.15",
+          "Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).",
+          "Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224)."
         ]
       },
       "art_11": {
@@ -6443,10 +6514,11 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_14",
         "num": "Art. 14",
         "heading": "Compte rendu",
-        "text": "(art. 7, al. 1, 81, al. 2, let. c, et 83, al. 1, let. h, LSI)\n1 La ChF, les départements, l’OFCS et les fournisseurs internes de prestations informatiques visés à l’art. 9 OTNI rendent compte chaque année au service spécialisé de la Confédération pour la sécurité de l’information de la situation en matière de sécurité de l’information dans leur domaine de compétence. Ils collectent les informations nécessaires auprès des unités administratives et de leurs fournisseurs de prestations.\n2 Le service spécialisé de la Confédération pour la sécurité de l’information rend compte chaque année au Conseil fédéral de la situation en matière de sécurité de l’information au sein de la Confédération.\n3 Il coordonne les comptes rendus avec les autorités visées à l’art. 2, al. 1, LSI.",
+        "text": "(art. 7, al. 1, 81, al. 2, let. c, et 83, al. 1, let. h, LSI)\n1 La ChF, les départements, l’OFCS et les fournisseurs internes de prestations informatiques visés à l’art. 10 ONum rendent compte chaque année au service spécialisé de la Confédération pour la sécurité de l’information de la situation en matière de sécurité de l’information dans leur domaine de compétence. Ils collectent les informations nécessaires auprès des unités administratives et de leurs fournisseurs de prestations.\n2 Le service spécialisé de la Confédération pour la sécurité de l’information rend compte chaque année au Conseil fédéral de la situation en matière de sécurité de l’information au sein de la Confédération.\n3 Il coordonne les comptes rendus avec les autorités visées à l’art. 2, al. 1, LSI.",
         "abroge": false,
         "notes": [
-          "RS 172.010.58"
+          "RS 172.019.1",
+          "Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235)."
         ]
       },
       "art_15": {
@@ -6501,10 +6573,10 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_21",
         "num": "Art. 21",
         "heading": "Directives relatives au traitement",
-        "text": "(art. 6, al. 2, 84, al. 1, et 85 LSI)\n1 Le service spécialisé de la Confédération pour la sécurité de l’information émet des directives générales et abstraites s’appliquant à toutes les organisations visées à l’art. 2, al. 1 à 3, qui concernent le traitement des informations classifiées et fixe les exigences de sécurité minimales en matière d’organisation, de personnel et de construction, de même que sur le plan technique. Il tient compte pour ce faire des normes internationales en la matière.\n2 Il consulte au préalable les services suivants:\na. l’OFCS;\nb. le service cryptographique de l’armée;\nc. les services ayant la compétence d’acheter des biens cryptologiques visés à l’art. 10, al. 1, let. d, Org‑OMP;\nd. les organes de l’administration fédérale et de l’armée responsables de la sécurité des objets.\n3 La ChF règle le traitement des affaires classifiées du Conseil fédéral.\n4 Le traitement des informations classifiées provenant de l’étranger est régi par les prescriptions correspondant à l’échelon de classification étranger. Les dispositions différentes figurant dans un traité international visé à l’art. 87 LSI sont réservées.",
+        "text": "(art. 6, al. 2, 84, al. 1, et 85 LSI)\n1 Le service spécialisé de la Confédération pour la sécurité de l’information émet des directives générales et abstraites s’appliquant à toutes les organisations visées à l’art. 2, al. 1 à 3, qui concernent le traitement des informations classifiées et fixe les exigences de sécurité minimales en matière d’organisation, de personnel et de construction, de même que sur le plan technique. Il tient compte pour ce faire des normes internationales en la matière.\n2 Il consulte au préalable les services suivants:\na. l’OFCS;\nb. le service cryptographique de l’armée;\nc. l’Office fédéral de l’armement (armasuisse);\nd. les organes de l’administration fédérale et de l’armée responsables de la sécurité des objets.\n3 La ChF règle le traitement des affaires classifiées du Conseil fédéral.\n4 Le traitement des informations classifiées provenant de l’étranger est régi par les prescriptions correspondant à l’échelon de classification étranger. Les dispositions différentes figurant dans un traité international visé à l’art. 87 LSI sont réservées.",
         "abroge": false,
         "notes": [
-          "RS 172.056.15"
+          "Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224)."
         ]
       },
       "art_22": {
@@ -6519,10 +6591,10 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_23",
         "num": "Art. 23",
         "heading": "Certification de sécurité des moyens informatiques",
-        "text": "(art. 83, al. 1, let. e, LSI)\n1 Les moyens informatiques sont certifiés sur le plan de la sécurité avant leur mise en exploitation si cela est nécessaire à la collaboration nationale ou internationale.\n2 La certification de sécurité est effectuée par le service spécialisé de la Confédération pour la sécurité de l’information, après consultation du service cryptographique de l’armée et des services ayant la compétence d’acheter des biens cryptologiques visés à l’art. 10, al. 1, let. d, Org‑OMP.\n3 Elle atteste que le moyen informatique remplit les exigences minimales correspondant à l’échelon de classification concerné et que les risques résiduels sont acceptables en fonction de l’état des connaissances techniques.\n4 Elle est répétée en cas de changements importants concernant les risques ou le moyen informatique.\n5 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) fixe la procédure relative à la certification de sécurité en tenant compte des normes internationales en la matière.",
+        "text": "(art. 83, al. 1, let. e, LSI)\n1 Les moyens informatiques sont certifiés sur le plan de la sécurité avant leur mise en exploitation si cela est nécessaire à la collaboration nationale ou internationale.\n2 La certification de sécurité est effectuée par le service spécialisé de la Confédération pour la sécurité de l’information, après consultation du service cryptographique de l’armée et d’armasuisse.\n3 Elle atteste que le moyen informatique remplit les exigences minimales correspondant à l’échelon de classification concerné et que les risques résiduels sont acceptables en fonction de l’état des connaissances techniques.\n4 Elle est répétée en cas de changements importants concernant les risques ou le moyen informatique.\n5 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) fixe la procédure relative à la certification de sécurité en tenant compte des normes internationales en la matière.",
         "abroge": false,
         "notes": [
-          "RS 172.056.15"
+          "Nouvelle teneur selon l’art. 44 al. 2 ch. 1 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224)."
         ]
       },
       "art_24": {
@@ -6650,11 +6722,11 @@
       "art_38": {
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_38",
         "num": "Art. 38",
-        "heading": "Sécurité de l’information dans les services standard",
-        "text": "(art. 7, al. 1, LSI)\n1 Le délégué TNI est chargé de garantir la sécurité de l’information dans les services standard visés à l’art. 17, al. 1, let. e, OTNI.\n2 Il désigne un ou plusieurs préposés à la sécurité de l’information pour les services standard et leurs suppléants.\n3 Les préposés à la sécurité de l’information assument les tâches visées à l’art. 37, al. 2, pour les services standard et informent l’administration fédérale et l’armée des risques pour la sécurité de l’information.",
+        "heading": "Sécurité de l’information dans les moyens informatiques mis à disposition de manière centralisée",
+        "text": "1 Le délégué TNI est chargé de garantir la sécurité de l’information dans les moyens informatiques mis à disposition de manière centralisée par le secteur TNI.\n2 Il désigne un ou plusieurs préposés à la sécurité de l’information et leurs suppléants.\n3 Les préposés à la sécurité de l’information assument les tâches visées à l’art. 37, al. 2, pour les moyens informatiques mis à disposition de manière centralisée par le secteur TNI et informent l’administration fédérale et l’armée des risques pour la sécurité de l’information.",
         "abroge": false,
         "notes": [
-          "RS 172.010.58"
+          "Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 2 avr. 2025 sur la numérisation, en vigueur depuis le 1er mai 2025 (RO 2025 235)."
         ]
       },
       "art_39": {
@@ -6773,7 +6845,7 @@
         "uri": "https://fedlex.data.admin.ch/eli/cc/2023/735/art_52",
         "num": "Art. 52",
         "heading": "Entrée en vigueur",
-        "text": "er La présente ordonnance entre en vigueur le 1 janvier 2024.\n8 novembre 2023\nAu nom du Conseil fédéral suisse:\nLe président de la Confédération, Alain Berset\nLe chancelier de la Confédération, Walter Thurnherr",
+        "text": "La présente ordonnance entre en vigueur le 1er janvier 2024.",
         "abroge": false,
         "notes": []
       }
