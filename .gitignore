@@ -1,3 +1,5 @@
 resources/cdm-4.17.0
 .env
 resources/Eurovoc
+validation/v1
+validation/v2

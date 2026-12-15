@@ -1,0 +1,41 @@
+PREFIX eli: <http://data.europa.eu/eli/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT DISTINCT ?law ?title ?entry_into_force ?publication
+FROM <http://example.org/graph/eli_layer>
+FROM <http://example.org/graph/switzerland>
+WHERE {
+  VALUES ?law { <https://fedlex.data.admin.ch/eli/cc/2022/232> } # put any other uri here 
+
+  # FRBR: work -> expression, whichever direction the native ontology uses
+  { ?law ?pReal ?expression .
+    ?pReal (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+  UNION
+  { ?expression ?pReal2 ?law .
+    ?pReal2 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+
+  ?expression ?pLang <http://publications.europa.eu/resource/authority/language/FRA> .
+  ?pLang (skos:exactMatch|skos:broadMatch)? eli:language .
+  ?expression ?pTitle ?title .
+  ?pTitle (skos:exactMatch|skos:broadMatch)? eli:title .
+
+  # metadata on the law itself, or on the act it consolidates (Fedlex: CC -> OC)
+  OPTIONAL {
+    { ?law ?pE ?entry_into_force .
+      ?pE (skos:exactMatch|skos:broadMatch)? eli:first_date_entry_in_force . }
+    UNION
+    { ?law ?pC ?act .
+      ?pC (skos:exactMatch|skos:broadMatch)? eli:consolidates .
+      ?act ?pE2 ?entry_into_force .
+      ?pE2 (skos:exactMatch|skos:broadMatch)? eli:first_date_entry_in_force . }
+  }
+  OPTIONAL {
+    { ?law ?pP ?publication .
+      ?pP (skos:exactMatch|skos:broadMatch)? eli:date_publication . }
+    UNION
+    { ?law ?pC2 ?act2 .
+      ?pC2 (skos:exactMatch|skos:broadMatch)? eli:consolidates .
+      ?act2 ?pP2 ?publication .
+      ?pP2 (skos:exactMatch|skos:broadMatch)? eli:date_publication . }
+  }
+}

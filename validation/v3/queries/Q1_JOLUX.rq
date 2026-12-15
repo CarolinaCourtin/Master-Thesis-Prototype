@@ -1,0 +1,24 @@
+PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
+
+SELECT DISTINCT ?law ?title ?entry_into_force ?publication
+FROM <http://example.org/graph/switzerland>
+WHERE {
+  VALUES ?law { <https://fedlex.data.admin.ch/eli/cc/2022/232> } # put any other uri here 
+
+  # in JOLux the link goes from the work to the expression
+  ?law jolux:isRealizedBy ?expression .
+  ?expression jolux:language <http://publications.europa.eu/resource/authority/language/FRA> ;
+              jolux:title ?title .
+
+  # metadata on the consolidated law (CC) or on its original act (OC)
+  OPTIONAL {
+    { ?law jolux:dateEntryInForce ?entry_into_force . }
+    UNION
+    { ?law jolux:basicAct ?act . ?act jolux:dateEntryInForce ?entry_into_force . }
+  }
+  OPTIONAL {
+    { ?law jolux:publicationDate ?publication . }
+    UNION
+    { ?law jolux:basicAct ?act2 . ?act2 jolux:publicationDate ?publication . }
+  }
+}

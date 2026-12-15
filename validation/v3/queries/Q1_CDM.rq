@@ -1,0 +1,22 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+
+SELECT DISTINCT ?law ?title ?entry_into_force ?publication
+FROM <http://example.org/graph/europe>
+WHERE {
+  VALUES ?law { <http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1> } # put any other uri here 
+
+  # in CDM the link goes from the expression to the work
+  ?expression cdm:expression_belongs_to_work ?law ;
+              cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/FRA> ;
+              cdm:expression_title ?title .
+
+  OPTIONAL { ?law cdm:resource_legal_date_entry-into-force ?entry_into_force . }
+
+  # the publication date sits either on the act itself or on its Official Journal issue
+  OPTIONAL {
+    { ?law cdm:official-journal-act_date_publication ?publication . }
+    UNION
+    { ?law cdm:resource_legal_published_in_official-journal ?oj .
+      ?oj cdm:official-journal-act_date_publication ?publication . }
+  }
+}
