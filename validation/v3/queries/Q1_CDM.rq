@@ -1,9 +1,11 @@
 PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 
-SELECT DISTINCT ?law ?title ?entry_into_force ?publication
+SELECT ?law ?title ?entry_into_force ?publication
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?language), "/language/"); separator=", ") AS ?languages)
+       (GROUP_CONCAT(DISTINCT STR(?format); separator=", ") AS ?formats)
 FROM <http://example.org/graph/europe>
 WHERE {
-  VALUES ?law { <http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1> } # put any other uri here 
+  VALUES ?law { <http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1> } # put any other uri here
 
   # in CDM the link goes from the expression to the work
   ?expression cdm:expression_belongs_to_work ?law ;
@@ -19,4 +21,19 @@ WHERE {
     { ?law cdm:resource_legal_published_in_official-journal ?oj .
       ?oj cdm:official-journal-act_date_publication ?publication . }
   }
+
+  # all the expressions of the law, and their languages
+  OPTIONAL {
+    ?anyExpression cdm:expression_belongs_to_work ?law ;
+                   cdm:expression_uses_language ?language .
+  }
+
+  # all the manifestations and their formats
+  # (in CDM the link goes from the manifestation to the expression)
+  OPTIONAL {
+    ?exprF cdm:expression_belongs_to_work ?law .
+    ?manifestation cdm:manifestation_manifests_expression ?exprF ;
+                   cdm:manifestation_type ?format .
+  }
 }
+GROUP BY ?law ?title ?entry_into_force ?publication

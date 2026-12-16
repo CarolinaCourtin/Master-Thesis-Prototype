@@ -1,9 +1,11 @@
 PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
 
-SELECT DISTINCT ?law ?title ?entry_into_force ?publication
+SELECT ?law ?title ?entry_into_force ?publication
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?language), "/language/"); separator=", ") AS ?languages)
+       (GROUP_CONCAT(DISTINCT STR(?format); separator=", ") AS ?formats)
 FROM <http://example.org/graph/switzerland>
 WHERE {
-  VALUES ?law { <https://fedlex.data.admin.ch/eli/cc/2022/232> } # put any other uri here 
+  VALUES ?law { <https://fedlex.data.admin.ch/eli/cc/2022/232> } # put any other uri here
 
   # in JOLux the link goes from the work to the expression
   ?law jolux:isRealizedBy ?expression .
@@ -21,4 +23,21 @@ WHERE {
     UNION
     { ?law jolux:basicAct ?act2 . ?act2 jolux:publicationDate ?publication . }
   }
+
+  # all the expressions of the law, and their languages
+  OPTIONAL {
+    ?law jolux:isRealizedBy ?anyExpression .
+    ?anyExpression jolux:language ?language .
+  }
+
+  # all the manifestations and their formats
+  # (the CC has no manifestations: the files hang on the expressions of the original act)
+  OPTIONAL {
+    { ?law jolux:isRealizedBy ?exprF . }
+    UNION
+    { ?law jolux:basicAct ?act3 . ?act3 jolux:isRealizedBy ?exprF . }
+    ?exprF jolux:isEmbodiedBy ?manifestation .
+    ?manifestation jolux:userFormat ?format .
+  }
 }
+GROUP BY ?law ?title ?entry_into_force ?publication
