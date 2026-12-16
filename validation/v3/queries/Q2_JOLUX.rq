@@ -1,0 +1,40 @@
+PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
+
+SELECT ?law ?consolidation ?title ?version_date
+       (GROUP_CONCAT(DISTINCT STR(?publication); separator=", ") AS ?publication_dates)
+       (GROUP_CONCAT(DISTINCT STR(?end_applicability); separator=", ") AS ?end_of_applicability)
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?language), "/language/"); separator=", ") AS ?languages)
+       (GROUP_CONCAT(DISTINCT STR(?format); separator=", ") AS ?formats)
+FROM <http://example.org/graph/switzerland>
+WHERE {
+  VALUES ?law { <https://fedlex.data.admin.ch/eli/cc/2018/31> } # put any other uri here
+
+  # in JOLux a consolidation is a member of the law (CC)
+  ?consolidation jolux:isMemberOf ?law ;
+                 jolux:dateApplicability ?version_date .
+
+  OPTIONAL { ?consolidation jolux:publicationDate ?publication . }
+  OPTIONAL { ?consolidation jolux:dateEndApplicability ?end_applicability . }
+
+  # French title of the consolidation (not every version has one)
+  OPTIONAL {
+    ?consolidation jolux:isRealizedBy ?expression .
+    ?expression jolux:language <http://publications.europa.eu/resource/authority/language/FRA> ;
+                jolux:title ?title .
+  }
+
+  # all the expressions of the consolidation, and their languuages
+  OPTIONAL {
+    ?consolidation jolux:isRealizedBy ?anyExpression .
+    ?anyExpression jolux:language ?language .
+  }
+
+  # all the manifestations and their formats
+  OPTIONAL {
+    ?consolidation jolux:isRealizedBy ?exprF .
+    ?exprF jolux:isEmbodiedBy ?manifestation .
+    ?manifestation jolux:userFormat ?format .
+  }
+}
+GROUP BY ?law ?consolidation ?title ?version_date
+ORDER BY ?version_date

@@ -1,0 +1,40 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+
+SELECT ?law ?consolidation ?title ?version_date
+       (GROUP_CONCAT(DISTINCT STR(?entry_into_force); separator=", ") AS ?entry_into_force_dates)
+       (GROUP_CONCAT(DISTINCT STR(?document_date); separator=", ") AS ?document_dates)
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?language), "/language/"); separator=", ") AS ?languages)
+       (GROUP_CONCAT(DISTINCT STR(?format); separator=", ") AS ?formats)
+FROM <http://example.org/graph/europe>
+WHERE {
+  VALUES ?law { <http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1> } # put any other uri here
+
+  # in CDM a consolidation is "based on" the law it consolidates
+  ?consolidation cdm:act_consolidated_based_on_resource_legal ?law ;
+                 cdm:act_consolidated_date ?version_date .
+
+  OPTIONAL { ?consolidation cdm:resource_legal_date_entry-into-force ?entry_into_force . }
+  OPTIONAL { ?consolidation cdm:work_date_document ?document_date . }
+
+  # French title of the consolidation
+  OPTIONAL {
+    ?expression cdm:expression_belongs_to_work ?consolidation ;
+                cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/FRA> ;
+                cdm:expression_title ?title .
+  }
+
+  # all the expressions of the consolidation, and their languages
+  OPTIONAL {
+    ?anyExpression cdm:expression_belongs_to_work ?consolidation ;
+                   cdm:expression_uses_language ?language .
+  }
+
+  # all the manifestations and their formats (manifestation -> expression in CDM)
+  OPTIONAL {
+    ?exprF cdm:expression_belongs_to_work ?consolidation .
+    ?manifestation cdm:manifestation_manifests_expression ?exprF ;
+                   cdm:manifestation_type ?format .
+  }
+}
+GROUP BY ?law ?consolidation ?title ?version_date
+ORDER BY ?version_date
