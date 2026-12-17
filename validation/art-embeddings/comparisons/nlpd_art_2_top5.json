@@ -1,0 +1,58 @@
+{
+  "direction": "Fedlex -> EUR-Lex",
+  "top_k": 5,
+  "source": {
+    "uri": "https://fedlex.data.admin.ch/eli/cc/2022/491/art_2",
+    "law": "nlpd",
+    "num": "Art. 2",
+    "heading": "Champ d’application à raison de la personne et de la matière",
+    "text": "1 La présente loi régit le traitement de données personnelles concernant des personnes physiques effectué par:\na. des personnes privées;\nb. des organes fédéraux.\n2 Elle ne s’applique pas:\na. aux traitements de données personnelles effectués par une personne physique pour un usage exclusivement personnel;\nb. aux traitements de données personnelles effectués par les Chambres fédérales et les commissions parlementaires dans le cadre de leurs délibérations;\nc. aux traitements de données personnelles effectués par les bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte qui jouissent en Suisse de l’immunité de juridiction.\n3 Les traitements de données personnelles effectués dans le cadre de procédures devant des tribunaux ou dans le cadre de procédures régies par des dispositions fédérales de procédure, ainsi que les droits des personnes concernées, obéissent au droit de procédure applicable. La présente loi s’applique aux procédures administratives de première instance.\n4 Les registres publics relatifs aux rapports de droit privé, notamment l’accès à ces registres et les droits des personnes concernées, sont régis par les dispositions spéciales du droit fédéral applicable. À défaut la présente loi s’applique."
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "score": 93.6,
+      "uri": "http://publications.europa.eu/resource/cellar/182703d1-11bd-11e6-ba9a-01aa75ed71a1/art_2",
+      "law": "directive_police_justice",
+      "num": "Article 2",
+      "heading": "Champ d'application",
+      "text": "1. La présente directive s'applique au traitement de données à caractère personnel effectué par les autorités compétentes aux fins énoncées à l'article 1er, paragraphe 1.\n2. La présente directive s'applique au traitement de données à caractère personnel, automatisé en tout ou en partie, ainsi qu'au traitement non automatisé de données à caractère personnel contenues ou appelées à figurer dans un fichier.\n3. La présente directive ne s'applique pas au traitement de données à caractère personnel effectué:\na) dans le cadre d'une activité qui ne relève pas du champ d'application du droit de l'Union;\nb) par les institutions, organes, et organismes de l'Union."
+    },
+    {
+      "rank": 2,
+      "score": 93.4,
+      "uri": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1/art_2",
+      "law": "rgpd",
+      "num": "Article 2",
+      "heading": "Champ d'application matériel",
+      "text": "1. Le présent règlement s'applique au traitement de données à caractère personnel, automatisé en tout ou en partie, ainsi qu'au traitement non automatisé de données à caractère personnel contenues ou appelées à figurer dans un fichier.\n2. Le présent règlement ne s'applique pas au traitement de données à caractère personnel effectué:\na) dans le cadre d'une activité qui ne relève pas du champ d'application du droit de l'Union;\nb) par les États membres dans le cadre d'activités qui relèvent du champ d'application du chapitre 2 du titre V du traité sur l'Union européenne;\nc) par une personne physique dans le cadre d'une activité strictement personnelle ou domestique;\nd) par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d'enquêtes et de poursuites en la matière ou d'exécution de sanctions pénales, y compris la protection contre des menaces pour la sécurité publique et la prévention de telles menaces.\n3. Le règlement (CE) no 45/2001 s'applique au traitement des données à caractère personnel par les institutions, organes et organismes de l'Union. Le règlement (CE) no 45/2001 et les autres actes juridiques de l'Union applicables audit traitement des données à caractère personnel sont adaptés aux principes et aux règles du présent règlement conformément à l'article 98.\n4. Le présent règlement s'applique sans préjudice de la directive 2000/31/CE, et notamment de ses articles 12 à 15 relatifs à la responsabilité des prestataires de services intermédiaires."
+    },
+    {
+      "rank": 3,
+      "score": 93.1,
+      "uri": "http://publications.europa.eu/resource/cellar/999029ee-ed62-11e8-b690-01aa75ed71a1/art_2",
+      "law": "reglement_protection_donnees_institutions_ue",
+      "num": "Article 2",
+      "heading": "Champ d’application",
+      "text": "1. Le présent règlement s’applique au traitement de données à caractère personnel par toutes les institutions et tous les organes de l’Union.\n2. Seuls l’article 3 et le chapitre IX du présent règlement s’appliquent au traitement des données opérationnelles à caractère personnel par les organes et organismes de l’Union lorsqu’ils exercent des activités relevant du champ d’application de la troisième partie, titre V, chapitre 4 ou 5, du traité sur le fonctionnement de l’Union européenne.\n3. Le présent règlement ne s’applique au traitement des données opérationnelles à caractère personnel par Europol et le Parquet européen qu’une fois que le règlement (UE) 2016/794 du Parlement européen et du Conseil et le règlement (UE) 2017/1939 du Conseil ont été adaptés conformément à l’article 98 du présent règlement.\n4. Le présent règlement ne s’applique pas au traitement des données à caractère personnel par les missions visées à l’article 42, paragraphe 1, et aux articles 43 et 44 du traité sur l’Union européenne.\n5. Le présent règlement s’applique au traitement de données à caractère personnel, automatisé en tout ou en partie, ainsi qu’au traitement non automatisé de données à caractère personnel contenues ou appelées à figurer dans un fichier."
+    },
+    {
+      "rank": 4,
+      "score": 92.3,
+      "uri": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1/art_3",
+      "law": "rgpd",
+      "num": "Article 3",
+      "heading": "Champ d'application territorial",
+      "text": "1. Le présent règlement s'applique au traitement des données à caractère personnel effectué dans le cadre des activités d'un établissement d'un responsable du traitement ou d'un sous-traitant sur le territoire de l'Union, que le traitement ait lieu ou non dans l'Union.\n2. Le présent règlement s'applique au traitement des données à caractère personnel relatives à des personnes concernées qui se trouvent sur le territoire de l'Union par un responsable du traitement ou un sous-traitant qui n'est pas établi dans l'Union, lorsque les activités de traitement sont liées:\na) à l'offre de biens ou de services à ces personnes concernées dans l'Union, qu'un paiement soit exigé ou non desdites personnes; ou\nb) au suivi du comportement de ces personnes, dans la mesure où il s'agit d'un comportement qui a lieu au sein de l'Union.\n3. Le présent règlement s'applique au traitement de données à caractère personnel par un responsable du traitement qui n'est pas établi dans l'Union mais dans un lieu où le droit d'un État membre s'applique en vertu du droit international public."
+    },
+    {
+      "rank": 5,
+      "score": 92.3,
+      "uri": "http://publications.europa.eu/resource/cellar/999029ee-ed62-11e8-b690-01aa75ed71a1/art_50",
+      "law": "reglement_protection_donnees_institutions_ue",
+      "num": "Article 50",
+      "heading": "Dérogations pour des situations particulières",
+      "text": "1. En l’absence de décision d’adéquation en vertu de l’article 45, paragraphe 3, du règlement (UE) 2016/679 ou de l’article 36, paragraphe 3, de la directive (UE) 2016/680, ou de garanties appropriées en vertu de l’article 48 du présent règlement, un transfert ou un ensemble de transferts de données à caractère personnel vers un pays tiers ou à une organisation internationale ne peut avoir lieu qu’à l’une des conditions suivantes:\na) la personne concernée a donné son consentement explicite au transfert envisagé, après avoir été informée des risques que ce transfert pouvait comporter pour elle en raison de l’absence de décision d’adéquation et de garanties appropriées;\nb) le transfert est nécessaire à l’exécution d’un contrat entre la personne concernée et le responsable du traitement ou à la mise en œuvre de mesures précontractuelles prises à la demande de la personne concernée;\nc) le transfert est nécessaire à la conclusion ou à l’exécution d’un contrat conclu dans l’intérêt de la personne concernée entre le responsable du traitement et une autre personne physique ou morale;\nd) le transfert est nécessaire pour des motifs importants d’intérêt public;\ne) le transfert est nécessaire à la constatation, à l’exercice ou à la défense de droits en justice;\nf) le transfert est nécessaire à la sauvegarde des intérêts vitaux de la personne concernée ou d’autres personnes, lorsque la personne concernée se trouve dans l’incapacité physique ou juridique de donner son consentement; ou\ng) le transfert a lieu au départ d’un registre qui, conformément au droit de l’Union, est destiné à fournir des informations au public et est ouvert à la consultation du public en général ou de toute personne justifiant d’un intérêt légitime, mais uniquement dans la mesure où les conditions prévues pour la consultation dans le droit de l’Union sont remplies dans le cas d’espèce.\n2. Les points a), b) et c) du paragraphe 1 ne s’appliquent pas aux activités menées par les institutions et organes de l’Union dans l’exercice de leurs prérogatives de puissance publique.\n3. L’intérêt public visé au paragraphe 1, point d), est reconnu par le droit de l’Union.\n4. Un transfert effectué en vertu du paragraphe 1, point g), ne porte pas sur la totalité des données à caractère personnel ni sur des catégories entières de données à caractère personnel contenues dans le registre, à moins que le droit de l’Union ne l’autorise. Lorsque le registre est destiné à être consulté par des personnes justifiant d’un intérêt légitime, le transfert n’est effectué qu’à la demande de ces personnes ou lorsqu’elles en sont les destinataires.\n5. En l’absence de décision d’adéquation, le droit de l’Union peut, pour des motifs importants d’intérêt public, fixer expressément des limites au transfert de catégories spécifiques de données à caractère personnel vers un pays tiers ou à une organisation internationale.\n6. Les institutions et organes de l’Union informent le Contrôleur européen de la protection des données des catégories de cas dans lesquels le présent article a été appliqué."
+    }
+  ]
+}
