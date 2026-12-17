@@ -1,0 +1,89 @@
+PREFIX eli: <http://data.europa.eu/eli/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?law ?consolidation ?title ?version_date
+       (GROUP_CONCAT(DISTINCT STR(?in_force); separator=", ") AS ?in_force_status)
+       (GROUP_CONCAT(DISTINCT STR(?publication); separator=", ") AS ?publication_dates)
+       (GROUP_CONCAT(DISTINCT STR(?end_of_validity); separator=", ") AS ?end_dates)
+       (GROUP_CONCAT(DISTINCT STR(?entry_into_force); separator=", ") AS ?entry_into_force_dates)
+       (GROUP_CONCAT(DISTINCT STR(?document_date); separator=", ") AS ?document_dates)
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?language), "/language/"); separator=", ") AS ?languages)
+       (GROUP_CONCAT(DISTINCT STR(?format); separator=", ") AS ?formats)
+FROM <http://example.org/graph/eli_layer>
+FROM <http://example.org/graph/europe>
+FROM <http://example.org/graph/switzerland>
+WHERE {
+# query using different legislations
+  VALUES ?law { <http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1>
+                <https://fedlex.data.admin.ch/eli/cc/2022/491> }
+
+  # in-force status of the law itself (two different value vocabularies)
+  OPTIONAL { ?law ?pForce ?in_force .
+             ?pForce (skos:exactMatch|skos:broadMatch)? eli:in_force . }
+
+  # consolidation -> law: Fedlex uses is_member_of, EUR-Lex consolidates
+  { ?consolidation ?pMember ?law .
+    ?pMember (skos:exactMatch|skos:broadMatch)? eli:is_member_of . }
+  UNION
+  { ?consolidation ?pCons ?law .
+    ?pCons (skos:exactMatch|skos:broadMatch)? eli:consolidates . }
+
+  # date of the version: Fedlex date_applicability, EUR-Lex version_date
+  { ?consolidation ?pDate ?version_date .
+    ?pDate (skos:exactMatch|skos:broadMatch)? eli:date_applicability . }
+  UNION
+  { ?consolidation ?pDate2 ?version_date .
+    ?pDate2 (skos:exactMatch|skos:broadMatch)? eli:version_date . }
+
+  # the other dates of the version
+  OPTIONAL { ?consolidation ?pPub ?publication .
+             ?pPub (skos:exactMatch|skos:broadMatch)? eli:date_publication . }
+  OPTIONAL { ?consolidation ?pEnd ?end_of_validity .
+             ?pEnd (skos:exactMatch|skos:broadMatch)? eli:date_no_longer_in_force . }
+  OPTIONAL { ?consolidation ?pEif ?entry_into_force .
+             ?pEif (skos:exactMatch|skos:broadMatch)? eli:first_date_entry_in_force . }
+  OPTIONAL { ?consolidation ?pDoc ?document_date .
+             ?pDoc (skos:exactMatch|skos:broadMatch)? eli:date_document . }
+
+  # French title of the consolidation (work -> expression, either direction)
+  OPTIONAL {
+    { ?consolidation ?pReal ?expression .
+      ?pReal (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+    UNION
+    { ?expression ?pReal2 ?consolidation .
+      ?pReal2 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+    ?expression ?pLang <http://publications.europa.eu/resource/authority/language/FRA> .
+    ?pLang (skos:exactMatch|skos:broadMatch)? eli:language .
+    ?expression ?pTitle ?title .
+    ?pTitle (skos:exactMatch|skos:broadMatch)? eli:title .
+  }
+
+  # all the expressions of the consolidation, and their languages
+  OPTIONAL {
+    { ?consolidation ?pReal3 ?anyExpression .
+      ?pReal3 (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+    UNION
+    { ?anyExpression ?pReal4 ?consolidation .
+      ?pReal4 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+    ?anyExpression ?pLang2 ?language .
+    ?pLang2 (skos:exactMatch|skos:broadMatch)? eli:language .
+  }
+
+  # all the manifestations of those expressions, and their formats
+  OPTIONAL {
+    { ?consolidation ?pReal5 ?exprF .
+      ?pReal5 (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+    UNION
+    { ?exprF ?pReal6 ?consolidation .
+      ?pReal6 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+    { ?exprF ?pEmb ?manifestation .
+      ?pEmb (skos:exactMatch|skos:broadMatch)? eli:is_embodied_by . }
+    UNION
+    { ?manifestation ?pEmb2 ?exprF .
+      ?pEmb2 (skos:exactMatch|skos:broadMatch)? eli:embodies . }
+    ?manifestation ?pFormat ?format .
+    ?pFormat (skos:exactMatch|skos:broadMatch)? eli:format .
+  }
+}
+GROUP BY ?law ?consolidation ?title ?version_date
+ORDER BY ?law ?version_date

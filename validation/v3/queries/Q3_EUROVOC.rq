@@ -1,0 +1,86 @@
+PREFIX eli: <http://data.europa.eu/eli/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT ?law ?title
+       (COUNT(DISTINCT ?concept_name) AS ?n_matched)
+       (GROUP_CONCAT(DISTINCT STR(?concept_name); separator=", ") AS ?matched_concepts)
+
+FROM <http://example.org/graph/eli_layer>
+FROM <http://example.org/graph/switzerland/enriched/eurovoc>
+FROM <http://example.org/graph/europe>
+FROM <http://example.org/graph/eurovoc>
+
+WHERE {
+
+  # eurovoc concepts to put here 
+  VALUES ?concept {
+    <http://eurovoc.europa.eu/2828>   
+    <http://eurovoc.europa.eu/3011>   
+    <http://eurovoc.europa.eu/5181>
+    <http://eurovoc.europa.eu/5595>
+  }
+
+  # we focus on retrieveing the right set pf LAWS
+  VALUES ?law {
+    <https://fedlex.data.admin.ch/eli/fga/2025/20>
+    <https://fedlex.data.admin.ch/eli/cc/2011/888>  
+    <https://fedlex.data.admin.ch/eli/cc/1988/223_223_223>  
+    <https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798> 
+    <https://fedlex.data.admin.ch/eli/cc/2023/682>
+    <https://fedlex.data.admin.ch/eli/cc/2018/31>
+    <https://fedlex.data.admin.ch/eli/cc/2022/232> 
+    <https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187> 
+    <https://fedlex.data.admin.ch/eli/cc/2022/491>  
+    <https://fedlex.data.admin.ch/eli/cc/2022/569>  
+    <https://fedlex.data.admin.ch/eli/cc/2025/169> 
+    <https://fedlex.data.admin.ch/eli/cc/2022/568>  
+    <https://fedlex.data.admin.ch/eli/cc/2023/735> 
+    <https://fedlex.data.admin.ch/eli/cc/2016/752> 
+    <http://publications.europa.eu/resource/cellar/b48976b5-b31a-4dba-a052-87133e17d65e>
+    <http://publications.europa.eu/resource/cellar/4bb873d0-01d2-11e9-adde-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/b244164f-dd29-48e9-9063-a86ef4ea7ad9>
+    <http://publications.europa.eu/resource/cellar/35e93bb4-8905-11e9-9369-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/959ded30-04ba-11e3-a352-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/182703d1-11bd-11e6-ba9a-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/a6ef4c41-97eb-11e9-9369-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/214471fe-786e-11e9-9f05-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/23b61856-2e82-11e4-8c3c-01aa75ed71a1> 
+    <http://publications.europa.eu/resource/cellar/459993a1-068e-11ef-a251-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/c008bcb6-e7ec-11ee-9ea8-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/8fdf5d08-93fc-11e5-983e-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/9b84d482-85bd-11ed-9887-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/28f15de8-8ce9-11ef-a130-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd>
+    <http://publications.europa.eu/resource/cellar/1b9e472a-2ce3-11ee-95a2-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/fdad2566-1ecd-4d32-a54d-7b9b386c43c9>
+    <http://publications.europa.eu/resource/cellar/aca5f4e8-9d47-11ee-b164-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/999029ee-ed62-11e8-b690-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1>
+    <http://publications.europa.eu/resource/cellar/1bf23c45-f5fa-44c4-be78-4101edfd675c>
+    <http://publications.europa.eu/resource/cellar/cb5af945-9d9f-40e6-acee-bd0c5bb4ed0a>
+  }
+
+
+    # Fedlex enrichment : eli:is_about directly (skos:exactMatch) 
+    # EUR-Lex : cdm:work_is_about_concept_eurovoc eli:is_about (skos:broadMatch))
+  ?law ?pAbout ?concept .
+  ?pAbout (skos:exactMatch|skos:broadMatch)? eli:is_about .
+  ?concept skos:prefLabel ?concept_name FILTER(lang(?concept_name) = "fr") .
+    
+
+  # French title of the law (work -> expression, whichever direction the native ontology uses)
+  OPTIONAL {
+    { ?law ?pReal ?expression .
+      ?pReal (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+    UNION
+    { ?expression ?pReal2 ?law .
+      ?pReal2 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+    ?expression ?pLang <http://publications.europa.eu/resource/authority/language/FRA> .
+    ?pLang (skos:exactMatch|skos:broadMatch)? eli:language .
+    ?expression ?pTitle ?title .
+    ?pTitle (skos:exactMatch|skos:broadMatch)? eli:title .
+  }
+}
+GROUP BY ?law ?title
+ORDER BY DESC(?n_matched) ?law
