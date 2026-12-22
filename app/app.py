@@ -12,6 +12,7 @@ PROJECT_ROOT = CURRENT_FOLDER.parent
 
 Q1 = CURRENT_FOLDER / "queries" / "Q1.rq"
 Q2 = CURRENT_FOLDER / "queries" / "Q2.rq"  
+Q3 = CURRENT_FOLDER / "queries" / "Q3.rq"
 
 # change
 # Q3 = QUERY_FOLDER / "Q3_EUROVOC.rq"
@@ -228,6 +229,59 @@ def translate_formats(text):
     return ", ".join(result)
 
 
+# RETRIEVE SET OF LAWS BASED ON EUROVOC
+
+def search_by_concepts(concepts):
+
+    """ Runs Q3 with the user's Eurovoc concepts and returns the matching laws """
+
+    # Build one line per concept
+    concept_lines = ""
+    for concept in concepts:
+        concept_lines = concept_lines + "<" + concept + ">\n"
+
+    query = Q3.read_text(encoding="utf-8")
+    query = query.replace("CONCEPT_URIS", concept_lines)
+
+    rows = run_query(query)
+
+    laws = []
+    for row in rows:
+        law = {
+            "uri": get_value(row, "law"),
+            "title": get_value(row, "title"),
+            "n_matched": int(get_value(row, "n_matched")),     
+            "matched_concepts": get_value(row, "matched_concepts"),
+        }
+        laws.append(law)
+
+    return laws
+
+def group_laws(laws):
+
+    """ Groups the laws by number of matched concepts, then by exact combination of concepts """
+
+    sections = {}
+
+    for law in laws:
+        number = law["n_matched"]
+
+        names = []
+        for name in law["matched_concepts"].split(","):
+            names.append(name.strip())
+        names.sort()
+        combination = ", ".join(names)
+
+        if number not in sections:
+            sections[number] = {}
+        if combination not in sections[number]:
+            sections[number][combination] = []
+
+        sections[number][combination].append(law)
+
+    return sections
+
+
 # MAIN APP
 
 app = Flask(__name__)
@@ -263,6 +317,35 @@ def result():
 @app.route("/eurovoc")
 def eurovoc():
     return render_template("eurovoc.html")
+
+@app.route("/eurovoc/result")
+def eurovoc_result():
+
+    concepts = request.args.getlist("concept")
+
+    clean_concepts = []
+    for concept in concepts:
+        concept = concept.strip()
+        if concept == "":
+            continue
+
+        # clean eurovoc format
+        if not concept.startswith("http://eurovoc.europa.eu/"):
+            return render_template("eurovoc.html", error="Ce concept n'est pas valide")
+
+        if concept not in clean_concepts:    # skip duplicates
+            clean_concepts.append(concept)
+
+    clean_concepts = clean_concepts[:5]      # 5 concepts maximum
+
+    if len(clean_concepts) == 0:
+        return render_template("eurovoc.html", error="Veuillez saisir au moins un concept")
+
+    laws = search_by_concepts(clean_concepts)
+    sections = group_laws(laws)
+
+    return render_template(
+        "eurovoc-result.html", sections=sections, total=len(laws), concepts=clean_concepts,)
 
 
 @app.route("/articles")

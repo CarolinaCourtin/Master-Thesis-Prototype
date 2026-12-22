@@ -1,0 +1,140 @@
+body {
+  padding-top: 0;
+  padding-bottom: 0;
+  color: #5a5a5a;
+  margin: 0;
+  font-family: 'Questrial', sans-serif;
+  background-color: rgb(255, 255, 246);
+}
+
+.text-about {
+  color: lavender;
+}
+
+.header-bg {
+  background-color: #07162b;
+}
+
+.section-title {
+  color: #020a14;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: #182942;
+  font-size: 1.1rem;
+}
+
+.results-container {
+  max-width: 1000px;
+}
+
+
+.section-intro {
+  max-width: 720px;
+  margin: 0 auto 3rem;
+}
+
+.searched-concepts {
+  margin: 1rem 0 1.25rem;
+}
+
+
+.concept-tag {
+  display: inline-block;
+  background-color: #07162b;
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin: 0.15rem 0.1rem;
+}
+
+
+.concept-tag-light {
+  background-color: #eef1f5;
+  color: #3b4b61;
+}
+
+.concept-tag-light:hover {
+  background-color: #dfe5ee;
+  color: #07162b;
+  text-decoration: none;
+}
+
+.concept-plus {
+  color: #8a8f99;
+  margin: 0 0.15rem;
+}
+
+.match-section {
+  margin-bottom: 3.5rem;
+}
+
+.match-title {
+  color: #020a14;
+  font-size: 1.6rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #07162b;
+  margin-bottom: 1.5rem;
+}
+
+.combination-block {
+  background-color: #fffdf5;
+  border: 1px solid #ece6d6;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(7, 22, 43, 0.06);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.combination-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.law-count {
+  margin-left: auto;
+  color: #8a8f99;
+  font-size: 0.85rem;
+}
+
+.law-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.law-item {
+  padding: 0.9rem 0;
+  border-top: 1px solid #ece6d6;
+}
+
+.law-item:first-child {
+  border-top: none;
+  padding-top: 0.25rem;
+}
+
+.law-title {
+  color: #020a14;
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+.law-uri {
+  color: #3b4b61;
+  font-size: 0.85rem;
+  word-break: break-all;
+}
+
+.results-empty {
+  border: 2px dashed #e3dcc8;
+  border-radius: 8px;
+  padding: 3rem 1rem;
+  color: #8a8f99;
+}

@@ -1,10 +1,18 @@
 body {
   padding-top: 0;
-  padding-bottom: 0;
+  padding-bottom:72px;
   color: #5a5a5a;
   margin: 0;
   font-family: 'Questrial', sans-serif;
   background-color: rgb(255, 255, 246);
+}
+
+footer {
+  position: fixed;
+  bottom: 0;      /* stuck to the bottom of the window */
+  left: 0;
+  right: 0;       /* full width */
+  z-index: 10;    /* above the page content */
 }
 
 .text-about {
@@ -13,4 +21,79 @@ body {
 
 .header-bg {
   background-color: #07162b;
+}
+
+
+
+.page-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.page-main > .container {
+  width: 100%;
+  padding-bottom: 8rem;
+}
+
+.section-title {
+  color: #020a14;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    color: #182942;
+  font-size: 1.1rem;
+}
+
+.section-label {
+  text-transform: uppercase;
+}
+
+.search-btn {
+  color:#020a14;
+}
+
+.concept-form {
+  max-width: 560px;
+  margin: 0 auto 3rem;
+}
+
+.concept-row {
+  margin-bottom: 0.6rem;
+}
+
+.concept-input {
+  background-color: #fffdf5;
+  border: 1px solid #ece6d6;
+}
+
+.concept-input:focus {
+  background-color: #fffdf5;
+  border-color: #3b4b61;
+  box-shadow: 0 0 0 0.15rem rgba(59, 75, 97, 0.2);
+}
+
+.concept-remove {
+  background-color: #fffdf5;
+  border: 1px solid #ece6d6;
+  color: #8a8f99;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.concept-remove:hover {
+  color: #a33a3a;
+}
+
+.add-concept-btn {
+  color: #07162b;
+  padding-left: 0;
+}
+
+.add-concept-btn:hover {
+  color: #3b4b61;
+  text-decoration: none;
 }

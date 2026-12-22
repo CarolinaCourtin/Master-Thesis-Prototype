@@ -1,38 +1,123 @@
 body {
   padding-top: 0;
   padding-bottom: 0;
-  color: #5a5a5a;
+  color: #373d46;
   margin: 0;
   font-family: 'Questrial', sans-serif;
   background-color: rgb(255, 255, 246);
 }
 
 .text-about {
-  color:lavender;
+  color: lavender;
 }
 
 .header-bg {
   background-color: #07162b;
 }
 
-h1 {
-  color: #020a14;
+.result-container {
+  max-width: 1000px;
 }
 
-h2  {
-  color: #182942;
-}
 
-p {
-  color:#373d46;
-}
-
-ul {
-  color:#373d46;
+.law-header {
+  margin-bottom: 2.5rem;
 }
 
 .law-logo {
   height: 60px;
   width: auto;
   margin-bottom: 1.5rem;
+}
+
+.law-title {
+  color: #020a14;
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+
+.law-uri {
+  color: #3b4b61;
+  font-size: 0.9rem;
+  word-break: break-all;
+}
+
+
+.info-block {
+  background-color: #fffdf5;
+  border: 1px solid #ece6d6;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(7, 22, 43, 0.06);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.block-title {
+  color: #182942;
+  font-size: 1.3rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #07162b;
+  margin-bottom: 1.25rem;
+}
+
+.description {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+
+.label {
+  display: inline-block;
+  min-width: 180px;
+  margin-right: 0.5rem;
+  color: #8a8f99;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+
+.tag {
+  display: inline-block;
+  background-color: #eef1f5;
+  color: #3b4b61;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  margin-right: 0.25rem;
+}
+
+.version-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.version-item {
+  padding: 1rem 0;
+  border-top: 1px solid #ece6d6;
+}
+
+.version-item:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.version-title {
+  color: #020a14;
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+.version-details {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+}
+
+.version-details li {
+  margin-bottom: 0.2rem;
 }

@@ -74,11 +74,49 @@
     </header>
 
   <!-- ===================== PAGE CONTENT ===================== -->
-  <main role="main" class="flex-grow-1">
-    <div class="container py-5">
+    <main role="main" class="page-main">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-9 col-lg-7">
 
-      
+          <!-- Intro -->
+          <div class="text-center section-intro">
+            <p class="section-label">Eurovoc</p>
+            <h2 class="section-title">Recherche de loi avec EuroVoc</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Saisissez un ou plusieurs concepts EuroVoc pour trouver les lois correspondantes</p>
+          </div>
 
+          <!-- Search form -->
+          <form class="concept-form" method="get" action="{{ url_for('eurovoc_result') }}">
+
+            <!-- The concept fields: the button below adds more -->
+            <div id="concept-list">
+              <div class="input-group input-group-sm concept-row">
+                <input type="text" class="form-control concept-input" name="concept"
+                       placeholder="p. ex. http://eurovoc.europa.eu/2828"
+                       required autocomplete="off">
+                <div class="input-group-append">
+                  <button type="button" class="btn concept-remove" aria-label="Retirer ce concept">&times;</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Add a field / search -->
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <button type="button" id="add-concept" class="btn btn-link add-concept-btn">+ Ajouter un concept</button>
+              <button type="submit" class="btn btn-card">Rechercher</button>
+            </div>
+
+            <small class="form-text search-hint">Saisissez l'URI complète de chaque concept, en commençant par <code>http://</code>.</small>
+
+            {% if error %}
+              <div class="alert alert-danger mt-3 mb-0" role="alert">{{ error }}</div>
+            {% endif %}
+          </form>
+
+        </div>
+      </div>
     </div>
   </main>
 
@@ -93,5 +131,61 @@
   <!-- Bootstrap JavaScript (needed for the header menu button and the carousel) -->
   <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    var MAX_CONCEPTS = 5;
+
+    var list = document.getElementById("concept-list");
+    var addButton = document.getElementById("add-concept");
+    var limitNote = document.getElementById("concept-limit");
+
+    // Disable the "+" button when there are already 5 fields
+    function updateAddButton() {
+      var numberOfRows = list.querySelectorAll(".concept-row").length;
+
+      if (numberOfRows >= MAX_CONCEPTS) {
+        addButton.disabled = true;
+        limitNote.classList.remove("d-none");
+      } else {
+        addButton.disabled = false;
+        limitNote.classList.add("d-none");
+      }
+    }
+
+    // "+ Ajouter un concept": copy the first row, empty it, and add it to the list
+    addButton.addEventListener("click", function () {
+      var numberOfRows = list.querySelectorAll(".concept-row").length;
+      if (numberOfRows >= MAX_CONCEPTS) {
+        return;
+      }
+
+      var firstRow = list.querySelector(".concept-row");
+      var newRow = firstRow.cloneNode(true);
+      var newInput = newRow.querySelector("input");
+      newInput.value = "";
+      list.appendChild(newRow);
+      newInput.focus();
+
+      updateAddButton();
+    });
+
+    // "×": remove that row (if it's the last one left, just empty it)
+    list.addEventListener("click", function (event) {
+      if (!event.target.classList.contains("concept-remove")) {
+        return;
+      }
+      var row = event.target.closest(".concept-row");
+      var rows = list.querySelectorAll(".concept-row");
+
+      if (rows.length > 1) {
+        row.remove();
+      } else {
+        row.querySelector("input").value = "";
+      }
+
+      updateAddButton();
+    });
+  </script>
+
 </body>
 </html>
