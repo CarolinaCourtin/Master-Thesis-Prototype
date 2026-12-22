@@ -1,0 +1,54 @@
+body {
+  padding-top: 0;
+  padding-bottom: 0;
+  color: #5a5a5a;
+  margin: 0;
+  font-family: 'Questrial', sans-serif;
+  background-color: rgb(255, 255, 246);
+}
+
+.text-about {
+  color:lavender;
+}
+
+.header-bg {
+  background-color: #07162b;
+}
+
+.page-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+.page-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.page-main > .container {
+  width: 100%;
+  padding-bottom: 8rem;
+}
+
+.section-title {
+  color: #020a14;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    color: #182942;
+  font-size: 1.1rem;
+}
+
+.section-label {
+  text-transform: uppercase;
+}
+
+.search-btn {
+  color:#020a14;
+}

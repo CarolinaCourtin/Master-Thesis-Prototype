@@ -4,3 +4,4 @@ resources/Eurovoc
 validation/v1
 validation/v2
 enrich/eurovoc-tagging/~$laws_concepts_tables.xlsx
+validation/art-embeddings-test/comparisons

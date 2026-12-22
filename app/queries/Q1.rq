@@ -1,0 +1,82 @@
+PREFIX eli: <http://data.europa.eu/eli/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?law ?title ?entry_into_force ?publication
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?language), "/language/"); separator=", ") AS ?languages)
+       (GROUP_CONCAT(DISTINCT STR(?format); separator=", ") AS ?formats)
+
+FROM <http://example.org/graph/eli_layer>
+FROM <TARGET_GRAPH>
+
+WHERE {
+  VALUES ?law { <LAW_URI> }
+
+  # FRBR: work -> expression, whichever direction the native ontology uses
+  { ?law ?pReal ?expression .
+    ?pReal (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+  UNION
+  { ?expression ?pReal2 ?law .
+    ?pReal2 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+
+  ?expression ?pLang <http://publications.europa.eu/resource/authority/language/FRA> .
+  ?pLang (skos:exactMatch|skos:broadMatch)? eli:language .
+  ?expression ?pTitle ?title .
+  ?pTitle (skos:exactMatch|skos:broadMatch)? eli:title .
+
+  # metadata on the law itself, or on the act it consolidates (Fedlex: CC -> OC)
+  OPTIONAL {
+    { ?law ?pE ?entry_into_force .
+      ?pE (skos:exactMatch|skos:broadMatch)? eli:first_date_entry_in_force . }
+    UNION
+    { ?law ?pC ?act .
+      ?pC (skos:exactMatch|skos:broadMatch)? eli:consolidates .
+      ?act ?pE2 ?entry_into_force .
+      ?pE2 (skos:exactMatch|skos:broadMatch)? eli:first_date_entry_in_force . }
+  }
+  OPTIONAL {
+    { ?law ?pP ?publication .
+      ?pP (skos:exactMatch|skos:broadMatch)? eli:date_publication . }
+    UNION
+    { ?law ?pC2 ?act2 .
+      ?pC2 (skos:exactMatch|skos:broadMatch)? eli:consolidates .
+      ?act2 ?pP2 ?publication .
+      ?pP2 (skos:exactMatch|skos:broadMatch)? eli:date_publication . }
+  }
+
+  # all the expressions of the law, and their languages
+  OPTIONAL {
+    { ?law ?pReal3 ?anyExpression .
+      ?pReal3 (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+    UNION
+    { ?anyExpression ?pReal4 ?law .
+      ?pReal4 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+    ?anyExpression ?pLang2 ?language .
+    ?pLang2 (skos:exactMatch|skos:broadMatch)? eli:language .
+  }
+    
+      # all the manifestations of those expressions, and their formats
+  OPTIONAL {
+    # expressions of the law, or of the act it consolidates (Fedlex: the CC has no manifestations, the OC has)
+    { ?law ?pReal5 ?exprF .
+      ?pReal5 (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+    UNION
+    { ?exprF ?pReal6 ?law .
+      ?pReal6 (skos:exactMatch|skos:broadMatch)? eli:realizes . }
+    UNION
+    { ?law ?pC3 ?act3 .
+      ?pC3 (skos:exactMatch|skos:broadMatch)? eli:consolidates .
+      ?act3 ?pReal7 ?exprF .
+      ?pReal7 (skos:exactMatch|skos:broadMatch)? eli:is_realized_by . }
+
+    # expression -> manifestation: JOLux goes expression -> manifestation, CDM manifestation -> expression
+    { ?exprF ?pEmb ?manifestation .
+      ?pEmb (skos:exactMatch|skos:broadMatch)? eli:is_embodied_by . }
+    UNION
+    { ?manifestation ?pEmb2 ?exprF .
+      ?pEmb2 (skos:exactMatch|skos:broadMatch)? eli:embodies . }
+
+    ?manifestation ?pFormat ?format .
+    ?pFormat (skos:exactMatch|skos:broadMatch)? eli:format .
+  }
+}
+GROUP BY ?law ?title ?entry_into_force ?publication
