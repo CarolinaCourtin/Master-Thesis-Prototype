@@ -14,3 +14,25 @@ body {
 .header-bg {
   background-color: #07162b;
 }
+
+h1 {
+  color: #020a14;
+}
+
+h2  {
+  color: #182942;
+}
+
+p {
+  color:#373d46;
+}
+
+ul {
+  color:#373d46;
+}
+
+.law-logo {
+  height: 60px;
+  width: auto;
+  margin-bottom: 1.5rem;
+}

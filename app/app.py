@@ -18,6 +18,11 @@ Q2 = CURRENT_FOLDER / "queries" / "Q2.rq"
 
 DESCRIPTIONS = CURRENT_FOLDER / "laws_descriptions.json"
 
+
+# change the Mapping fodler if renamed !!
+ALIGNMENTS_VOCAB = PROJECT_ROOT / "enrich" / "Mapping" / "data" / "alignments" / "vocabulary_alignment.json" 
+
+
 load_dotenv(PROJECT_ROOT / ".env")
 
 GRAPHDB_URL = os.getenv("GRAPHDB_URL", "http://localhost:7200")
@@ -66,14 +71,18 @@ def get_law_info(uri):
 
     """ Runs Q1 and Q2 for a law and returns all its information in one dict """
 
+    image = None 
+
     target_graph = None
 
     if "fedlex.data.admin.ch" in uri:
         target_graph = GRAPH_SWITZERLAND
+        image = "fedlex.png"
     elif "europa.eu" in uri:
         target_graph = GRAPH_EUROPE
+        image = "eurlex.png"
     else:
-        return None
+        return None, None
 
     law = {
         "uri": uri,
@@ -85,7 +94,7 @@ def get_law_info(uri):
     rows = run_query(prepare_query(Q1, uri, target_graph))
 
     if len(rows) == 0:
-        return None          # the law is not in the database
+        return None, None         # the law is not in the database
 
     first_row = rows[0]   
     law["base_infos"] = {
@@ -93,7 +102,7 @@ def get_law_info(uri):
         "entry_into_force": get_value(first_row, "entry_into_force"),
         "publication": get_value(first_row, "publication"),
         "languages": get_value(first_row, "languages"),
-        "formats": get_value(first_row, "formats"),
+        "formats": translate_formats(get_value(first_row, "formats")),
     }
 
     # Run Q2
@@ -109,11 +118,11 @@ def get_law_info(uri):
             "entry_into_force_dates": get_value(row, "entry_into_force_dates"),
             "document_dates": get_value(row, "document_dates"),
             "languages": get_value(row, "languages"),
-            "formats": get_value(row, "formats"),
+            "formats": translate_formats(get_value(row, "formats")),
         }
         law["consolidations"].append(consolidation)
 
-    return law
+    return law, image
 
 
 # GENERATE DESCRIOPTION FOR A LAW
@@ -171,6 +180,53 @@ def generate_description(law_info):
 
     return description
 
+# GET THE PROPER METADATA FROM MAPPED VOCABULARY 
+
+def translate_formats(text):
+
+    """ Translates a list of formats from the query into short ELI names """
+    
+    with open(ALIGNMENTS_VOCAB, encoding="utf-8") as f:
+        VOCABULARY = json.load(f)
+
+    if not text:
+        return text
+
+    formats = VOCABULARY["format"]
+    result = []
+
+    for value in text.split(","):
+        value = value.strip()
+        if value == "":
+            continue
+
+        # Find the ELI value
+        eli_value = None
+        for item in formats["eli_values"]:
+            if item["eli_value"] == value:
+                eli_value = value
+        if eli_value is None:
+            for mapping in formats["mappings"]:
+                if mapping["source_value"].lower() == value.lower():
+                    eli_value = mapping["eli_value"]
+
+        # Choose the text to shorten : the label if found one, otherwise the raw value
+        name = value
+        for item in formats["eli_values"]:
+            if item["eli_value"] == eli_value:
+                name = item["label_en"]          # cases like "application/pdf"
+
+        # Keep only the end in capitla letters
+        name = name.rstrip("/").split("/")[-1]
+        name = name.split("#")[-1]
+        name = name.upper()
+
+        # Add it once only (pdf-a and pdf both become PDF)
+        if name not in result:
+            result.append(name)
+
+    return ", ".join(result)
+
 
 # MAIN APP
 
@@ -194,7 +250,7 @@ def result():
         return render_template("law-search.html")
     else:
 
-        infos = get_law_info(uri)
+        infos, image = get_law_info(uri)
         if infos is None:
             return render_template("law-search.html", error="Aucune loi n'a été trouvée pour cette URI.")
 
@@ -202,7 +258,7 @@ def result():
         if description is None:
             description = "La description n'a pas pu être générée."
 
-    return render_template("result.html", infos=infos, description=description)
+    return render_template("result.html", infos=infos, description=description, image=image)
 
 @app.route("/eurovoc")
 def eurovoc():

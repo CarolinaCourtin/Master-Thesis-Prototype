@@ -77,27 +77,57 @@
   <main role="main" class="flex-grow-1">
     <div class="container py-5">
 
-         <h1>{{ infos.base_infos.title }}</h1>
+        <img class="law-logo" src="{{ url_for('static', filename='images/' + image) }}" alt="Logo de la législation">
+
+        <h1>{{ infos.base_infos.title }}</h1>
         <p><a href="{{ infos.uri }}">{{ infos.uri }}</a></p>
 
         <h2>Description</h2>
-        <p>{{ description }}</p>
+        <p class="description">{{ description }}</p>
 
         <h2>Métadonnées</h2>
-        <p>Entrée en vigueur : {{ infos.base_infos.entry_into_force or "—" }}</p>
-        <p>Publication : {{ infos.base_infos.publication or "—" }}</p>
-        <p>Langues : {{ infos.base_infos.languages or "—" }}</p>
-        <p>Formats : {{ infos.base_infos.formats or "—" }}</p>
+        <p><strong>Entrée en vigueur </strong> : {{ infos.base_infos.entry_into_force or "—" }}</p>
+        <p><strong>Publication</strong> : {{ infos.base_infos.publication or "—" }}</p>
+        <p><strong>Langues</strong> : {{ infos.base_infos.languages or "—" }}</p>
+        <p><strong>Formats</strong> : {{ infos.base_infos.formats or "—" }}</p>
 
-        <h2>Versions consolidées</h2>
+        <h2>Versions consolidées ({{ infos.consolidations | length }})</h2>
+
         {% if infos.consolidations %}
-            <ul>
+        <ul>
             {% for c in infos.consolidations %}
-                <li>Version du {{ c.version_date }} — fin de validité : {{ c.end_dates or "—" }}</li>
+            <li class="mb-3">
+                <strong>Version du {{ c.version_date }}</strong><br>
+                <a href="{{ c.consolidation }}" target="_blank">{{ c.consolidation }}</a>
+
+                <ul>
+                {% if c.title %}
+                    <li>Titre : {{ c.title }}</li>
+                {% endif %}
+                {% if c.entry_into_force_dates %}
+                    <li>Entrée en vigueur : {{ c.entry_into_force_dates }}</li>
+                {% endif %}
+                {% if c.end_dates %}
+                    <li>Fin de validité : {{ c.end_dates }}</li>
+                {% endif %}
+                {% if c.publication_dates %}
+                    <li>Publication : {{ c.publication_dates }}</li>
+                {% endif %}
+                {% if c.document_dates %}
+                    <li>Date du document : {{ c.document_dates }}</li>
+                {% endif %}
+                {% if c.languages %}
+                    <li>Langues : {{ c.languages }}</li>
+                {% endif %}
+                {% if c.formats %}
+                    <li>Formats : {{ c.formats }}</li>
+                {% endif %}
+                </ul>
+            </li>
             {% endfor %}
-            </ul>
+        </ul>
         {% else %}
-            <p>Aucune version consolidée.</p>
+        <p>Aucune version consolidée.</p>
         {% endif %}
     </div>
   </main>

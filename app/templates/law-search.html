@@ -100,12 +100,18 @@
             </div>
 
             <input type="text" class="form-control search-input" id="uri" name="uri"
-                  placeholder="e.g. http://data.europa.eu/eli/reg/2016/679/oj"
+                  placeholder="p.ex. https://fedlex.data.admin.ch/eli/cc/2022/491"
                   value="{{ uri or '' }}" required autocomplete="off">
             <div class="input-group-append">
               <button type="submit" class="btn btn-card search-btn">Search</button>
             </div>
           </div>
+
+          {% if error %}
+            <div class="alert alert-danger mt-3 mb-0" role="alert">
+              {{ error }}
+            </div>
+          {% endif %}
           
           <small class="form-text search-hint"> Copier l'URI complète de la loi : <code>http://</code> ou <code>https://</code>.</small>
         </form>
