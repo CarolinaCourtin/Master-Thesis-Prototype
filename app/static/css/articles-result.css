@@ -1,0 +1,158 @@
+body {
+  padding-top: 0;
+  padding-bottom: 0;
+  color: #373d46;
+  margin: 0;
+  font-family: 'Questrial', sans-serif;
+  background-color: rgb(255, 255, 246);
+}
+
+.text-about {
+  color: lavender;
+}
+
+.header-bg {
+  background-color: #07162b;
+}
+
+.section-title {
+  color: #020a14;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: #182942;
+  font-size: 1.1rem;
+}
+
+.btn-card {
+  background-color: #07162b;
+  border-color: #07162b;
+  color: white;
+}
+
+.btn-card:hover {
+  background-color: #3b4b61;
+  border-color: #3b4b61;
+  color: white;
+}
+
+
+
+.result-container {
+  max-width: 1000px;
+}
+
+.section-intro {
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+
+
+.info-block {
+  background-color: #fffdf5;
+  border: 1px solid #ece6d6;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(7, 22, 43, 0.06);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+
+.source-block {
+  border-left: 4px solid #07162b;
+  margin-bottom: 2.5rem;
+}
+
+.block-label {
+  color: #8a8f99;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+}
+
+.candidates-title {
+  color: #182942;
+  font-size: 1.3rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #07162b;
+  margin-bottom: 1.25rem;
+}
+
+
+.article-title {
+  color: #020a14;
+  font-size: 1.15rem;
+  margin-bottom: 0.3rem;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #eef1f5;
+  color: #3b4b61;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  margin-right: 0.3rem;
+  vertical-align: middle;
+}
+
+.article-uri {
+  color: #3b4b61;
+  font-size: 0.85rem;
+  word-break: break-all;
+}
+
+
+.candidate-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: #07162b;
+  color: #fff;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.candidate-heading {
+  flex: 1;
+  min-width: 0;   
+}
+
+.score {
+  flex-shrink: 0;
+  background-color: #e6efe7;
+  color: #2f6b3a;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+
+.article-text-toggle {
+  margin-top: 1rem;
+}
+
+.article-text-toggle summary {
+  color: #07162b;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.article-text {
+  margin: 0.75rem 0 0;
+  line-height: 1.7;
+  white-space: pre-line;  
+}

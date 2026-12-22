@@ -9,20 +9,14 @@ from SPARQLWrapper import SPARQLWrapper, JSON
 CURRENT_FOLDER = Path(__file__).resolve().parent
 PROJECT_ROOT = CURRENT_FOLDER.parent
 
-
 Q1 = CURRENT_FOLDER / "queries" / "Q1.rq"
 Q2 = CURRENT_FOLDER / "queries" / "Q2.rq"  
 Q3 = CURRENT_FOLDER / "queries" / "Q3.rq"
 
-# change
-# Q3 = QUERY_FOLDER / "Q3_EUROVOC.rq"
-
 DESCRIPTIONS = CURRENT_FOLDER / "laws_descriptions.json"
-
 
 # change the Mapping fodler if renamed !!
 ALIGNMENTS_VOCAB = PROJECT_ROOT / "enrich" / "Mapping" / "data" / "alignments" / "vocabulary_alignment.json" 
-
 
 load_dotenv(PROJECT_ROOT / ".env")
 
@@ -36,6 +30,16 @@ GRAPH_EUROPE = "http://example.org/graph/europe"
 
 OLLAMA_ENDPOINT = os.getenv("OLLAMA_ENDPOINT")
 OLLAMA_MODEL = "ministral-3:3b"
+
+FEDLEX_CHUNKS = PROJECT_ROOT / "legal-data" / "Fedlex" / "json" / "fedlex_articles_chunks.json"
+EURLEX_CHUNKS = PROJECT_ROOT / "legal-data" / "EUR-Lex" / "json" / "eurlex_articles_chunks.json"
+
+VECTORS_FOLDER = PROJECT_ROOT / "enrich" / "articles-embedding" / "vectors"
+SIMILAR_FILES = [
+    VECTORS_FOLDER / "similar_fedlex_to_eurlex.json",
+    VECTORS_FOLDER / "similar_eurlex_to_fedlex.json",
+]
+MAX_K = 5  # 5 best candidates of every article
 
 
 # RETRIEVE INFOS FOR A LAW
@@ -282,6 +286,91 @@ def group_laws(laws):
     return sections
 
 
+# SIMILAR ARTICLES FUNCTIONS (same logic as the validation)
+
+def load_json(json_file):
+    with open(json_file, encoding="utf-8") as f:
+        data = json.load(f)
+    return data
+
+
+def load_similar_articles():
+
+    """ Stored results of both directions """
+
+    similar = {}
+    for similar_file in SIMILAR_FILES:
+        for article in load_json(similar_file):
+            similar[article["uri"]] = article
+    return similar
+
+
+def load_article_texts():
+
+    """ Full text of every article """
+
+    texts = {}
+    for chunks_file in [FEDLEX_CHUNKS, EURLEX_CHUNKS]:
+        data = load_json(chunks_file)
+        for law in data.values():
+            for article in law["articles"].values():
+                texts[article["uri"]] = article["text"]
+    return texts
+
+
+# Loaded once, when the app starts
+SIMILAR = load_similar_articles()
+ARTICLE_TEXTS = load_article_texts()
+
+
+def compare_article(article_uri, top_k=3):
+
+    """ Returns the article and its most similar articles in the other jurisdiction """
+
+    article_uri = article_uri.strip().rstrip("/")
+
+    if article_uri not in SIMILAR:
+        return None
+
+    if top_k > MAX_K:
+        top_k = MAX_K
+
+    source = SIMILAR[article_uri]
+
+    if article_uri.startswith("https://fedlex"):
+        direction = "Fedlex vers EUR-Lex"
+    else:
+        direction = "EUR-Lex vers Fedlex"
+
+    result = {
+        "direction": direction,
+        "top_k": top_k,
+        "source": {
+            "uri": article_uri,
+            "law": source["law"],
+            "num": source["num"],
+            "heading": source["heading"],
+            "text": ARTICLE_TEXTS.get(article_uri),
+        },
+        "candidates": [],
+    }
+
+    # The stored candidates are already sorted from the best score to the lowest
+    rank = 1
+    for candidate in source["candidates"][:top_k]:
+        result["candidates"].append({
+            "rank": rank,
+            "score": candidate["score"],
+            "uri": candidate["candidate_uri"],
+            "law": candidate["law"],
+            "num": candidate["num"],
+            "heading": candidate["heading"],
+            "text": ARTICLE_TEXTS.get(candidate["candidate_uri"]),
+        })
+        rank += 1
+
+    return result
+
 # MAIN APP
 
 app = Flask(__name__)
@@ -351,6 +440,29 @@ def eurovoc_result():
 @app.route("/articles")
 def articles():
     return render_template("articles.html")
+
+@app.route("/articles/result")
+def articles_result():
+
+    uri = request.args.get("uri", "").strip()
+
+    # Number of similar articles: 3 by default, between 1 and 5
+    k = request.args.get("k", "3")
+    if k.isdigit():
+        top_k = int(k)
+    else:
+        top_k = 3
+    if top_k < 1:
+        top_k = 1
+
+    if uri == "":
+        return render_template("articles.html")
+
+    result = compare_article(uri, top_k)
+    if result is None:
+        return render_template("articles.html",error="Cet article n'a pas été trouvé dans la base de données.",uri=uri)
+
+    return render_template("articles-result.html", result=result)
 
 
 if __name__ == "__main__":

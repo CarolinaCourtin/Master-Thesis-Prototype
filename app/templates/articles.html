@@ -6,7 +6,7 @@
   <meta name="description" content="">
   <meta name="author" content="Carolina Courtin">
 
-  <title>Digital Law Database : Eurovoc Search</title>
+  <title>Digital Law Database : Comparaison d'articles</title>
 
   <!-- Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,11 +16,11 @@
   <!-- Bootstrap core CSS -->
   <link href="{{ url_for('static', filename='css/bootstrap.min.css') }}" rel="stylesheet">
 
-
-  <link href="{{ url_for('static', filename='css/eurovoc.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/articles.css') }}" rel="stylesheet">
 </head>
 
 <body class="d-flex flex-column min-vh-100">
+
 
   <!-- ===================== HEADER ===================== -->
     <header>
@@ -74,11 +74,54 @@
     </header>
 
   <!-- ===================== PAGE CONTENT ===================== -->
-  <main role="main" class="flex-grow-1">
-    <div class="container py-5">
+  <main role="main" class="page-main">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8">
 
-      
+          <!-- Intro -->
+          <div class="text-center section-intro">
+            <p class="section-label">Comparaison d'articles</p>
+            <h2 class="section-title">Trouver des articles similaires</h2>
+            <p class="section-subtitle">Saisissez l'URI d'un article suisse ou européen pour trouver les dispositions les plus proches dans l'autre juridiction</p>
+          </div>
 
+          <!-- Search form -->
+          <form class="search-form" method="get" action="{{ url_for('articles_result') }}">
+            <div class="input-group">
+              <div class="input-group-prepend">
+                <span class="input-group-text search-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </span>
+              </div>
+              <input type="text" class="form-control search-input" name="uri"
+                     placeholder="URI de l'article"
+                     value="{{ uri or '' }}" required autocomplete="off">
+              <div class="input-group-append">
+                <button type="submit" class="btn btn-card">Comparer</button>
+              </div>
+            </div>
+
+            <!-- Number of results -->
+            <div class="k-choice">
+              <label for="k">Nombre d'articles similaires :</label>
+              <select id="k" name="k" class="custom-select custom-select-sm k-select">
+                {% for n in range(1, 6) %}
+                  <option value="{{ n }}" {% if n == 3 %}selected{% endif %}>{{ n }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            {% if error %}
+              <div class="alert alert-danger mt-3 mb-0" role="alert">{{ error }}</div>
+            {% endif %}
+          </form>
+
+        </div>
+      </div>
     </div>
   </main>
 
